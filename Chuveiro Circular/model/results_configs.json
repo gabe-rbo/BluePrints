@@ -1,0 +1,3594 @@
+{
+ "espiral_1p/micro": {
+  "label": "1p-micro-gravidade-GLP-inverno",
+  "layout": "espiral_1p",
+  "ok": true,
+  "pump": "Schneider Subdrive Inline 1100",
+  "n_pumps": 1,
+  "p_set_bar": 2.1,
+  "p_set_mca": 21.440306293620697,
+  "prv": {
+   "name": "Resideo D06F DN25",
+   "kvs": 5.8,
+   "set_bar": 2.9,
+   "set_mca": 29.60804202452382,
+   "relief_bar": 3.5,
+   "relief_mca": 35.73384382270116
+  },
+  "pipes": {
+   "supply": "PEX20",
+   "hot": "PEX20",
+   "dist": "SS18",
+   "branch": "SS15",
+   "riser": "SS15",
+   "ring": "SS12",
+   "zone": "PEX16"
+  },
+  "heater": "Rinnai REU-E271 FEH (27 L)",
+  "n_heaters": 1,
+  "heater_P_util_kW": 37.32330326904849,
+  "P_req_kW": 29.85421349643036,
+  "Q_micro_lpm": 18.00232227412297,
+  "Q_all_lpm": 18.00232227412297,
+  "Q_pernas_lpm": 11.0166091712395,
+  "Q_targets": [
+   18.0,
+   18.0
+  ],
+  "Q_hot_lpm": 18.00232227412297,
+  "x_hot": 1.0,
+  "T_cold": 17.0,
+  "T_hot": 41,
+  "heater_setpoint_C": 41,
+  "heater_T_req_C": 40.6202876151739,
+  "T_lock_C": 45.0,
+  "heater_lock": "manual REU-E271/331 (madeiramadeira 925124), sec. 8: trava do maximo em 45 C pelo menu H0 -> H1",
+  "T_box_C": 40.970167274027126,
+  "T_hot_arrival": 40.970167274027126,
+  "T_mix": 40.942913760734456,
+  "dT_line": 0.029832725972873675,
+  "line_loss_W": 37.100141108644415,
+  "thermal": {
+   "T_mix_nozzle": 40.56365156208844,
+   "dT_drop": 0.5636515620884381,
+   "d_drop_mm": 2.955430591694711,
+   "L_break_m": 0.1432543969410941,
+   "We": 1679.038874399449,
+   "Re_jet": 20669.962445184567,
+   "s_mean": 0.38000000000000006,
+   "s_min": 0.38000000000000006,
+   "s_max": 0.38000000000000006,
+   "T_arr_near": 40.0000282818668,
+   "T_arr_far": 40.0000282818668
+  },
+  "tafr": {
+   "model": "Heatguard ShowerSafe 24718",
+   "branches": {
+    "pernas": {
+     "n": 1,
+     "q_max_lpm": 11.0166091712395,
+     "dp_max_mca": 2.704387000743274,
+     "cap_lpm": 13.627476000000001
+    },
+    "torso": {
+     "n": 1,
+     "q_max_lpm": 7.000447762640095,
+     "dp_max_mca": 1.092004915171711,
+     "cap_lpm": 13.627476000000001
+    }
+   },
+   "trip_low_C": 46.11111111111111,
+   "trip_high_C": 48.333333333333336,
+   "margin_K": 1.1111111111111072,
+   "n_total": 2
+  },
+  "transient": {
+   "Q1_lpm": 18.00232227412297,
+   "Q2_lpm": 11.0166091712395,
+   "T_peak_step_C": 56.21857695622871,
+   "T_peak_restart_C": 97.0,
+   "t_s": 9.0,
+   "V_hot_L": 1.652491375685925
+  },
+  "torso": {
+   "micro": {
+    "Q_lpm": 7.000447762640095,
+    "p_nozzle_bar": 0.5946978097347803,
+    "p_nozzle_bar_min": 0.5836808891641123,
+    "p_nozzle_bar_max": 0.6093792643968929,
+    "p_venturi_in_bar": 0.7931629276377344,
+    "dp_venturi_perm_mca": 0.1593004644063496,
+    "dp_static_mixer_mca": 0.5007262241436989,
+    "dp_avb_mca": 0.11818614015532491,
+    "dp_ec_mca": 0.6969769002588748,
+    "n_nozzles": 7
+   },
+   "all": {
+    "Q_lpm": 7.000447762640095,
+    "p_nozzle_bar": 0.5946978097347803,
+    "p_nozzle_bar_min": 0.5836808891641123,
+    "p_nozzle_bar_max": 0.6093792643968929,
+    "p_venturi_in_bar": 0.7931629276377344,
+    "dp_venturi_perm_mca": 0.1593004644063496,
+    "dp_static_mixer_mca": 0.5007262241436989,
+    "dp_avb_mca": 0.11818614015532491,
+    "dp_ec_mca": 0.6969769002588748,
+    "n_nozzles": 7
+   },
+   "Q_ref_lpm": 7.0,
+   "venturi_dt_mm": 5.764894425975504
+  },
+  "regulators": {
+   "type": "E-LP",
+   "tol": 0.15,
+   "sets": {
+    "pernas": [
+     6.0,
+     5.0
+    ],
+    "torso": [
+     7.0
+    ]
+   },
+   "flows_lpm": [
+    4.0,
+    3.0,
+    4.0,
+    3.0,
+    4.0
+   ],
+   "dh_act_mca": 2.570232796266134,
+   "dp_min_mca": 2.7609457817116425,
+   "q_ratio_min": 1.000063966091442
+  },
+  "arcs": [
+   {
+    "k": 0,
+    "zone": "pernas",
+    "z": 0.251,
+    "n": 4,
+    "d_mm": 1.5231915493266415,
+    "q_lpm": 1.0
+   },
+   {
+    "k": 1,
+    "zone": "pernas",
+    "z": 0.553,
+    "n": 3,
+    "d_mm": 1.5429399865013569,
+    "q_lpm": 1.0
+   },
+   {
+    "k": 2,
+    "zone": "pernas",
+    "z": 0.856,
+    "n": 4,
+    "d_mm": 1.5635619302241557,
+    "q_lpm": 1.0
+   },
+   {
+    "k": 3,
+    "zone": "torso",
+    "z": 1.135,
+    "n": 3,
+    "d_mm": 1.5471589676684232,
+    "q_lpm": 1.0
+   },
+   {
+    "k": 4,
+    "zone": "torso",
+    "z": 1.392,
+    "n": 4,
+    "d_mm": 1.5635619302241557,
+    "q_lpm": 1.0
+   }
+  ],
+  "d_nozzles_mm": [
+   1.5232,
+   1.5429,
+   1.5636,
+   1.5472,
+   1.5636
+  ],
+  "d_zone_mm": {},
+  "requirements": {
+   "bicos_pernas": 18.83144550277659,
+   "bicos_torso": 19.150933267618885,
+   "aquecedor_p_min": 6.1210550430821495
+  },
+  "v_jet": 8.678425663678869,
+  "n_micro": 18,
+  "uniform_micro": {
+   "mean_lpm": 1.0001290152290538,
+   "min_max": 0.9994443863467758,
+   "cv": 0.000196604453249185,
+   "cu": 0.9998128070048568,
+   "eu": 0.9997709155133305
+  },
+  "uniform_micro_allopen": {
+   "mean_lpm": 1.0001290152290538,
+   "min_max": 0.9994443863467758,
+   "cv": 0.000196604453249185,
+   "cu": 0.9998128070048568,
+   "eu": 0.9997709155133305
+  },
+  "uniform_zones": {},
+  "warmup": {
+   "V_line_L": 1.4657414684588537,
+   "beta": 0.4845897070250908,
+   "t_min_s": 15.670555237254565,
+   "t_max_s": 20.8413964734708,
+   "waste_min_L": 4.70177309325837,
+   "waste_max_L": 6.253225599303189,
+   "E_line_kJ": 189.4026733766927,
+   "tau_cool_min": 75.54103161220122
+  },
+  "gas": {
+   "E_MJ": 17.912528097858218,
+   "qty": 0.42393710543379437,
+   "unit": "kg",
+   "cost": 4.194694605534536
+  },
+  "gas_total": {
+   "E_MJ": 18.101930771234912,
+   "qty": 0.42841971228158704,
+   "unit": "kg",
+   "cost": 4.239048276213888
+  },
+  "checks": {
+   "p_heater_in_mca": 17.223074026623497,
+   "heater_p_ok": true,
+   "heater_q_hot_min_lpm": 15.299999999999999,
+   "heater_ign_ok": true,
+   "heater_ign_verao_ok": true,
+   "Q_pernas_servico_lpm": 11.0166091712395,
+   "pernas_servico_ign_ok": true,
+   "heater_setpoint_C": 41,
+   "heater_lock_ok": true,
+   "T_box_C": 40.970167274027126,
+   "heater_q_min_any_lpm": 9.364117795553575,
+   "heater_off_ok": true,
+   "T_max_box_C": 45.0,
+   "transient": {
+    "Q1_lpm": 18.00232227412297,
+    "Q2_lpm": 11.0166091712395,
+    "T_peak_step_C": 56.21857695622871,
+    "T_peak_restart_C": 97.0,
+    "t_s": 9.0,
+    "V_hot_L": 1.652491375685925
+   },
+   "tafr": {
+    "pernas": {
+     "n": 1,
+     "q_max_lpm": 11.0166091712395,
+     "dp_max_mca": 2.704387000743274,
+     "cap_lpm": 13.627476000000001
+    },
+    "torso": {
+     "n": 1,
+     "q_max_lpm": 7.000447762640095,
+     "dp_max_mca": 1.092004915171711,
+     "cap_lpm": 13.627476000000001
+    }
+   },
+   "tafr_ok": true,
+   "tafr_trip_low_C": 46.11111111111111,
+   "tafr_trip_high_C": 48.333333333333336,
+   "tafr_margin_K": 1.1111111111111072,
+   "T_skin_ok": true,
+   "dh_rings_micro": [
+    6.666686787989034,
+    6.3319673241284775,
+    6.004570707315517,
+    6.2618342705765135,
+    6.00320702907456
+   ],
+   "dh_rings_all": [
+    6.666686787989034,
+    6.3319673241284775,
+    6.004570707315517,
+    6.2618342705765135,
+    6.00320702907456
+   ],
+   "dh_zones_all": {},
+   "h_noz_min": 6.000783072847383,
+   "jet_ok": true,
+   "reg_ok": true,
+   "reg_dp_min_mca": 2.7609457817116425,
+   "reg_q_ratio_min": 1.000063966091442,
+   "reg_dh_act_mca": 2.570232796266134,
+   "v_max": 1.8423087558256184,
+   "v_max_link": "succao",
+   "v_lines": {
+    "linha_quente": 1.8423087558256184,
+    "linha_quente_entrada": 1.8423087558256184
+   },
+   "v_ok": true,
+   "pump_q_lpm": 18.00232227412297,
+   "pump_q_micro_lpm": 18.00232227412297,
+   "pump_H": 19.31993594041237,
+   "pump_H_max_at_q": 42,
+   "pump_margin_mca": 22.68006405958763,
+   "pump_P_hid_W": 56.77684727217249,
+   "pump_P2_W": 882.6,
+   "pump_power_ok": true,
+   "pump_range_ok": true,
+   "static_normal_mca": 21.740306293620698,
+   "static_failure_no_prv_mca": 51.8,
+   "prv_drop_fail_bar": 2.1442376390946767,
+   "prv_drop_ok": true,
+   "static_prv_fail_mca": 32.97094292361248,
+   "static_relief_mca": 39.60722820497128,
+   "relief_ratio_ok": true,
+   "static_max_mca": 39.60722820497128,
+   "prv_open_ok": true,
+   "static_ok": true,
+   "NPSHa": 9.224694609910362,
+   "H_split_req": 19.150933267618885,
+   "H_split_req_by": "bicos_torso",
+   "H_src_min_sem_bomba": 22.488491710093385,
+   "hammer": [
+    {
+     "a": 303.2049792217856,
+     "t_crit": 0.06926007631503674,
+     "dp_kPa": 383.7238967328767,
+     "dp_mca": 39.451274260158144,
+     "dp_joukowsky_kPa": 554.0333149323548,
+     "line": "quente",
+     "pipe": "PEX20",
+     "V": 1.8423087558256184,
+     "L": 10.5,
+     "t_close_min_s": 0.1932054393527541,
+     "dp_1s_kPa": 38.64108787055082,
+     "dp_1s_eff_kPa": 193.2054393527541,
+     "t_close_spec_s": 2.0,
+     "dp_spec_eff_kPa": 96.60271967637705,
+     "t_close_req_s": 0.9660271967637705
+    }
+   ],
+   "dp_tafr_trip_kPa": 554.0333149323548,
+   "hammer_ok": true,
+   "mass_res": 2.710505431213761e-20,
+   "failed": [],
+   "ok": true
+  },
+  "purge": {
+   "Q_lpm": 7.000447762640095,
+   "V_total_L": 1.6985520881754896,
+   "t_s": 14.558086674743594,
+   "V_line_L": 0.5016976831934455,
+   "V_pistao_L": 0.9540531529059589,
+   "V_dispersao_L": 0.20880570912935395,
+   "V_stub_L": 0.4596842015447559,
+   "V_pocket_L": 0.07600902459542082,
+   "worst_outlet": "A4_b0",
+   "Re_min": 2908.437527722732,
+   "L_stub_mm": 5.35,
+   "V_stubs_mL": 1.9242930445658,
+   "kappa": 0.03,
+   "t_stub_s": 3.939898279061459
+  },
+  "cip": {
+   "ramos": {
+    "pernas": {
+     "Q_lpm": 11.001874511482873,
+     "H_engate_mca": 6.807125066486624,
+     "V_solucao_L": 22.003749022965746,
+     "m_acido_g": 110.01874511482873,
+     "V_enxague_L": 1.6381947853540275,
+     "Re_min": 2476.7692367792306,
+     "laminar": false
+    },
+    "torso": {
+     "Q_lpm": 7.000447762640095,
+     "H_engate_mca": 8.154453501115649,
+     "V_solucao_L": 14.00089552528019,
+     "m_acido_g": 70.00447762640096,
+     "V_enxague_L": 1.1942919569231776,
+     "Re_min": 2476.488036810383,
+     "laminar": false
+    }
+   },
+   "V_solucao_total_L": 36.004644548245935,
+   "m_acido_total_g": 180.0232227412297,
+   "Q_bomba_servico_lpm": 11.001874511482873,
+   "H_bomba_servico_mca": 8.154453501115649,
+   "V_balde_L": 27.504686278707183,
+   "V_enxague_total_L": 2.8324867422772053,
+   "pH": 2.392052975162066,
+   "CaCO3_capacity_g": 140.68179547290507
+  }
+ },
+ "espiral_1p/hibrido": {
+  "label": "1p-hibrido-gravidade-GLP-inverno",
+  "layout": "espiral_1p",
+  "ok": true,
+  "pump": "Schneider Subdrive Inline 1100",
+  "n_pumps": 1,
+  "p_set_bar": 1.9000000000000001,
+  "p_set_mca": 19.398372360894918,
+  "prv": {
+   "name": "Resideo D06F DN40",
+   "kvs": 12.6,
+   "set_bar": 2.9,
+   "set_mca": 29.60804202452382,
+   "relief_bar": 3.5,
+   "relief_mca": 35.73384382270116
+  },
+  "pipes": {
+   "supply": "PEX32",
+   "hot": "PEX32",
+   "dist": "SS22",
+   "branch": "SS15",
+   "riser": "SS15",
+   "ring": "SS12",
+   "zone": "PEX16"
+  },
+  "heater": "Rinnai REU-E271 FEH (27 L)",
+  "n_heaters": 2,
+  "heater_P_util_kW": 74.64660653809698,
+  "P_req_kW": 53.90705568117118,
+  "Q_micro_lpm": 18.02252666611029,
+  "Q_all_lpm": 32.506372654485475,
+  "Q_pernas_lpm": 11.016885657460568,
+  "Q_targets": [
+   18.0,
+   32.5
+  ],
+  "Q_hot_lpm": 32.506372654485475,
+  "x_hot": 1.0,
+  "T_cold": 17.0,
+  "T_hot": 41,
+  "heater_setpoint_C": 41,
+  "heater_T_req_C": 40.603628793009186,
+  "T_lock_C": 45.0,
+  "heater_lock": "manual REU-E271/331 (madeiramadeira 925124), sec. 8: trava do maximo em 45 C pelo menu H0 -> H1",
+  "T_box_C": 40.9776041678287,
+  "T_hot_arrival": 40.9776041678287,
+  "T_mix": 40.95967396762767,
+  "dT_line": 0.02239583217129848,
+  "line_loss_W": 50.29087808400222,
+  "thermal": {
+   "T_mix_nozzle": 40.56365156208844,
+   "dT_drop": 0.5636515620884381,
+   "d_drop_mm": 2.955430591694711,
+   "L_break_m": 0.1432543969410941,
+   "We": 1679.038874399449,
+   "Re_jet": 20669.962445184567,
+   "s_mean": 0.38000000000000006,
+   "s_min": 0.38000000000000006,
+   "s_max": 0.38000000000000006,
+   "T_arr_near": 40.0000282818668,
+   "T_arr_far": 40.0000282818668
+  },
+  "tafr": {
+   "model": "Heatguard ShowerSafe 24718",
+   "branches": {
+    "pernas": {
+     "n": 1,
+     "q_max_lpm": 11.016885657460568,
+     "dp_max_mca": 2.7045227476166422,
+     "cap_lpm": 13.627476000000001
+    },
+    "torso": {
+     "n": 1,
+     "q_max_lpm": 7.008307955977237,
+     "dp_max_mca": 1.0944585263717008,
+     "cap_lpm": 13.627476000000001
+    },
+    "teto": {
+     "n": 1,
+     "q_max_lpm": 7.499542468252807,
+     "dp_max_mca": 1.253263790737391,
+     "cap_lpm": 13.627476000000001
+    },
+    "ombros": {
+     "n": 1,
+     "q_max_lpm": 3.999765101104744,
+     "dp_max_mca": 0.35648554801636306,
+     "cap_lpm": 13.627476000000001
+    },
+    "diagonais": {
+     "n": 1,
+     "q_max_lpm": 2.999819571376582,
+     "dp_max_mca": 0.20052255198221466,
+     "cap_lpm": 13.627476000000001
+    }
+   },
+   "trip_low_C": 46.11111111111111,
+   "trip_high_C": 48.333333333333336,
+   "margin_K": 1.1111111111111072,
+   "n_total": 5
+  },
+  "transient": {
+   "Q1_lpm": 32.506372654485475,
+   "Q2_lpm": 11.016885657460568,
+   "T_peak_step_C": 87.81429071375871,
+   "T_peak_restart_C": 97.0,
+   "t_s": 9.0,
+   "V_hot_L": 1.6525328486190851
+  },
+  "torso": {
+   "micro": {
+    "Q_lpm": 7.008307955977235,
+    "p_nozzle_bar": 0.5960295779449254,
+    "p_nozzle_bar_min": 0.5850117505541035,
+    "p_nozzle_bar_max": 0.610712182020596,
+    "p_venturi_in_bar": 0.7947198655337879,
+    "dp_venturi_perm_mca": 0.15965683089473162,
+    "dp_static_mixer_mca": 0.5018475043264937,
+    "dp_avb_mca": 0.11845169100875037,
+    "dp_ec_mca": 0.697419485014584,
+    "n_nozzles": 7
+   },
+   "all": {
+    "Q_lpm": 7.002363076812643,
+    "p_nozzle_bar": 0.5950192658859994,
+    "p_nozzle_bar_min": 0.5840021414677048,
+    "p_nozzle_bar_max": 0.6097009783547629,
+    "p_venturi_in_bar": 0.7935374475036207,
+    "dp_venturi_perm_mca": 0.1593870097198573,
+    "dp_static_mixer_mca": 0.500998715610214,
+    "dp_avb_mca": 0.11825082017675179,
+    "dp_ec_mca": 0.6970847002945864,
+    "n_nozzles": 7
+   },
+   "Q_ref_lpm": 7.0,
+   "venturi_dt_mm": 5.764894425975504
+  },
+  "regulators": {
+   "type": "E-LP",
+   "tol": 0.15,
+   "sets": {
+    "pernas": [
+     6.0,
+     5.0
+    ],
+    "torso": [
+     7.0
+    ]
+   },
+   "flows_lpm": [
+    4.0,
+    3.0,
+    4.0,
+    3.0,
+    4.0
+   ],
+   "dh_act_mca": 2.5702497054614106,
+   "dp_min_mca": 3.5767481452831795,
+   "q_ratio_min": 1.0003375824018064
+  },
+  "arcs": [
+   {
+    "k": 0,
+    "zone": "pernas",
+    "z": 0.251,
+    "n": 4,
+    "d_mm": 1.5231916325312576,
+    "q_lpm": 1.0
+   },
+   {
+    "k": 1,
+    "zone": "pernas",
+    "z": 0.553,
+    "n": 3,
+    "d_mm": 1.5429400432384823,
+    "q_lpm": 1.0
+   },
+   {
+    "k": 2,
+    "zone": "pernas",
+    "z": 0.856,
+    "n": 4,
+    "d_mm": 1.5635618774064488,
+    "q_lpm": 1.0
+   },
+   {
+    "k": 3,
+    "zone": "torso",
+    "z": 1.135,
+    "n": 3,
+    "d_mm": 1.5471589600761007,
+    "q_lpm": 1.0
+   },
+   {
+    "k": 4,
+    "zone": "torso",
+    "z": 1.392,
+    "n": 4,
+    "d_mm": 1.5635618774064488,
+    "q_lpm": 1.0
+   }
+  ],
+  "d_nozzles_mm": [
+   1.5232,
+   1.5429,
+   1.5636,
+   1.5472,
+   1.5636
+  ],
+  "d_zone_mm": {
+   "teto:0.5": 0.9875,
+   "teto:0.8": 1.2491,
+   "ombros:1": 1.3296,
+   "diagonais:1": 1.3298
+  },
+  "requirements": {
+   "bicos_pernas": 16.078731735682577,
+   "bicos_torso": 16.39821474402011,
+   "bicos_teto": 12.98130440662846,
+   "bicos_ombros": 10.93394968817989,
+   "bicos_diagonais": 10.941907587275033,
+   "aquecedor_p_min": 5.739918078501115
+  },
+  "v_jet": 8.678425663678869,
+  "n_micro": 18,
+  "uniform_micro": {
+   "mean_lpm": 1.0012514814505717,
+   "min_max": 0.9994486335793956,
+   "cv": 0.00020155953309694116,
+   "cu": 0.9998109103589402,
+   "eu": 0.9997677959198983
+  },
+  "uniform_micro_allopen": {
+   "mean_lpm": 1.000402528541741,
+   "min_max": 0.9994497485884851,
+   "cv": 0.0001971762688900235,
+   "cu": 0.9998122969712179,
+   "eu": 0.9997701135376184
+  },
+  "uniform_zones": {
+   "teto": {
+    "mean_lpm": 0.6249618723544007,
+    "min_max": 0.6250000000000003,
+    "cv": 0.23664319132398434,
+    "cu": 0.7666666666666668,
+    "eu": 0.8000000000000002
+   },
+   "ombros": {
+    "mean_lpm": 0.999941275276186,
+    "min_max": 0.9997888058044853,
+    "cv": 0.00010560824968204164,
+    "cu": 0.9998943917503179,
+    "eu": 0.9998943917503179
+   },
+   "diagonais": {
+    "mean_lpm": 0.9999398571255275,
+    "min_max": 0.9997886390362607,
+    "cv": 9.726198703722736e-05,
+    "cu": 0.9999083902351277,
+    "eu": 0.9999260246394769
+   }
+  },
+  "warmup": {
+   "V_line_L": 3.8045943672033826,
+   "beta": 0.47075883556113873,
+   "t_min_s": 15.505172273607402,
+   "t_max_s": 20.450574940499983,
+   "waste_min_L": 8.400281799964633,
+   "waste_max_L": 11.07956683357291,
+   "E_line_kJ": 487.04838900924,
+   "tau_cool_min": 143.31142539111454
+  },
+  "gas": {
+   "E_MJ": 32.344233408702706,
+   "qty": 0.7654933247752993,
+   "unit": "kg",
+   "cost": 7.574262028142058
+  },
+  "gas_total": {
+   "E_MJ": 32.83128179771195,
+   "qty": 0.7770203344254591,
+   "unit": "kg",
+   "cost": 7.68831735516514
+  },
+  "checks": {
+   "p_heater_in_mca": 15.67179976887208,
+   "heater_p_ok": true,
+   "heater_q_hot_min_lpm": 7.6499999999999995,
+   "heater_ign_ok": true,
+   "heater_ign_verao_ok": true,
+   "Q_pernas_servico_lpm": 11.016885657460568,
+   "pernas_servico_ign_ok": true,
+   "heater_setpoint_C": 41,
+   "heater_lock_ok": true,
+   "T_box_C": 40.9776041678287,
+   "heater_q_min_any_lpm": 4.6821764044207415,
+   "heater_off_ok": true,
+   "T_max_box_C": 45.0,
+   "transient": {
+    "Q1_lpm": 32.506372654485475,
+    "Q2_lpm": 11.016885657460568,
+    "T_peak_step_C": 87.81429071375871,
+    "T_peak_restart_C": 97.0,
+    "t_s": 9.0,
+    "V_hot_L": 1.6525328486190851
+   },
+   "tafr": {
+    "pernas": {
+     "n": 1,
+     "q_max_lpm": 11.016885657460568,
+     "dp_max_mca": 2.7045227476166422,
+     "cap_lpm": 13.627476000000001
+    },
+    "torso": {
+     "n": 1,
+     "q_max_lpm": 7.008307955977237,
+     "dp_max_mca": 1.0944585263717008,
+     "cap_lpm": 13.627476000000001
+    },
+    "teto": {
+     "n": 1,
+     "q_max_lpm": 7.499542468252807,
+     "dp_max_mca": 1.253263790737391,
+     "cap_lpm": 13.627476000000001
+    },
+    "ombros": {
+     "n": 1,
+     "q_max_lpm": 3.999765101104744,
+     "dp_max_mca": 0.35648554801636306,
+     "cap_lpm": 13.627476000000001
+    },
+    "diagonais": {
+     "n": 1,
+     "q_max_lpm": 2.999819571376582,
+     "dp_max_mca": 0.20052255198221466,
+     "cap_lpm": 13.627476000000001
+    }
+   },
+   "tafr_ok": true,
+   "tafr_trip_low_C": 46.11111111111111,
+   "tafr_trip_high_C": 48.333333333333336,
+   "tafr_margin_K": 1.1111111111111072,
+   "T_skin_ok": true,
+   "dh_rings_micro": [
+    6.6809490699909,
+    6.346154839299462,
+    6.018708596010356,
+    6.27556734336284,
+    6.016938455833083
+   ],
+   "dh_rings_all": [
+    6.670159517657312,
+    6.335422240175198,
+    6.008014853107769,
+    6.265179317486544,
+    6.006552195280809
+   ],
+   "dh_zones_all": {
+    "teto": 9.42944912204271,
+    "ombros": 11.476607450285247,
+    "diagonais": 11.468617512970258
+   },
+   "h_noz_min": 6.004125346996124,
+   "jet_ok": true,
+   "reg_ok": true,
+   "reg_dp_min_mca": 3.5767481452831795,
+   "reg_q_ratio_min": 1.0003375824018064,
+   "reg_dh_act_mca": 2.5702497054614106,
+   "v_max": 1.7956233131849848,
+   "v_max_link": "dist",
+   "v_lines": {
+    "linha_quente": 1.2815967820918994,
+    "linha_quente_entrada": 1.2815967820918994
+   },
+   "v_ok": true,
+   "pump_q_lpm": 32.506372654485475,
+   "pump_q_micro_lpm": 18.02252666611029,
+   "pump_H": 15.30338606345264,
+   "pump_H_max_at_q": 42,
+   "pump_margin_mca": 26.696613936547358,
+   "pump_P_hid_W": 81.20693203003458,
+   "pump_P2_W": 882.6,
+   "pump_power_ok": true,
+   "pump_range_ok": true,
+   "static_normal_mca": 19.69837236089492,
+   "static_failure_no_prv_mca": 51.8,
+   "prv_drop_fail_bar": 2.1442376390946767,
+   "prv_drop_ok": true,
+   "static_prv_fail_mca": 32.97094292361248,
+   "static_relief_mca": 39.60722820497128,
+   "relief_ratio_ok": true,
+   "static_max_mca": 39.60722820497128,
+   "prv_open_ok": true,
+   "static_ok": true,
+   "NPSHa": 11.199310554144313,
+   "H_split_req": 16.39821474402011,
+   "H_split_req_by": "bicos_torso",
+   "H_src_min_sem_bomba": 17.607202136011402,
+   "hammer": [
+    {
+     "a": 300.93303173409595,
+     "t_crit": 0.06978296758913316,
+     "dp_kPa": 266.93642404377084,
+     "dp_mca": 27.444165361188464,
+     "dp_joukowsky_kPa": 382.523749370239,
+     "line": "quente",
+     "pipe": "PEX32",
+     "V": 1.2815967820918994,
+     "L": 10.5,
+     "t_close_min_s": 0.13440280765868468,
+     "dp_1s_kPa": 26.880561531736937,
+     "dp_1s_eff_kPa": 134.40280765868468,
+     "t_close_spec_s": 2.0,
+     "dp_spec_eff_kPa": 67.20140382934234,
+     "t_close_req_s": 0.6720140382934233
+    }
+   ],
+   "dp_tafr_trip_kPa": 382.523749370239,
+   "hammer_ok": true,
+   "mass_res": 7.453889935837843e-20,
+   "failed": [],
+   "ok": true
+  },
+  "purge": {
+   "Q_lpm": 7.008307955977237,
+   "V_total_L": 1.698509207739846,
+   "t_s": 14.541391888675985,
+   "V_line_L": 0.5016976831934455,
+   "V_pistao_L": 0.9540396256531398,
+   "V_dispersao_L": 0.20878545770485252,
+   "V_stub_L": 0.45967509978643295,
+   "V_pocket_L": 0.07600902459542082,
+   "worst_outlet": "A4_b3",
+   "Re_min": 2911.760811950068,
+   "L_stub_mm": 5.35,
+   "V_stubs_mL": 1.9242930445658,
+   "kappa": 0.03,
+   "t_stub_s": 3.9354015491946455
+  },
+  "cip": {
+   "ramos": {
+    "pernas": {
+     "Q_lpm": 11.004882436938692,
+     "H_engate_mca": 6.810696234108925,
+     "V_solucao_L": 22.009764873877383,
+     "m_acido_g": 110.04882436938692,
+     "V_enxague_L": 1.638166757062135,
+     "Re_min": 2477.423491915152,
+     "laminar": false
+    },
+    "torso": {
+     "Q_lpm": 7.002363076812645,
+     "H_engate_mca": 8.158357588164034,
+     "V_solucao_L": 14.00472615362529,
+     "m_acido_g": 70.02363076812645,
+     "V_enxague_L": 1.1942832463307151,
+     "Re_min": 2477.177441930781,
+     "laminar": false
+    },
+    "teto": {
+     "Q_lpm": 7.499542468252807,
+     "H_engate_mca": 12.18902942080403,
+     "V_solucao_L": 14.999084936505614,
+     "m_acido_g": 74.99542468252807,
+     "V_enxague_L": 0.5291830336838557,
+     "Re_min": 17133.898832800198,
+     "laminar": false
+    },
+    "ombros": {
+     "Q_lpm": 3.999765101104744,
+     "H_engate_mca": 13.213994165454643,
+     "V_solucao_L": 7.999530202209488,
+     "m_acido_g": 39.99765101104744,
+     "V_enxague_L": 0.9472999262486567,
+     "Re_min": 2476.419807099127,
+     "laminar": false
+    },
+    "diagonais": {
+     "Q_lpm": 2.999819571376582,
+     "H_engate_mca": 13.392882057604671,
+     "V_solucao_L": 5.999639142753164,
+     "m_acido_g": 29.99819571376582,
+     "V_enxague_L": 0.797158920704902,
+     "Re_min": 2476.49463943249,
+     "laminar": false
+    }
+   },
+   "V_solucao_total_L": 65.01274530897093,
+   "m_acido_total_g": 325.06372654485466,
+   "Q_bomba_servico_lpm": 11.004882436938692,
+   "H_bomba_servico_mca": 13.392882057604671,
+   "V_balde_L": 27.51220609234673,
+   "V_enxague_total_L": 5.106091884030264,
+   "pH": 2.392052975162066,
+   "CaCO3_capacity_g": 254.0258306517372
+  }
+ },
+ "espiral_2p/micro": {
+  "label": "2p-micro-gravidade-GLP-inverno",
+  "layout": "espiral_2p",
+  "ok": true,
+  "pump": "Schneider Subdrive Inline 1100",
+  "n_pumps": 1,
+  "p_set_bar": 2.3000000000000003,
+  "p_set_mca": 23.48224022634648,
+  "prv": {
+   "name": "Resideo D06F DN25",
+   "kvs": 5.8,
+   "set_bar": 2.9,
+   "set_mca": 29.60804202452382,
+   "relief_bar": 3.5,
+   "relief_mca": 35.73384382270116
+  },
+  "pipes": {
+   "supply": "PEX25",
+   "hot": "PEX25",
+   "dist": "SS22",
+   "branch": "SS18",
+   "riser": "SS18",
+   "ring": "SS12",
+   "zone": "PEX16"
+  },
+  "heater": "Rinnai REU-E271 FEH (27 L)",
+  "n_heaters": 2,
+  "heater_P_util_kW": 74.64660653809698,
+  "P_req_kW": 46.48040142189371,
+  "Q_micro_lpm": 28.028042538370144,
+  "Q_all_lpm": 28.028042538370144,
+  "Q_pernas_lpm": 17.045455073408526,
+  "Q_targets": [
+   28.0,
+   28.0
+  ],
+  "Q_hot_lpm": 28.028042538370144,
+  "x_hot": 1.0,
+  "T_cold": 17.0,
+  "T_hot": 41,
+  "heater_setpoint_C": 41,
+  "heater_T_req_C": 40.823295756615785,
+  "T_lock_C": 45.0,
+  "heater_lock": "manual REU-E271/331 (madeiramadeira 925124), sec. 8: trava do maximo em 45 C pelo menu H0 -> H1",
+  "T_box_C": 40.977953508835306,
+  "T_hot_arrival": 40.977953508835306,
+  "T_mix": 40.95684974098972,
+  "dT_line": 0.02204649116469426,
+  "line_loss_W": 42.68602588763575,
+  "thermal": {
+   "T_mix_nozzle": 40.780251787204556,
+   "dT_drop": 0.7802517872045556,
+   "d_drop_mm": 2.955430591694711,
+   "L_break_m": 0.1432543969410941,
+   "We": 1679.038874399449,
+   "Re_jet": 20669.962445184567,
+   "s_mean": 0.5195735461140031,
+   "s_min": 0.3711083695948724,
+   "s_max": 0.8681877175852566,
+   "T_arr_near": 40.22187603861188,
+   "T_arr_far": 39.482451356899524
+  },
+  "tafr": {
+   "model": "Heatguard ShowerSafe 24718",
+   "branches": {
+    "pernas": {
+     "n": 2,
+     "q_max_lpm": 17.045455073408526,
+     "dp_max_mca": 1.6185650712397446,
+     "cap_lpm": 27.254952000000003
+    },
+    "torso": {
+     "n": 1,
+     "q_max_lpm": 11.00261802252652,
+     "dp_max_mca": 2.6975221926662556,
+     "cap_lpm": 13.627476000000001
+    }
+   },
+   "trip_low_C": 46.11111111111111,
+   "trip_high_C": 48.333333333333336,
+   "margin_K": 1.1111111111111072,
+   "n_total": 3
+  },
+  "transient": {
+   "Q1_lpm": 28.028042538370144,
+   "Q2_lpm": 17.045455073408526,
+   "T_peak_step_C": 56.46348267171087,
+   "T_peak_restart_C": 97.0,
+   "t_s": 9.0,
+   "V_hot_L": 2.556818261011279
+  },
+  "torso": {
+   "micro": {
+    "Q_lpm": 11.00261802252652,
+    "p_nozzle_bar": 0.5967887908149989,
+    "p_nozzle_bar_min": 0.5838871595029397,
+    "p_nozzle_bar_max": 0.6129149047618998,
+    "p_venturi_in_bar": 0.8675108308830437,
+    "dp_venturi_perm_mca": 0.16596423733462054,
+    "dp_static_mixer_mca": 1.2342407058486886,
+    "dp_avb_mca": 0.12723320319736967,
+    "dp_ec_mca": 0.7120553386622829,
+    "n_nozzles": 11
+   },
+   "all": {
+    "Q_lpm": 11.00261802252652,
+    "p_nozzle_bar": 0.5967887908149989,
+    "p_nozzle_bar_min": 0.5838871595029397,
+    "p_nozzle_bar_max": 0.6129149047618998,
+    "p_venturi_in_bar": 0.8675108308830437,
+    "dp_venturi_perm_mca": 0.16596423733462054,
+    "dp_static_mixer_mca": 1.2342407058486886,
+    "dp_avb_mca": 0.12723320319736967,
+    "dp_ec_mca": 0.7120553386622829,
+    "n_nozzles": 11
+   },
+   "Q_ref_lpm": 11.0,
+   "venturi_dt_mm": 7.169892624061846
+  },
+  "regulators": {
+   "type": "E-LP",
+   "tol": 0.15,
+   "sets": {
+    "pernas": [
+     9.0,
+     8.0
+    ],
+    "torso": [
+     6.0,
+     5.0
+    ]
+   },
+   "flows_lpm": [
+    6.0,
+    5.0,
+    6.0,
+    5.0,
+    6.0
+   ],
+   "dh_act_mca": 2.570246820077008,
+   "dp_min_mca": 3.2798466678462646,
+   "q_ratio_min": 1.0002380020478652
+  },
+  "arcs": [
+   {
+    "k": 0,
+    "zone": "pernas",
+    "z": 0.251,
+    "n": 6,
+    "d_mm": 1.5230550457785774,
+    "q_lpm": 1.0
+   },
+   {
+    "k": 1,
+    "zone": "pernas",
+    "z": 0.553,
+    "n": 5,
+    "d_mm": 1.5419991914538933,
+    "q_lpm": 1.0
+   },
+   {
+    "k": 2,
+    "zone": "pernas",
+    "z": 0.856,
+    "n": 6,
+    "d_mm": 1.5630159948965794,
+    "q_lpm": 1.0
+   },
+   {
+    "k": 3,
+    "zone": "torso",
+    "z": 1.135,
+    "n": 5,
+    "d_mm": 1.5460606809694644,
+    "q_lpm": 1.0
+   },
+   {
+    "k": 4,
+    "zone": "torso",
+    "z": 1.392,
+    "n": 6,
+    "d_mm": 1.5630159948965792,
+    "q_lpm": 1.0
+   }
+  ],
+  "d_nozzles_mm": [
+   1.5231,
+   1.542,
+   1.563,
+   1.5461,
+   1.563
+  ],
+  "d_zone_mm": {},
+  "requirements": {
+   "bicos_pernas": 16.388574034856497,
+   "bicos_torso": 20.15784666247799,
+   "aquecedor_p_min": 6.0412194279623765
+  },
+  "v_jet": 8.678425663678869,
+  "n_micro": 28,
+  "uniform_micro": {
+   "mean_lpm": 1.001001519227505,
+   "min_max": 0.9963193520534723,
+   "cv": 0.001090226593456295,
+   "cu": 0.999140238369322,
+   "eu": 0.9986477300141515
+  },
+  "uniform_micro_allopen": {
+   "mean_lpm": 1.001001519227505,
+   "min_max": 0.9963193520534723,
+   "cv": 0.001090226593456295,
+   "cu": 0.999140238369322,
+   "eu": 0.9986477300141515
+  },
+  "uniform_zones": {},
+  "warmup": {
+   "V_line_L": 2.2902210444669593,
+   "beta": 0.4845897070250907,
+   "t_min_s": 16.30024474427863,
+   "t_max_s": 21.776227034220433,
+   "waste_min_L": 7.614399217974764,
+   "waste_max_L": 10.17241696067227,
+   "E_line_kJ": 295.94167715108244,
+   "tau_cool_min": 102.60860143615704
+  },
+  "gas": {
+   "E_MJ": 27.888240853136228,
+   "qty": 0.6600330248376671,
+   "unit": "kg",
+   "cost": 6.53077292191301
+  },
+  "gas_total": {
+   "E_MJ": 28.18418253028731,
+   "qty": 0.6670370980373432,
+   "unit": "kg",
+   "cost": 6.600075532349497
+  },
+  "checks": {
+   "p_heater_in_mca": 18.83974049108017,
+   "heater_p_ok": true,
+   "heater_q_hot_min_lpm": 11.9,
+   "heater_ign_ok": true,
+   "heater_ign_verao_ok": true,
+   "Q_pernas_servico_lpm": 17.045455073408526,
+   "pernas_servico_ign_ok": true,
+   "heater_setpoint_C": 41,
+   "heater_lock_ok": true,
+   "T_box_C": 40.977953508835306,
+   "heater_q_min_any_lpm": 7.244318406198623,
+   "heater_off_ok": true,
+   "T_max_box_C": 45.0,
+   "transient": {
+    "Q1_lpm": 28.028042538370144,
+    "Q2_lpm": 17.045455073408526,
+    "T_peak_step_C": 56.46348267171087,
+    "T_peak_restart_C": 97.0,
+    "t_s": 9.0,
+    "V_hot_L": 2.556818261011279
+   },
+   "tafr": {
+    "pernas": {
+     "n": 2,
+     "q_max_lpm": 17.045455073408526,
+     "dp_max_mca": 1.6185650712397446,
+     "cap_lpm": 27.254952000000003
+    },
+    "torso": {
+     "n": 1,
+     "q_max_lpm": 11.00261802252652,
+     "dp_max_mca": 2.6975221926662556,
+     "cap_lpm": 13.627476000000001
+    }
+   },
+   "tafr_ok": true,
+   "tafr_trip_low_C": 46.11111111111111,
+   "tafr_trip_high_C": 48.333333333333336,
+   "tafr_margin_K": 1.1111111111111072,
+   "T_skin_ok": true,
+   "dh_rings_micro": [
+    6.685940246673432,
+    6.364232563762146,
+    6.029687471258819,
+    6.2817843819835115,
+    6.013739479111405
+   ],
+   "dh_rings_all": [
+    6.685940246673432,
+    6.364232563762146,
+    6.029687471258819,
+    6.2817843819835115,
+    6.013739479111405
+   ],
+   "dh_zones_all": {},
+   "h_noz_min": 6.0029365616647645,
+   "jet_ok": true,
+   "reg_ok": true,
+   "reg_dp_min_mca": 3.2798466678462646,
+   "reg_q_ratio_min": 1.0002380020478652,
+   "reg_dh_act_mca": 2.570246820077008,
+   "v_max": 1.8357207881364288,
+   "v_max_link": "succao",
+   "v_lines": {
+    "linha_quente": 1.8357207881364288,
+    "linha_quente_entrada": 1.8357207881364288
+   },
+   "v_ok": true,
+   "pump_q_lpm": 28.028042538370144,
+   "pump_q_micro_lpm": 28.028042538370144,
+   "pump_H": 20.892491651535916,
+   "pump_H_max_at_q": 42,
+   "pump_margin_mca": 21.107508348464084,
+   "pump_P_hid_W": 95.59167338976309,
+   "pump_P2_W": 882.6,
+   "pump_power_ok": true,
+   "pump_range_ok": true,
+   "static_normal_mca": 23.78224022634648,
+   "static_failure_no_prv_mca": 51.8,
+   "prv_drop_fail_bar": 2.1442376390946767,
+   "prv_drop_ok": true,
+   "static_prv_fail_mca": 32.97094292361248,
+   "static_relief_mca": 39.60722820497128,
+   "relief_ratio_ok": true,
+   "static_max_mca": 39.60722820497128,
+   "prv_open_ok": true,
+   "static_ok": true,
+   "NPSHa": 9.6940728315126,
+   "H_split_req": 20.15784666247799,
+   "H_split_req_by": "bicos_torso",
+   "H_src_min_sem_bomba": 22.96781030873575,
+   "hammer": [
+    {
+     "a": 303.20497922178555,
+     "t_crit": 0.06926007631503675,
+     "dp_kPa": 382.35172682636545,
+     "dp_mca": 39.31019925343007,
+     "dp_joukowsky_kPa": 552.0521304181046,
+     "line": "quente",
+     "pipe": "PEX25",
+     "V": 1.8357207881364288,
+     "L": 10.5,
+     "t_close_min_s": 0.19251455016938201,
+     "dp_1s_kPa": 38.502910033876404,
+     "dp_1s_eff_kPa": 192.514550169382,
+     "t_close_spec_s": 2.0,
+     "dp_spec_eff_kPa": 96.257275084691,
+     "t_close_req_s": 0.9625727508469101
+    }
+   ],
+   "dp_tafr_trip_kPa": 552.0521304181046,
+   "hammer_ok": true,
+   "mass_res": 5.421010862427522e-20,
+   "failed": [],
+   "ok": true
+  },
+  "purge": {
+   "Q_lpm": 11.002618022526518,
+   "V_total_L": 3.0684510270119048,
+   "t_s": 16.73302310811641,
+   "V_line_L": 0.8249020972130474,
+   "V_pistao_L": 1.9145445480111278,
+   "V_dispersao_L": 0.3550357587599548,
+   "V_stub_L": 0.7228616956454018,
+   "V_pocket_L": 0.0760090245954208,
+   "worst_outlet": "A4_b5",
+   "Re_min": 2906.928315980991,
+   "L_stub_mm": 5.35,
+   "V_stubs_mL": 1.9242930445658,
+   "kappa": 0.03,
+   "t_stub_s": 3.941943785554115
+  },
+  "cip": {
+   "ramos": {
+    "pernas": {
+     "Q_lpm": 17.025424515843625,
+     "H_engate_mca": 6.84828554433814,
+     "V_solucao_L": 34.05084903168725,
+     "m_acido_g": 170.25424515843625,
+     "V_enxague_L": 3.2551905842287705,
+     "Re_min": 2478.3488359364223,
+     "laminar": false
+    },
+    "torso": {
+     "Q_lpm": 11.002618022526518,
+     "H_engate_mca": 8.918867968908954,
+     "V_solucao_L": 22.005236045053035,
+     "m_acido_g": 110.02618022526518,
+     "V_enxague_L": 2.314127906537612,
+     "Re_min": 2475.2029671508803,
+     "laminar": false
+    }
+   },
+   "V_solucao_total_L": 56.05608507674029,
+   "m_acido_total_g": 280.2804253837014,
+   "Q_bomba_servico_lpm": 17.025424515843625,
+   "H_bomba_servico_mca": 8.918867968908954,
+   "V_balde_L": 42.56356128960906,
+   "V_enxague_total_L": 5.569318490766383,
+   "pH": 2.392052975162066,
+   "CaCO3_capacity_g": 219.0292612168541
+  }
+ },
+ "espiral_2p/hibrido": {
+  "label": "2p-hibrido-gravidade-GLP-inverno",
+  "layout": "espiral_2p",
+  "ok": true,
+  "pump": "Schneider Subdrive Inline 1100",
+  "n_pumps": 1,
+  "p_set_bar": 2.2,
+  "p_set_mca": 22.46127325998359,
+  "prv": {
+   "name": "Resideo D06F DN40",
+   "kvs": 12.6,
+   "set_bar": 2.9,
+   "set_mca": 29.60804202452382,
+   "relief_bar": 3.5,
+   "relief_mca": 35.73384382270116
+  },
+  "pipes": {
+   "supply": "PEX40",
+   "hot": "PEX40",
+   "dist": "SS28",
+   "branch": "SS18",
+   "riser": "SS18",
+   "ring": "SS12",
+   "zone": "PEX20"
+  },
+  "heater": "Rinnai REU-E351 FEA (35 L)",
+  "n_heaters": 2,
+  "heater_P_util_kW": 96.764119586422,
+  "P_req_kW": 89.58737891816249,
+  "Q_micro_lpm": 28.059220003549427,
+  "Q_all_lpm": 54.02188428683843,
+  "Q_pernas_lpm": 17.049205174029737,
+  "Q_targets": [
+   28.0,
+   54.0
+  ],
+  "Q_hot_lpm": 54.02188428683843,
+  "x_hot": 1.0,
+  "T_cold": 17.0,
+  "T_hot": 41,
+  "heater_setpoint_C": 41,
+  "heater_T_req_C": 40.80941934750498,
+  "T_lock_C": 45.0,
+  "heater_lock": "manual REU-E351 FEA (madeiramadeira 983431), sec. 8a: trava do maximo em 45 C por chave DIP (assistencia tecnica Rinnai)",
+  "T_box_C": 40.984266492598124,
+  "T_hot_arrival": 40.984266492598124,
+  "T_mix": 40.970750610543135,
+  "dT_line": 0.015733507401876068,
+  "line_loss_W": 58.714890656814276,
+  "thermal": {
+   "T_mix_nozzle": 40.780251787204556,
+   "dT_drop": 0.7802517872045556,
+   "d_drop_mm": 2.955430591694711,
+   "L_break_m": 0.1432543969410941,
+   "We": 1679.038874399449,
+   "Re_jet": 20669.962445184567,
+   "s_mean": 0.5195735461140031,
+   "s_min": 0.3711083695948724,
+   "s_max": 0.8681877175852566,
+   "T_arr_near": 40.22187603861188,
+   "T_arr_far": 39.482451356899524
+  },
+  "tafr": {
+   "model": "Heatguard ShowerSafe 24718",
+   "branches": {
+    "pernas": {
+     "n": 2,
+     "q_max_lpm": 17.049205174029737,
+     "dp_max_mca": 1.6192773373009188,
+     "cap_lpm": 27.254952000000003
+    },
+    "torso": {
+     "n": 1,
+     "q_max_lpm": 11.01485379758849,
+     "dp_max_mca": 2.703525241666224,
+     "cap_lpm": 13.627476000000001
+    },
+    "teto": {
+     "n": 2,
+     "q_max_lpm": 14.997808943101278,
+     "dp_max_mca": 1.2530505659551598,
+     "cap_lpm": 27.254952000000003
+    },
+    "ombros": {
+     "n": 1,
+     "q_max_lpm": 5.999150768568024,
+     "dp_max_mca": 0.8019596320061204,
+     "cap_lpm": 13.627476000000001
+    },
+    "diagonais": {
+     "n": 1,
+     "q_max_lpm": 4.999276945266613,
+     "dp_max_mca": 0.5569129885244284,
+     "cap_lpm": 13.627476000000001
+    }
+   },
+   "trip_low_C": 46.11111111111111,
+   "trip_high_C": 48.333333333333336,
+   "margin_K": 1.1111111111111072,
+   "n_total": 7
+  },
+  "transient": {
+   "Q1_lpm": 54.02188428683843,
+   "Q2_lpm": 17.049205174029737,
+   "T_peak_step_C": 93.04608013393252,
+   "T_peak_restart_C": 97.0,
+   "t_s": 9.0,
+   "V_hot_L": 2.5573807761044605
+  },
+  "torso": {
+   "micro": {
+    "Q_lpm": 11.01485379758849,
+    "p_nozzle_bar": 0.5981130207958033,
+    "p_nozzle_bar_min": 0.5852078304860752,
+    "p_nozzle_bar_max": 0.6142441026311498,
+    "p_venturi_in_bar": 0.8692198564936054,
+    "dp_venturi_perm_mca": 0.16633061999798895,
+    "dp_static_mixer_mca": 1.2369800754218738,
+    "dp_avb_mca": 0.1275163471712333,
+    "dp_ec_mca": 0.7125272452853888,
+    "n_nozzles": 11
+   },
+   "all": {
+    "Q_lpm": 11.001678186116882,
+    "p_nozzle_bar": 0.5966836357685786,
+    "p_nozzle_bar_min": 0.5837823475179964,
+    "p_nozzle_bar_max": 0.6128091630886944,
+    "p_venturi_in_bar": 0.8673735126047515,
+    "dp_venturi_perm_mca": 0.16593551641238,
+    "dp_static_mixer_mca": 1.234028946363668,
+    "dp_avb_mca": 0.12721146777231343,
+    "dp_ec_mca": 0.7120191129538558,
+    "n_nozzles": 11
+   },
+   "Q_ref_lpm": 11.0,
+   "venturi_dt_mm": 7.169892624061846
+  },
+  "regulators": {
+   "type": "E-LP",
+   "tol": 0.15,
+   "sets": {
+    "pernas": [
+     9.0,
+     8.0
+    ],
+    "torso": [
+     6.0,
+     5.0
+    ]
+   },
+   "flows_lpm": [
+    6.0,
+    5.0,
+    6.0,
+    5.0,
+    6.0
+   ],
+   "dh_act_mca": 2.5702608800119218,
+   "dp_min_mca": 3.0251259987113563,
+   "q_ratio_min": 1.0001525623742618
+  },
+  "arcs": [
+   {
+    "k": 0,
+    "zone": "pernas",
+    "z": 0.251,
+    "n": 6,
+    "d_mm": 1.5230551023189005,
+    "q_lpm": 1.0
+   },
+   {
+    "k": 1,
+    "zone": "pernas",
+    "z": 0.553,
+    "n": 5,
+    "d_mm": 1.5419992605201849,
+    "q_lpm": 1.0
+   },
+   {
+    "k": 2,
+    "zone": "pernas",
+    "z": 0.856,
+    "n": 6,
+    "d_mm": 1.56301596358745,
+    "q_lpm": 1.0
+   },
+   {
+    "k": 3,
+    "zone": "torso",
+    "z": 1.135,
+    "n": 5,
+    "d_mm": 1.5460607085724292,
+    "q_lpm": 1.0
+   },
+   {
+    "k": 4,
+    "zone": "torso",
+    "z": 1.392,
+    "n": 6,
+    "d_mm": 1.5630159635874497,
+    "q_lpm": 1.0
+   }
+  ],
+  "d_nozzles_mm": [
+   1.5231,
+   1.542,
+   1.563,
+   1.5461,
+   1.563
+  ],
+  "d_zone_mm": {
+   "teto:0.5": 0.935,
+   "teto:0.8": 1.1827,
+   "ombros:1": 1.2912,
+   "diagonais:1": 1.2904
+  },
+  "requirements": {
+   "bicos_pernas": 15.812833792944165,
+   "bicos_torso": 19.58210199557498,
+   "bicos_teto": 13.309124663141677,
+   "bicos_ombros": 12.148346583312833,
+   "bicos_diagonais": 12.112953116237144,
+   "aquecedor_p_min": 5.745914682991291
+  },
+  "v_jet": 8.678425663678869,
+  "n_micro": 28,
+  "uniform_micro": {
+   "mean_lpm": 1.002115000126765,
+   "min_max": 0.9963421123780347,
+   "cv": 0.001092454676641848,
+   "cu": 0.9991315258328666,
+   "eu": 0.9986486863001914
+  },
+  "uniform_micro_allopen": {
+   "mean_lpm": 1.0009159867822326,
+   "min_max": 0.9963176122168652,
+   "cv": 0.001090092506754257,
+   "cu": 0.9991405121962331,
+   "eu": 0.9986476701576407
+  },
+  "uniform_zones": {
+   "teto": {
+    "mean_lpm": 0.6249087059625533,
+    "min_max": 0.6250000000000001,
+    "cv": 0.23664319132398462,
+    "cu": 0.7666666666666667,
+    "eu": 0.8000000000000003
+   },
+   "ombros": {
+    "mean_lpm": 0.9998584614280038,
+    "min_max": 0.9989436211657051,
+    "cv": 0.0004586644757111309,
+    "cu": 0.9995743971819002,
+    "eu": 0.9995813509961415
+   },
+   "diagonais": {
+    "mean_lpm": 0.9998553890533227,
+    "min_max": 0.9989462535693734,
+    "cv": 0.0003886770000071,
+    "cu": 0.9996973498475691,
+    "eu": 0.9997020816591556
+   }
+  },
+  "warmup": {
+   "V_line_L": 5.944678698755287,
+   "beta": 0.4707588355611387,
+   "t_min_s": 15.276598185069156,
+   "t_max_s": 20.114397580202024,
+   "waste_min_L": 13.754510324172198,
+   "waste_max_L": 18.110294309618943,
+   "E_line_kJ": 761.0131078269377,
+   "tau_cool_min": 191.8377387767213
+  },
+  "gas": {
+   "E_MJ": 53.75242735089749,
+   "qty": 1.2721626080187138,
+   "unit": "kg",
+   "cost": 12.587559713034397
+  },
+  "gas_total": {
+   "E_MJ": 54.51344045872443,
+   "qty": 1.2901735605970885,
+   "unit": "kg",
+   "cost": 12.765771161507962
+  },
+  "checks": {
+   "p_heater_in_mca": 18.297595970419877,
+   "heater_p_ok": true,
+   "heater_q_hot_min_lpm": 11.9,
+   "heater_ign_ok": true,
+   "heater_ign_verao_ok": true,
+   "Q_pernas_servico_lpm": 17.049205174029737,
+   "pernas_servico_ign_ok": true,
+   "heater_setpoint_C": 41,
+   "heater_lock_ok": true,
+   "T_box_C": 40.984266492598124,
+   "heater_q_min_any_lpm": 7.245912198962638,
+   "heater_off_ok": true,
+   "T_max_box_C": 45.0,
+   "transient": {
+    "Q1_lpm": 54.02188428683843,
+    "Q2_lpm": 17.049205174029737,
+    "T_peak_step_C": 93.04608013393252,
+    "T_peak_restart_C": 97.0,
+    "t_s": 9.0,
+    "V_hot_L": 2.5573807761044605
+   },
+   "tafr": {
+    "pernas": {
+     "n": 2,
+     "q_max_lpm": 17.049205174029737,
+     "dp_max_mca": 1.6192773373009188,
+     "cap_lpm": 27.254952000000003
+    },
+    "torso": {
+     "n": 1,
+     "q_max_lpm": 11.01485379758849,
+     "dp_max_mca": 2.703525241666224,
+     "cap_lpm": 13.627476000000001
+    },
+    "teto": {
+     "n": 2,
+     "q_max_lpm": 14.997808943101278,
+     "dp_max_mca": 1.2530505659551598,
+     "cap_lpm": 27.254952000000003
+    },
+    "ombros": {
+     "n": 1,
+     "q_max_lpm": 5.999150768568024,
+     "dp_max_mca": 0.8019596320061204,
+     "cap_lpm": 13.627476000000001
+    },
+    "diagonais": {
+     "n": 1,
+     "q_max_lpm": 4.999276945266613,
+     "dp_max_mca": 0.5569129885244284,
+     "cap_lpm": 13.627476000000001
+    }
+   },
+   "tafr_ok": true,
+   "tafr_trip_low_C": 46.11111111111111,
+   "tafr_trip_high_C": 48.333333333333336,
+   "tafr_margin_K": 1.1111111111111072,
+   "T_skin_ok": true,
+   "dh_rings_micro": [
+    6.700130260077398,
+    6.378372203837346,
+    6.043760368506412,
+    6.295444588859106,
+    6.027377222323627
+   ],
+   "dh_rings_all": [
+    6.68484977563597,
+    6.363145801575563,
+    6.028607580604965,
+    6.280735279116008,
+    6.012693102585996
+   ],
+   "dh_zones_all": {
+    "teto": 11.731698242479416,
+    "ombros": 12.892265633808126,
+    "diagonais": 12.927565064328466
+   },
+   "h_noz_min": 6.00189174896868,
+   "jet_ok": true,
+   "reg_ok": true,
+   "reg_dp_min_mca": 3.0251259987113563,
+   "reg_q_ratio_min": 1.0001525623742618,
+   "reg_dh_act_mca": 2.5702608800119218,
+   "v_max": 1.7492370441464693,
+   "v_max_link": "dist",
+   "v_lines": {
+    "linha_quente": 1.363115326102057,
+    "linha_quente_entrada": 1.363115326102057
+   },
+   "v_ok": true,
+   "pump_q_lpm": 54.02188428683843,
+   "pump_q_micro_lpm": 28.059220003549427,
+   "pump_H": 18.364409953461163,
+   "pump_H_max_at_q": 42,
+   "pump_margin_mca": 23.635590046538837,
+   "pump_P_hid_W": 161.95104937889508,
+   "pump_P2_W": 882.6,
+   "pump_power_ok": true,
+   "pump_range_ok": true,
+   "static_normal_mca": 22.76127325998359,
+   "static_failure_no_prv_mca": 51.8,
+   "prv_drop_fail_bar": 2.1442376390946767,
+   "prv_drop_ok": true,
+   "static_prv_fail_mca": 32.97094292361248,
+   "static_relief_mca": 39.60722820497128,
+   "relief_ratio_ok": true,
+   "static_max_mca": 39.60722820497128,
+   "prv_open_ok": true,
+   "static_ok": true,
+   "NPSHa": 11.201187563224462,
+   "H_split_req": 19.58210199557498,
+   "H_split_req_by": "bicos_torso",
+   "H_src_min_sem_bomba": 20.77915282493663,
+   "hammer": [
+    {
+     "a": 300.93303173409595,
+     "t_crit": 0.06978296758913316,
+     "dp_kPa": 283.9154528111557,
+     "dp_mca": 29.189806761884228,
+     "dp_joukowsky_kPa": 406.8549427172369,
+     "line": "quente",
+     "pipe": "PEX40",
+     "V": 1.363115326102057,
+     "L": 10.5,
+     "t_close_min_s": 0.14295176887980268,
+     "dp_1s_kPa": 28.590353775960534,
+     "dp_1s_eff_kPa": 142.95176887980267,
+     "t_close_spec_s": 2.0,
+     "dp_spec_eff_kPa": 71.47588443990134,
+     "t_close_req_s": 0.7147588443990134
+    }
+   ],
+   "dp_tafr_trip_kPa": 406.8549427172369,
+   "hammer_ok": true,
+   "mass_res": 5.421010862427522e-20,
+   "failed": [],
+   "ok": true
+  },
+  "purge": {
+   "Q_lpm": 11.01485379758849,
+   "V_total_L": 3.0683699673104883,
+   "t_s": 16.713993796171426,
+   "V_line_L": 0.8249020972130474,
+   "V_pistao_L": 1.9145127928674108,
+   "V_dispersao_L": 0.3550015482703753,
+   "V_stub_L": 0.7228466015772814,
+   "V_pocket_L": 0.07600902459542082,
+   "worst_outlet": "A4_b5",
+   "Re_min": 2910.221816806517,
+   "L_stub_mm": 5.35,
+   "V_stubs_mL": 1.9242930445658,
+   "kappa": 0.03,
+   "t_stub_s": 3.9374826839855253
+  },
+  "cip": {
+   "ramos": {
+    "pernas": {
+     "Q_lpm": 17.02396944378564,
+     "H_engate_mca": 6.847156935348526,
+     "V_solucao_L": 34.04793888757128,
+     "m_acido_g": 170.23969443785637,
+     "V_enxague_L": 3.2552073598885634,
+     "Re_min": 2478.14684190789,
+     "laminar": false
+    },
+    "torso": {
+     "Q_lpm": 11.00167818611688,
+     "H_engate_mca": 8.917504872680235,
+     "V_solucao_L": 22.00335637223376,
+     "m_acido_g": 110.0167818611688,
+     "V_enxague_L": 2.3141332856432,
+     "Re_min": 2474.987453757658,
+     "laminar": false
+    },
+    "teto": {
+     "Q_lpm": 14.997808943101278,
+     "H_engate_mca": 13.915390208550118,
+     "V_solucao_L": 29.995617886202556,
+     "m_acido_g": 149.9780894310128,
+     "V_enxague_L": 1.6608605342079168,
+     "Re_min": 13801.133211245773,
+     "laminar": false
+    },
+    "ombros": {
+     "Q_lpm": 5.999150768568024,
+     "H_engate_mca": 14.602747503863272,
+     "V_solucao_L": 11.998301537136047,
+     "m_acido_g": 59.99150768568023,
+     "V_enxague_L": 1.7003734787615912,
+     "Re_min": 2475.439475208254,
+     "laminar": false
+    },
+    "diagonais": {
+     "Q_lpm": 4.999276945266613,
+     "H_engate_mca": 14.86194062907548,
+     "V_solucao_L": 9.998553890533225,
+     "m_acido_g": 49.992769452666124,
+     "V_enxague_L": 1.5164483967308136,
+     "Re_min": 2475.7308543548793,
+     "laminar": false
+    }
+   },
+   "V_solucao_total_L": 108.04376857367687,
+   "m_acido_total_g": 540.2188428683844,
+   "Q_bomba_servico_lpm": 17.02396944378564,
+   "H_bomba_servico_mca": 14.86194062907548,
+   "V_balde_L": 42.55992360946409,
+   "V_enxague_total_L": 10.447023055232085,
+   "pH": 2.392052975162066,
+   "CaCO3_capacity_g": 422.1619611391052
+  }
+ },
+ "cilindro_porta_1p/micro": {
+  "label": "1p-micro-gravidade-GLP-inverno",
+  "layout": "cilindro_porta_1p",
+  "ok": true,
+  "pump": "Schneider Subdrive Inline 1100",
+  "n_pumps": 1,
+  "p_set_bar": 2.1,
+  "p_set_mca": 21.440306293620697,
+  "prv": {
+   "name": "Resideo D06F DN25",
+   "kvs": 5.8,
+   "set_bar": 2.9,
+   "set_mca": 29.60804202452382,
+   "relief_bar": 3.5,
+   "relief_mca": 35.73384382270116
+  },
+  "pipes": {
+   "supply": "PEX20",
+   "hot": "PEX20",
+   "dist": "SS18",
+   "branch": "SS15",
+   "riser": "SS15",
+   "ring": "SS12",
+   "zone": "PEX16"
+  },
+  "heater": "Rinnai REU-E271 FEH (27 L)",
+  "n_heaters": 1,
+  "heater_P_util_kW": 37.32330326904849,
+  "P_req_kW": 29.854183390276287,
+  "Q_micro_lpm": 18.002304119878577,
+  "Q_all_lpm": 18.002304119878577,
+  "Q_pernas_lpm": 11.016598019245693,
+  "Q_targets": [
+   18.0,
+   18.0
+  ],
+  "Q_hot_lpm": 18.002304119878577,
+  "x_hot": 1.0,
+  "T_cold": 17.0,
+  "T_hot": 41,
+  "heater_setpoint_C": 41,
+  "heater_T_req_C": 40.62028767222244,
+  "T_lock_C": 45.0,
+  "heater_lock": "manual REU-E271/331 (madeiramadeira 925124), sec. 8: trava do maximo em 45 C pelo menu H0 -> H1",
+  "T_box_C": 40.97016724397747,
+  "T_hot_arrival": 40.97016724397747,
+  "T_mix": 40.942913703272346,
+  "dT_line": 0.029832756022528883,
+  "line_loss_W": 37.100141065494235,
+  "thermal": {
+   "T_mix_nozzle": 40.56365156208844,
+   "dT_drop": 0.5636515620884381,
+   "d_drop_mm": 2.955430591694711,
+   "L_break_m": 0.1432543969410941,
+   "We": 1679.038874399449,
+   "Re_jet": 20669.962445184567,
+   "s_mean": 0.3800000000000001,
+   "s_min": 0.37999999999999995,
+   "s_max": 0.38000000000000017,
+   "T_arr_near": 40.0000282818668,
+   "T_arr_far": 40.0000282818668
+  },
+  "tafr": {
+   "model": "Heatguard ShowerSafe 24718",
+   "branches": {
+    "pernas": {
+     "n": 1,
+     "q_max_lpm": 11.016598019245693,
+     "dp_max_mca": 2.7043815255028703,
+     "cap_lpm": 13.627476000000001
+    },
+    "torso": {
+     "n": 1,
+     "q_max_lpm": 7.00044070098938,
+     "dp_max_mca": 1.092002712068806,
+     "cap_lpm": 13.627476000000001
+    }
+   },
+   "trip_low_C": 46.11111111111111,
+   "trip_high_C": 48.333333333333336,
+   "margin_K": 1.1111111111111072,
+   "n_total": 2
+  },
+  "transient": {
+   "Q1_lpm": 18.002304119878577,
+   "Q2_lpm": 11.016598019245693,
+   "T_peak_step_C": 56.218577107224675,
+   "T_peak_restart_C": 97.0,
+   "t_s": 9.0,
+   "V_hot_L": 1.652489702886854
+  },
+  "torso": {
+   "micro": {
+    "Q_lpm": 7.00044070098938,
+    "p_nozzle_bar": 0.5948232716699403,
+    "p_nozzle_bar_min": 0.5836797665012913,
+    "p_nozzle_bar_max": 0.6096735365721266,
+    "p_venturi_in_bar": 0.793456997092932,
+    "dp_venturi_perm_mca": 0.15930014412018773,
+    "dp_static_mixer_mca": 0.5007252166060954,
+    "dp_avb_mca": 0.11818590171662825,
+    "dp_ec_mca": 0.6969765028610471,
+    "n_nozzles": 7
+   },
+   "all": {
+    "Q_lpm": 7.00044070098938,
+    "p_nozzle_bar": 0.5948232716699403,
+    "p_nozzle_bar_min": 0.5836797665012913,
+    "p_nozzle_bar_max": 0.6096735365721266,
+    "p_venturi_in_bar": 0.793456997092932,
+    "dp_venturi_perm_mca": 0.15930014412018773,
+    "dp_static_mixer_mca": 0.5007252166060954,
+    "dp_avb_mca": 0.11818590171662825,
+    "dp_ec_mca": 0.6969765028610471,
+    "n_nozzles": 7
+   },
+   "Q_ref_lpm": 7.0,
+   "venturi_dt_mm": 5.764894425975504
+  },
+  "regulators": {
+   "type": "E-LP",
+   "tol": 0.15,
+   "sets": {
+    "pernas": [
+     6.0,
+     5.0
+    ],
+    "torso": [
+     7.0
+    ]
+   },
+   "flows_lpm": [
+    4.0,
+    3.0,
+    4.0,
+    3.0,
+    4.0
+   ],
+   "dh_act_mca": 2.570232796266134,
+   "dp_min_mca": 2.757938053130534,
+   "q_ratio_min": 1.000062957284197
+  },
+  "arcs": [
+   {
+    "k": 0,
+    "zone": "pernas",
+    "z": 0.251,
+    "n": 4,
+    "d_mm": 1.523164068123022,
+    "q_lpm": 1.0
+   },
+   {
+    "k": 1,
+    "zone": "pernas",
+    "z": 0.553,
+    "n": 3,
+    "d_mm": 1.5427939773967845,
+    "q_lpm": 1.0
+   },
+   {
+    "k": 2,
+    "zone": "pernas",
+    "z": 0.856,
+    "n": 4,
+    "d_mm": 1.5635306091664676,
+    "q_lpm": 1.0
+   },
+   {
+    "k": 3,
+    "zone": "torso",
+    "z": 1.135,
+    "n": 3,
+    "d_mm": 1.5470109517812332,
+    "q_lpm": 1.0
+   },
+   {
+    "k": 4,
+    "zone": "torso",
+    "z": 1.392,
+    "n": 4,
+    "d_mm": 1.5635306091664676,
+    "q_lpm": 1.0
+   }
+  ],
+  "d_nozzles_mm": [
+   1.5232,
+   1.5428,
+   1.5635,
+   1.547,
+   1.5635
+  ],
+  "d_zone_mm": {},
+  "requirements": {
+   "bicos_pernas": 18.83448335314651,
+   "bicos_torso": 19.153971117985023,
+   "aquecedor_p_min": 6.121055043083983
+  },
+  "v_jet": 8.678425663678869,
+  "n_micro": 18,
+  "uniform_micro": {
+   "mean_lpm": 1.0001280066599207,
+   "min_max": 0.9993539420195403,
+   "cv": 0.00023325831742901953,
+   "cu": 0.9997757406635298,
+   "eu": 0.9997381600793538
+  },
+  "uniform_micro_allopen": {
+   "mean_lpm": 1.0001280066599207,
+   "min_max": 0.9993539420195403,
+   "cv": 0.00023325831742901953,
+   "cu": 0.9997757406635298,
+   "eu": 0.9997381600793538
+  },
+  "uniform_zones": {},
+  "warmup": {
+   "V_line_L": 1.4657414684588537,
+   "beta": 0.4845897070250908,
+   "t_min_s": 16.339317690974248,
+   "t_max_s": 21.834234328707886,
+   "waste_min_L": 4.902422769737177,
+   "waste_max_L": 6.55110877683487,
+   "E_line_kJ": 189.4026733766927,
+   "tau_cool_min": 75.54103161220122
+  },
+  "gas": {
+   "E_MJ": 17.912510034165773,
+   "qty": 0.42393667791907136,
+   "unit": "kg",
+   "cost": 4.194690375440781
+  },
+  "gas_total": {
+   "E_MJ": 18.101912707542468,
+   "qty": 0.42841928476686403,
+   "unit": "kg",
+   "cost": 4.239044046120132
+  },
+  "checks": {
+   "p_heater_in_mca": 17.22307592895664,
+   "heater_p_ok": true,
+   "heater_q_hot_min_lpm": 15.299999999999999,
+   "heater_ign_ok": true,
+   "heater_ign_verao_ok": true,
+   "Q_pernas_servico_lpm": 11.016598019245693,
+   "pernas_servico_ign_ok": true,
+   "heater_setpoint_C": 41,
+   "heater_lock_ok": true,
+   "T_box_C": 40.97016724397747,
+   "heater_q_min_any_lpm": 9.36410831635884,
+   "heater_off_ok": true,
+   "T_max_box_C": 45.0,
+   "transient": {
+    "Q1_lpm": 18.002304119878577,
+    "Q2_lpm": 11.016598019245693,
+    "T_peak_step_C": 56.218577107224675,
+    "T_peak_restart_C": 97.0,
+    "t_s": 9.0,
+    "V_hot_L": 1.652489702886854
+   },
+   "tafr": {
+    "pernas": {
+     "n": 1,
+     "q_max_lpm": 11.016598019245693,
+     "dp_max_mca": 2.7043815255028703,
+     "cap_lpm": 13.627476000000001
+    },
+    "torso": {
+     "n": 1,
+     "q_max_lpm": 7.00044070098938,
+     "dp_max_mca": 1.092002712068806,
+     "cap_lpm": 13.627476000000001
+    }
+   },
+   "tafr_ok": true,
+   "tafr_trip_low_C": 46.11111111111111,
+   "tafr_trip_high_C": 48.333333333333336,
+   "tafr_margin_K": 1.1111111111111072,
+   "T_skin_ok": true,
+   "dh_rings_micro": [
+    6.667155283920364,
+    6.334351888637367,
+    6.005039299510621,
+    6.264218795283355,
+    6.003675899972606
+   ],
+   "dh_rings_all": [
+    6.667155283920364,
+    6.334351888637367,
+    6.005039299510621,
+    6.264218795283355,
+    6.003675899972606
+   ],
+   "dh_zones_all": {},
+   "h_noz_min": 6.000771530692811,
+   "jet_ok": true,
+   "reg_ok": true,
+   "reg_dp_min_mca": 2.757938053130534,
+   "reg_q_ratio_min": 1.000062957284197,
+   "reg_dh_act_mca": 2.570232796266134,
+   "v_max": 1.8423068979695654,
+   "v_max_link": "succao",
+   "v_lines": {
+    "linha_quente": 1.8423068979695654,
+    "linha_quente_entrada": 1.8423068979695654
+   },
+   "v_ok": true,
+   "pump_q_lpm": 18.002304119878577,
+   "pump_q_micro_lpm": 18.002304119878577,
+   "pump_H": 19.319930032944782,
+   "pump_H_max_at_q": 42,
+   "pump_margin_mca": 22.680069967055218,
+   "pump_P_hid_W": 56.77677265551301,
+   "pump_P2_W": 882.6,
+   "pump_power_ok": true,
+   "pump_range_ok": true,
+   "static_normal_mca": 21.740306293620698,
+   "static_failure_no_prv_mca": 51.8,
+   "prv_drop_fail_bar": 2.1442376390946767,
+   "prv_drop_ok": true,
+   "static_prv_fail_mca": 32.97094292361248,
+   "static_relief_mca": 39.60722820497128,
+   "relief_ratio_ok": true,
+   "static_max_mca": 39.60722820497128,
+   "prv_open_ok": true,
+   "static_ok": true,
+   "NPSHa": 9.22470051737795,
+   "H_split_req": 19.153971117985023,
+   "H_split_req_by": "bicos_torso",
+   "H_src_min_sem_bomba": 22.491529560459522,
+   "hammer": [
+    {
+     "a": 303.2049792217856,
+     "t_crit": 0.06926007631503674,
+     "dp_kPa": 383.7235097707229,
+     "dp_mca": 39.451234475953434,
+     "dp_joukowsky_kPa": 554.0327562235366,
+     "line": "quente",
+     "pipe": "PEX20",
+     "V": 1.8423068979695654,
+     "L": 10.5,
+     "t_close_min_s": 0.19320524451684842,
+     "dp_1s_kPa": 38.641048903369686,
+     "dp_1s_eff_kPa": 193.2052445168484,
+     "t_close_spec_s": 2.0,
+     "dp_spec_eff_kPa": 96.6026222584242,
+     "t_close_req_s": 0.9660262225842421
+    }
+   ],
+   "dp_tafr_trip_kPa": 554.0327562235366,
+   "hammer_ok": true,
+   "mass_res": 1.3552527156068805e-20,
+   "failed": [],
+   "ok": true
+  },
+  "purge": {
+   "Q_lpm": 7.00044070098938,
+   "V_total_L": 1.8508128382954712,
+   "t_s": 15.863111344123467,
+   "V_line_L": 0.5402844503727736,
+   "V_pistao_L": 1.0891546287371143,
+   "V_dispersao_L": 0.2259465878192483,
+   "V_stub_L": 0.45970259714368755,
+   "V_pocket_L": 0.07600902459542082,
+   "worst_outlet": "A4_b0",
+   "Re_min": 2908.3182090543314,
+   "L_stub_mm": 5.35,
+   "V_stubs_mL": 1.9242930445658,
+   "kappa": 0.03,
+   "t_stub_s": 3.940059920045182
+  },
+  "cip": {
+   "ramos": {
+    "pernas": {
+     "Q_lpm": 11.001863418889197,
+     "H_engate_mca": 6.810150291358404,
+     "V_solucao_L": 22.003726837778395,
+     "m_acido_g": 110.01863418889198,
+     "V_enxague_L": 1.8795710574891982,
+     "Re_min": 2476.6675357218373,
+     "laminar": false
+    },
+    "torso": {
+     "Q_lpm": 7.00044070098938,
+     "H_engate_mca": 8.157476808772916,
+     "V_solucao_L": 14.00088140197876,
+     "m_acido_g": 70.0044070098938,
+     "V_enxague_L": 1.3480161330786815,
+     "Re_min": 2476.3864388726433,
+     "laminar": false
+    }
+   },
+   "V_solucao_total_L": 36.004608239757154,
+   "m_acido_total_g": 180.02304119878576,
+   "Q_bomba_servico_lpm": 11.001863418889197,
+   "H_bomba_servico_mca": 8.157476808772916,
+   "V_balde_L": 27.504658547222995,
+   "V_enxague_total_L": 3.2275871905678795,
+   "pH": 2.392052975162066,
+   "CaCO3_capacity_g": 140.68165360389185
+  }
+ },
+ "cilindro_porta_1p/hibrido": {
+  "label": "1p-hibrido-gravidade-GLP-inverno",
+  "layout": "cilindro_porta_1p",
+  "ok": true,
+  "pump": "Schneider Subdrive Inline 1100",
+  "n_pumps": 1,
+  "p_set_bar": 1.9000000000000001,
+  "p_set_mca": 19.398372360894918,
+  "prv": {
+   "name": "Resideo D06F DN40",
+   "kvs": 12.6,
+   "set_bar": 2.9,
+   "set_mca": 29.60804202452382,
+   "relief_bar": 3.5,
+   "relief_mca": 35.73384382270116
+  },
+  "pipes": {
+   "supply": "PEX32",
+   "hot": "PEX32",
+   "dist": "SS22",
+   "branch": "SS15",
+   "riser": "SS15",
+   "ring": "SS12",
+   "zone": "PEX16"
+  },
+  "heater": "Rinnai REU-E271 FEH (27 L)",
+  "n_heaters": 2,
+  "heater_P_util_kW": 74.64660653809698,
+  "P_req_kW": 53.90702922961757,
+  "Q_micro_lpm": 18.02250840585575,
+  "Q_all_lpm": 32.506356703993504,
+  "Q_pernas_lpm": 11.016874489417802,
+  "Q_targets": [
+   18.0,
+   32.5
+  ],
+  "Q_hot_lpm": 32.506356703993504,
+  "x_hot": 1.0,
+  "T_cold": 17.0,
+  "T_hot": 41,
+  "heater_setpoint_C": 41,
+  "heater_T_req_C": 40.60362881260579,
+  "T_lock_C": 45.0,
+  "heater_lock": "manual REU-E271/331 (madeiramadeira 925124), sec. 8: trava do maximo em 45 C pelo menu H0 -> H1",
+  "T_box_C": 40.97760415685118,
+  "T_hot_arrival": 40.97760415685118,
+  "T_mix": 40.9596739478697,
+  "dT_line": 0.02239584314882137,
+  "line_loss_W": 50.290878057488136,
+  "thermal": {
+   "T_mix_nozzle": 40.56365156208844,
+   "dT_drop": 0.5636515620884381,
+   "d_drop_mm": 2.955430591694711,
+   "L_break_m": 0.1432543969410941,
+   "We": 1679.038874399449,
+   "Re_jet": 20669.962445184567,
+   "s_mean": 0.3800000000000001,
+   "s_min": 0.37999999999999995,
+   "s_max": 0.38000000000000017,
+   "T_arr_near": 40.0000282818668,
+   "T_arr_far": 40.0000282818668
+  },
+  "tafr": {
+   "model": "Heatguard ShowerSafe 24718",
+   "branches": {
+    "pernas": {
+     "n": 1,
+     "q_max_lpm": 11.016874489417802,
+     "dp_max_mca": 2.7045172643591524,
+     "cap_lpm": 13.627476000000001
+    },
+    "torso": {
+     "n": 1,
+     "q_max_lpm": 7.008300852938408,
+     "dp_max_mca": 1.0944563078683134,
+     "cap_lpm": 13.627476000000001
+    },
+    "teto": {
+     "n": 1,
+     "q_max_lpm": 7.499543613577453,
+     "dp_max_mca": 1.2532641735324805,
+     "cap_lpm": 13.627476000000001
+    },
+    "ombros": {
+     "n": 1,
+     "q_max_lpm": 3.9997657369691413,
+     "dp_max_mca": 0.35648566136126225,
+     "cap_lpm": 13.627476000000001
+    },
+    "diagonais": {
+     "n": 1,
+     "q_max_lpm": 2.999820060396458,
+     "dp_max_mca": 0.20052261735916102,
+     "cap_lpm": 13.627476000000001
+    }
+   },
+   "trip_low_C": 46.11111111111111,
+   "trip_high_C": 48.333333333333336,
+   "margin_K": 1.1111111111111072,
+   "n_total": 5
+  },
+  "transient": {
+   "Q1_lpm": 32.506356703993504,
+   "Q2_lpm": 11.016874489417802,
+   "T_peak_step_C": 87.81432775196045,
+   "T_peak_restart_C": 97.0,
+   "t_s": 9.0,
+   "V_hot_L": 1.6525311734126702
+  },
+  "torso": {
+   "micro": {
+    "Q_lpm": 7.008300852938408,
+    "p_nozzle_bar": 0.5961553173105111,
+    "p_nozzle_bar_min": 0.5850105809340538,
+    "p_nozzle_bar_max": 0.6110071552248443,
+    "p_venturi_in_bar": 0.7950146345738434,
+    "dp_venturi_perm_mca": 0.15965650837206494,
+    "dp_static_mixer_mca": 0.5018464897518318,
+    "dp_avb_mca": 0.11845145090328141,
+    "dp_ec_mca": 0.6974190848388024,
+    "n_nozzles": 7
+   },
+   "all": {
+    "Q_lpm": 7.002355989272533,
+    "p_nozzle_bar": 0.595144797211714,
+    "p_nozzle_bar_min": 0.5840010047442643,
+    "p_nozzle_bar_max": 0.6099954290366628,
+    "p_venturi_in_bar": 0.7938316946591901,
+    "dp_venturi_perm_mca": 0.1593866881724914,
+    "dp_static_mixer_mca": 0.500997704104542,
+    "dp_avb_mca": 0.11825058079841685,
+    "dp_ec_mca": 0.6970843013306948,
+    "n_nozzles": 7
+   },
+   "Q_ref_lpm": 7.0,
+   "venturi_dt_mm": 5.764894425975504
+  },
+  "regulators": {
+   "type": "E-LP",
+   "tol": 0.15,
+   "sets": {
+    "pernas": [
+     6.0,
+     5.0
+    ],
+    "torso": [
+     7.0
+    ]
+   },
+   "flows_lpm": [
+    4.0,
+    3.0,
+    4.0,
+    3.0,
+    4.0
+   ],
+   "dh_act_mca": 2.5702497054614106,
+   "dp_min_mca": 3.5737293699198336,
+   "q_ratio_min": 1.0003365698960762
+  },
+  "arcs": [
+   {
+    "k": 0,
+    "zone": "pernas",
+    "z": 0.251,
+    "n": 4,
+    "d_mm": 1.5231641421292141,
+    "q_lpm": 1.0
+   },
+   {
+    "k": 1,
+    "zone": "pernas",
+    "z": 0.553,
+    "n": 3,
+    "d_mm": 1.5427940372675955,
+    "q_lpm": 1.0
+   },
+   {
+    "k": 2,
+    "zone": "pernas",
+    "z": 0.856,
+    "n": 4,
+    "d_mm": 1.5635305458789561,
+    "q_lpm": 1.0
+   },
+   {
+    "k": 3,
+    "zone": "torso",
+    "z": 1.135,
+    "n": 3,
+    "d_mm": 1.5470109473964921,
+    "q_lpm": 1.0
+   },
+   {
+    "k": 4,
+    "zone": "torso",
+    "z": 1.392,
+    "n": 4,
+    "d_mm": 1.5635305458789563,
+    "q_lpm": 1.0
+   }
+  ],
+  "d_nozzles_mm": [
+   1.5232,
+   1.5428,
+   1.5635,
+   1.547,
+   1.5635
+  ],
+  "d_zone_mm": {
+   "teto:0.5": 0.9875,
+   "teto:0.8": 1.2491,
+   "ombros:1": 1.3296,
+   "diagonais:1": 1.3298
+  },
+  "requirements": {
+   "bicos_pernas": 16.08176974862314,
+   "bicos_torso": 16.401252756957987,
+   "bicos_teto": 12.981304406626665,
+   "bicos_ombros": 10.936987701123451,
+   "bicos_diagonais": 10.942869875204716,
+   "aquecedor_p_min": 5.739918078500994
+  },
+  "v_jet": 8.678425663678869,
+  "n_micro": 18,
+  "uniform_micro": {
+   "mean_lpm": 1.001250466991986,
+   "min_max": 0.9993686180440379,
+   "cv": 0.00023754590715667953,
+   "cu": 0.9997737829262149,
+   "eu": 0.999734248059381
+  },
+  "uniform_micro_allopen": {
+   "mean_lpm": 1.0004015162805808,
+   "min_max": 0.9993592608224527,
+   "cv": 0.00023378168633242908,
+   "cu": 0.9997752063908254,
+   "eu": 0.9997373367823621
+  },
+  "uniform_zones": {
+   "teto": {
+    "mean_lpm": 0.6249619677981211,
+    "min_max": 0.625,
+    "cv": 0.23664319132398456,
+    "cu": 0.7666666666666668,
+    "eu": 0.8
+   },
+   "ombros": {
+    "mean_lpm": 0.9999414342422853,
+    "min_max": 0.999746881673652,
+    "cv": 0.00012657518242319176,
+    "cu": 0.9998734248175768,
+    "eu": 0.9998734248175768
+   },
+   "diagonais": {
+    "mean_lpm": 0.9999400201321527,
+    "min_max": 0.9997467221338404,
+    "cv": 0.00011701189339906342,
+    "cu": 0.9998897546837892,
+    "eu": 0.9999120482241092
+   }
+  },
+  "warmup": {
+   "V_line_L": 3.8045943672033826,
+   "beta": 0.47075883556113873,
+   "t_min_s": 15.875537954149424,
+   "t_max_s": 20.995293537545777,
+   "waste_min_L": 8.600931660089476,
+   "waste_max_L": 11.374675013941879,
+   "E_line_kJ": 487.04838900924,
+   "tau_cool_min": 143.31142539111454
+  },
+  "gas": {
+   "E_MJ": 32.34421753777054,
+   "qty": 0.7654929491567932,
+   "unit": "kg",
+   "cost": 7.574258311541409
+  },
+  "gas_total": {
+   "E_MJ": 32.83126592677978,
+   "qty": 0.777019958806953,
+   "unit": "kg",
+   "cost": 7.688313638564489
+  },
+  "checks": {
+   "p_heater_in_mca": 15.671800235115334,
+   "heater_p_ok": true,
+   "heater_q_hot_min_lpm": 7.6499999999999995,
+   "heater_ign_ok": true,
+   "heater_ign_verao_ok": true,
+   "Q_pernas_servico_lpm": 11.016874489417802,
+   "pernas_servico_ign_ok": true,
+   "heater_setpoint_C": 41,
+   "heater_lock_ok": true,
+   "T_box_C": 40.97760415685118,
+   "heater_q_min_any_lpm": 4.682171658002566,
+   "heater_off_ok": true,
+   "T_max_box_C": 45.0,
+   "transient": {
+    "Q1_lpm": 32.506356703993504,
+    "Q2_lpm": 11.016874489417802,
+    "T_peak_step_C": 87.81432775196045,
+    "T_peak_restart_C": 97.0,
+    "t_s": 9.0,
+    "V_hot_L": 1.6525311734126702
+   },
+   "tafr": {
+    "pernas": {
+     "n": 1,
+     "q_max_lpm": 11.016874489417802,
+     "dp_max_mca": 2.7045172643591524,
+     "cap_lpm": 13.627476000000001
+    },
+    "torso": {
+     "n": 1,
+     "q_max_lpm": 7.008300852938408,
+     "dp_max_mca": 1.0944563078683134,
+     "cap_lpm": 13.627476000000001
+    },
+    "teto": {
+     "n": 1,
+     "q_max_lpm": 7.499543613577453,
+     "dp_max_mca": 1.2532641735324805,
+     "cap_lpm": 13.627476000000001
+    },
+    "ombros": {
+     "n": 1,
+     "q_max_lpm": 3.9997657369691413,
+     "dp_max_mca": 0.35648566136126225,
+     "cap_lpm": 13.627476000000001
+    },
+    "diagonais": {
+     "n": 1,
+     "q_max_lpm": 2.999820060396458,
+     "dp_max_mca": 0.20052261735916102,
+     "cap_lpm": 13.627476000000001
+    }
+   },
+   "tafr_ok": true,
+   "tafr_trip_low_C": 46.11111111111111,
+   "tafr_trip_high_C": 48.333333333333336,
+   "tafr_margin_K": 1.1111111111111072,
+   "T_skin_ok": true,
+   "dh_rings_micro": [
+    6.68141921014829,
+    6.348544099977396,
+    6.019178287017308,
+    6.277956713658725,
+    6.01740869900651
+   ],
+   "dh_rings_all": [
+    6.670628507117552,
+    6.337807880872055,
+    6.008483806299322,
+    6.267564955669022,
+    6.0070214945385
+   ],
+   "dh_zones_all": {
+    "teto": 9.429452002161884,
+    "ombros": 11.473573872491325,
+    "diagonais": 11.467659314708698
+   },
+   "h_noz_min": 6.004113660297161,
+   "jet_ok": true,
+   "reg_ok": true,
+   "reg_dp_min_mca": 3.5737293699198336,
+   "reg_q_ratio_min": 1.0003365698960762,
+   "reg_dh_act_mca": 2.5702497054614106,
+   "v_max": 1.7956224320938974,
+   "v_max_link": "dist",
+   "v_lines": {
+    "linha_quente": 1.281596153227541,
+    "linha_quente_entrada": 1.281596153227541
+   },
+   "v_ok": true,
+   "pump_q_lpm": 32.506356703993504,
+   "pump_q_micro_lpm": 18.02250840585575,
+   "pump_H": 15.303384994082904,
+   "pump_H_max_at_q": 42,
+   "pump_margin_mca": 26.696615005917096,
+   "pump_P_hid_W": 81.20688650818133,
+   "pump_P2_W": 882.6,
+   "pump_power_ok": true,
+   "pump_range_ok": true,
+   "static_normal_mca": 19.69837236089492,
+   "static_failure_no_prv_mca": 51.8,
+   "prv_drop_fail_bar": 2.1442376390946767,
+   "prv_drop_ok": true,
+   "static_prv_fail_mca": 32.97094292361248,
+   "static_relief_mca": 39.60722820497128,
+   "relief_ratio_ok": true,
+   "static_max_mca": 39.60722820497128,
+   "prv_open_ok": true,
+   "static_ok": true,
+   "NPSHa": 11.199311623514049,
+   "H_split_req": 16.401252756957987,
+   "H_split_req_by": "bicos_torso",
+   "H_src_min_sem_bomba": 17.61024014894928,
+   "hammer": [
+    {
+     "a": 300.93303173409595,
+     "t_crit": 0.06978296758913316,
+     "dp_kPa": 266.9362930612299,
+     "dp_mca": 27.444151894661644,
+     "dp_joukowsky_kPa": 382.5235616703668,
+     "line": "quente",
+     "pipe": "PEX32",
+     "V": 1.281596153227541,
+     "L": 10.5,
+     "t_close_min_s": 0.1344027417088192,
+     "dp_1s_kPa": 26.880548341763838,
+     "dp_1s_eff_kPa": 134.40274170881918,
+     "t_close_spec_s": 2.0,
+     "dp_spec_eff_kPa": 67.20137085440959,
+     "t_close_req_s": 0.6720137085440959
+    }
+   ],
+   "dp_tafr_trip_kPa": 382.5235616703668,
+   "hammer_ok": true,
+   "mass_res": 4.0657581468206416e-20,
+   "failed": [],
+   "ok": true
+  },
+  "purge": {
+   "Q_lpm": 7.008300852938408,
+   "V_total_L": 1.8507657015624996,
+   "t_s": 15.844916538819982,
+   "V_line_L": 0.5402844503727736,
+   "V_pistao_L": 1.0891384456439264,
+   "V_dispersao_L": 0.22592471489957533,
+   "V_stub_L": 0.4596935164235769,
+   "V_pocket_L": 0.0760090245954208,
+   "worst_outlet": "A4_b0",
+   "Re_min": 2911.641207482663,
+   "L_stub_mm": 5.35,
+   "V_stubs_mL": 1.9242930445658,
+   "kappa": 0.03,
+   "t_stub_s": 3.9355632077139386
+  },
+  "cip": {
+   "ramos": {
+    "pernas": {
+     "Q_lpm": 11.00487130377792,
+     "H_engate_mca": 6.813723286490464,
+     "V_solucao_L": 22.00974260755584,
+     "m_acido_g": 110.0487130377792,
+     "V_enxague_L": 1.8795393594083658,
+     "Re_min": 2477.3318054776714,
+     "laminar": false
+    },
+    "torso": {
+     "Q_lpm": 7.002355989272534,
+     "H_engate_mca": 8.161382742769844,
+     "V_solucao_L": 14.004711978545068,
+     "m_acido_g": 70.02355989272533,
+     "V_enxague_L": 1.3480063580657577,
+     "Re_min": 2477.075754041836,
+     "laminar": false
+    },
+    "teto": {
+     "Q_lpm": 7.499543613577453,
+     "H_engate_mca": 12.189032555984719,
+     "V_solucao_L": 14.999087227154906,
+     "m_acido_g": 74.99543613577453,
+     "V_enxague_L": 0.5291830329742818,
+     "Re_min": 17133.901449476707,
+     "laminar": false
+    },
+    "ombros": {
+     "Q_lpm": 3.9997657369691413,
+     "H_engate_mca": 13.213997607606688,
+     "V_solucao_L": 7.999531473938283,
+     "m_acido_g": 39.99765736969141,
+     "V_enxague_L": 1.0343625754065788,
+     "Re_min": 2476.3682723691854,
+     "laminar": false
+    },
+    "diagonais": {
+     "Q_lpm": 2.999820060396458,
+     "H_engate_mca": 13.392885554550679,
+     "V_solucao_L": 5.999640120792916,
+     "m_acido_g": 29.998200603964584,
+     "V_enxague_L": 0.8497124124994861,
+     "Re_min": 2476.4604280577614,
+     "laminar": false
+    }
+   },
+   "V_solucao_total_L": 65.01271340798701,
+   "m_acido_total_g": 325.06356703993504,
+   "Q_bomba_servico_lpm": 11.00487130377792,
+   "H_bomba_servico_mca": 13.392885554550679,
+   "V_balde_L": 27.5121782594448,
+   "V_enxague_total_L": 5.640803738354471,
+   "pH": 2.392052975162066,
+   "CaCO3_capacity_g": 254.02570600427154
+  }
+ },
+ "cilindro_porta_2p/micro": {
+  "label": "2p-micro-gravidade-GLP-inverno",
+  "layout": "cilindro_porta_2p",
+  "ok": true,
+  "pump": "Schneider Subdrive Inline 1100",
+  "n_pumps": 1,
+  "p_set_bar": 2.0,
+  "p_set_mca": 20.419339327257806,
+  "prv": {
+   "name": "Resideo D06F DN40",
+   "kvs": 12.6,
+   "set_bar": 2.9,
+   "set_mca": 29.60804202452382,
+   "relief_bar": 3.5,
+   "relief_mca": 35.73384382270116
+  },
+  "pipes": {
+   "supply": "PEX32",
+   "hot": "PEX32",
+   "dist": "SS22",
+   "branch": "SS18",
+   "riser": "SS18",
+   "ring": "SS12",
+   "zone": "PEX16"
+  },
+  "heater": "Rinnai REU-E271 FEH (27 L)",
+  "n_heaters": 2,
+  "heater_P_util_kW": 74.64660653809698,
+  "P_req_kW": 54.756909776202804,
+  "Q_micro_lpm": 33.01884126487348,
+  "Q_all_lpm": 33.01884126487348,
+  "Q_pernas_lpm": 20.032595600263402,
+  "Q_targets": [
+   33.0,
+   33.0
+  ],
+  "Q_hot_lpm": 33.01884126487348,
+  "x_hot": 1.0,
+  "T_cold": 17.0,
+  "T_hot": 41,
+  "heater_setpoint_C": 41,
+  "heater_T_req_C": 40.877826447393524,
+  "T_lock_C": 45.0,
+  "heater_lock": "manual REU-E271/331 (madeiramadeira 925124), sec. 8: trava do maximo em 45 C pelo menu H0 -> H1",
+  "T_box_C": 40.97795139276978,
+  "T_hot_arrival": 40.97795139276978,
+  "T_mix": 40.959959867604844,
+  "dT_line": 0.022048607230217954,
+  "line_loss_W": 50.29171740202493,
+  "thermal": {
+   "T_mix_nozzle": 40.83783396632494,
+   "dT_drop": 0.8378339663249434,
+   "d_drop_mm": 2.955430591694711,
+   "L_break_m": 0.1432543969410941,
+   "We": 1679.038874399449,
+   "Re_jet": 20669.962445184567,
+   "s_mean": 0.5560938402937684,
+   "s_min": 0.3691169001937821,
+   "s_max": 0.8681877175852568,
+   "T_arr_near": 40.280344778767876,
+   "T_arr_far": 39.53521928607356
+  },
+  "tafr": {
+   "model": "Heatguard ShowerSafe 24718",
+   "branches": {
+    "pernas": {
+     "n": 2,
+     "q_max_lpm": 20.032595600263402,
+     "dp_max_mca": 2.235565564165209,
+     "cap_lpm": 27.254952000000003
+    },
+    "torso": {
+     "n": 2,
+     "q_max_lpm": 13.00219595209236,
+     "dp_max_mca": 0.941773307329187,
+     "cap_lpm": 27.254952000000003
+    }
+   },
+   "trip_low_C": 46.11111111111111,
+   "trip_high_C": 48.333333333333336,
+   "margin_K": 1.1111111111111072,
+   "n_total": 4
+  },
+  "transient": {
+   "Q1_lpm": 33.01884126487348,
+   "Q2_lpm": 20.032595600263402,
+   "T_peak_step_C": 56.558138454436914,
+   "T_peak_restart_C": 97.0,
+   "t_s": 9.0,
+   "V_hot_L": 3.0048893400395102
+  },
+  "torso": {
+   "micro": {
+    "Q_lpm": 13.002195952092357,
+    "p_nozzle_bar": 0.5974988719895036,
+    "p_nozzle_bar_min": 0.5838120813247079,
+    "p_nozzle_bar_max": 0.6127865628454439,
+    "p_venturi_in_bar": 0.9316712240653885,
+    "dp_venturi_perm_mca": 0.17015995553169744,
+    "dp_static_mixer_mca": 1.7224236639982626,
+    "dp_avb_mca": 0.17768133274757222,
+    "dp_ec_mca": 0.796135554579287,
+    "n_nozzles": 13
+   },
+   "all": {
+    "Q_lpm": 13.002195952092357,
+    "p_nozzle_bar": 0.5974988719895036,
+    "p_nozzle_bar_min": 0.5838120813247079,
+    "p_nozzle_bar_max": 0.6127865628454439,
+    "p_venturi_in_bar": 0.9316712240653885,
+    "dp_venturi_perm_mca": 0.17015995553169744,
+    "dp_static_mixer_mca": 1.7224236639982626,
+    "dp_avb_mca": 0.17768133274757222,
+    "dp_ec_mca": 0.796135554579287,
+    "n_nozzles": 13
+   },
+   "Q_ref_lpm": 13.0,
+   "venturi_dt_mm": 7.754656927292006
+  },
+  "regulators": {
+   "type": "E-LP",
+   "tol": 0.15,
+   "sets": {
+    "pernas": [
+     10.0,
+     10.0
+    ],
+    "torso": [
+     7.0,
+     6.0
+    ]
+   },
+   "flows_lpm": [
+    7.0,
+    6.0,
+    7.0,
+    6.0,
+    7.0
+   ],
+   "dh_act_mca": 2.570249978893169,
+   "dp_min_mca": 3.0738814519765043,
+   "q_ratio_min": 1.0001689193917198
+  },
+  "arcs": [
+   {
+    "k": 0,
+    "zone": "pernas",
+    "z": 0.251,
+    "n": 7,
+    "d_mm": 1.52143972412242,
+    "q_lpm": 1.0
+   },
+   {
+    "k": 1,
+    "zone": "pernas",
+    "z": 0.553,
+    "n": 6,
+    "d_mm": 1.54141777133133,
+    "q_lpm": 1.0
+   },
+   {
+    "k": 2,
+    "zone": "pernas",
+    "z": 0.856,
+    "n": 7,
+    "d_mm": 1.5623809670232642,
+    "q_lpm": 1.0
+   },
+   {
+    "k": 3,
+    "zone": "torso",
+    "z": 1.135,
+    "n": 6,
+    "d_mm": 1.5459271349480008,
+    "q_lpm": 1.0
+   },
+   {
+    "k": 4,
+    "zone": "torso",
+    "z": 1.392,
+    "n": 7,
+    "d_mm": 1.5623809670232642,
+    "q_lpm": 1.0
+   }
+  ],
+  "d_nozzles_mm": [
+   1.5214,
+   1.5414,
+   1.5624,
+   1.5459,
+   1.5624
+  ],
+  "d_zone_mm": {},
+  "requirements": {
+   "bicos_pernas": 15.924373218902103,
+   "bicos_torso": 17.91405946702377,
+   "aquecedor_p_min": 5.747057419032859
+  },
+  "v_jet": 8.678425663678869,
+  "n_micro": 33,
+  "uniform_micro": {
+   "mean_lpm": 1.000570947420408,
+   "min_max": 0.9931409474715905,
+   "cv": 0.0017224083368050378,
+   "cu": 0.998648915736131,
+   "eu": 0.9984084586537408
+  },
+  "uniform_micro_allopen": {
+   "mean_lpm": 1.000570947420408,
+   "min_max": 0.9931409474715905,
+   "cv": 0.0017224083368050378,
+   "cu": 0.998648915736131,
+   "eu": 0.9984084586537408
+  },
+  "uniform_zones": {},
+  "warmup": {
+   "V_line_L": 3.8045943672033826,
+   "beta": 0.47075883556113873,
+   "t_min_s": 18.21981010944547,
+   "t_max_s": 24.443152522907383,
+   "waste_min_L": 10.026616964665283,
+   "waste_max_L": 13.451409552782843,
+   "E_line_kJ": 487.04838900924,
+   "tau_cool_min": 143.31142539111454
+  },
+  "gas": {
+   "E_MJ": 32.854145865721684,
+   "qty": 0.7775614599861579,
+   "unit": "kg",
+   "cost": 7.693671584463038
+  },
+  "gas_total": {
+   "E_MJ": 33.34119425473092,
+   "qty": 0.7890884696363177,
+   "unit": "kg",
+   "cost": 7.807726911486119
+  },
+  "checks": {
+   "p_heater_in_mca": 16.677672651429187,
+   "heater_p_ok": true,
+   "heater_q_hot_min_lpm": 14.025,
+   "heater_ign_ok": true,
+   "heater_ign_verao_ok": true,
+   "Q_pernas_servico_lpm": 20.032595600263402,
+   "pernas_servico_ign_ok": true,
+   "heater_setpoint_C": 41,
+   "heater_lock_ok": true,
+   "T_box_C": 40.97795139276978,
+   "heater_q_min_any_lpm": 8.513853130111945,
+   "heater_off_ok": true,
+   "T_max_box_C": 45.0,
+   "transient": {
+    "Q1_lpm": 33.01884126487348,
+    "Q2_lpm": 20.032595600263402,
+    "T_peak_step_C": 56.558138454436914,
+    "T_peak_restart_C": 97.0,
+    "t_s": 9.0,
+    "V_hot_L": 3.0048893400395102
+   },
+   "tafr": {
+    "pernas": {
+     "n": 2,
+     "q_max_lpm": 20.032595600263402,
+     "dp_max_mca": 2.235565564165209,
+     "cap_lpm": 27.254952000000003
+    },
+    "torso": {
+     "n": 2,
+     "q_max_lpm": 13.00219595209236,
+     "dp_max_mca": 0.941773307329187,
+     "cap_lpm": 27.254952000000003
+    }
+   },
+   "tafr_ok": true,
+   "tafr_trip_low_C": 46.11111111111111,
+   "tafr_trip_high_C": 48.333333333333336,
+   "tafr_margin_K": 1.1111111111111072,
+   "T_skin_ok": true,
+   "dh_rings_micro": [
+    6.7059337215549775,
+    6.3653890130892785,
+    6.031145987267595,
+    6.28308473150324,
+    6.022715486984231
+   ],
+   "dh_rings_all": [
+    6.7059337215549775,
+    6.3653890130892785,
+    6.031145987267595,
+    6.28308473150324,
+    6.022715486984231
+   ],
+   "dh_zones_all": {},
+   "h_noz_min": 6.002172012601161,
+   "jet_ok": true,
+   "reg_ok": true,
+   "reg_dp_min_mca": 3.0738814519765043,
+   "reg_q_ratio_min": 1.0001689193917198,
+   "reg_dh_act_mca": 2.570249978893169,
+   "v_max": 1.8239316265692294,
+   "v_max_link": "dist",
+   "v_lines": {
+    "linha_quente": 1.3018013779407611,
+    "linha_quente_entrada": 1.3018013779407611
+   },
+   "v_ok": true,
+   "pump_q_lpm": 33.01884126487348,
+   "pump_q_micro_lpm": 33.01884126487348,
+   "pump_H": 16.35895858698017,
+   "pump_H_max_at_q": 42,
+   "pump_margin_mca": 25.64104141301983,
+   "pump_P_hid_W": 88.17684192832576,
+   "pump_P2_W": 882.6,
+   "pump_power_ok": true,
+   "pump_range_ok": true,
+   "static_normal_mca": 20.719339327257806,
+   "static_failure_no_prv_mca": 51.8,
+   "prv_drop_fail_bar": 2.1442376390946767,
+   "prv_drop_ok": true,
+   "static_prv_fail_mca": 32.97094292361248,
+   "static_relief_mca": 39.60722820497128,
+   "relief_ratio_ok": true,
+   "static_max_mca": 39.60722820497128,
+   "prv_open_ok": true,
+   "static_ok": true,
+   "NPSHa": 11.164704996979673,
+   "H_split_req": 17.91405946702377,
+   "H_split_req_by": "bicos_torso",
+   "H_src_min_sem_bomba": 19.15852570705121,
+   "hammer": [
+    {
+     "a": 300.93303173409595,
+     "t_crit": 0.06978296758913316,
+     "dp_kPa": 271.14472312855895,
+     "dp_mca": 27.87682739442723,
+     "dp_joukowsky_kPa": 388.5543027132348,
+     "line": "quente",
+     "pipe": "PEX32",
+     "V": 1.3018013779407611,
+     "L": 10.5,
+     "t_close_min_s": 0.13652169126360725,
+     "dp_1s_kPa": 27.30433825272145,
+     "dp_1s_eff_kPa": 136.52169126360724,
+     "t_close_spec_s": 2.0,
+     "dp_spec_eff_kPa": 68.26084563180362,
+     "t_close_req_s": 0.6826084563180362
+    }
+   ],
+   "dp_tafr_trip_kPa": 388.5543027132348,
+   "hammer_ok": true,
+   "mass_res": 2.710505431213761e-20,
+   "failed": [],
+   "ok": true
+  },
+  "purge": {
+   "Q_lpm": 13.002195952092357,
+   "V_total_L": 3.7900807532279184,
+   "t_s": 17.489726045628494,
+   "V_line_L": 0.9210416275311089,
+   "V_pistao_L": 2.432096752691056,
+   "V_dispersao_L": 0.4269938913993295,
+   "V_stub_L": 0.8549810845421123,
+   "V_pocket_L": 0.0760090245954208,
+   "worst_outlet": "A4_b0",
+   "Re_min": 2904.3817484702085,
+   "L_stub_mm": 5.35,
+   "V_stubs_mL": 1.9242930445658,
+   "kappa": 0.03,
+   "t_stub_s": 3.9454000894573156
+  },
+  "cip": {
+   "ramos": {
+    "pernas": {
+     "Q_lpm": 20.016645312781115,
+     "H_engate_mca": 6.948491488145213,
+     "V_solucao_L": 40.03329062556223,
+     "m_acido_g": 200.16645312781117,
+     "V_enxague_L": 4.160757664335336,
+     "Re_min": 2474.7648454857745,
+     "laminar": false
+    },
+    "torso": {
+     "Q_lpm": 13.002195952092357,
+     "H_engate_mca": 9.578511861800479,
+     "V_solucao_L": 26.004391904184715,
+     "m_acido_g": 130.0219595209236,
+     "V_enxague_L": 2.9101886128781453,
+     "Re_min": 2473.034605645684,
+     "laminar": false
+    }
+   },
+   "V_solucao_total_L": 66.03768252974695,
+   "m_acido_total_g": 330.1884126487347,
+   "Q_bomba_servico_lpm": 20.016645312781115,
+   "H_bomba_servico_mca": 9.578511861800479,
+   "V_balde_L": 50.04161328195279,
+   "V_enxague_total_L": 7.070946277213482,
+   "pH": 2.392052975162066,
+   "CaCO3_capacity_g": 258.0305919894742
+  }
+ },
+ "cilindro_porta_2p/hibrido": {
+  "label": "2p-hibrido-gravidade-GLP-inverno",
+  "layout": "cilindro_porta_2p",
+  "ok": true,
+  "pump": "Schneider Subdrive Inline 1100",
+  "n_pumps": 1,
+  "p_set_bar": 2.2,
+  "p_set_mca": 22.46127325998359,
+  "prv": {
+   "name": "Resideo D06F DN40",
+   "kvs": 12.6,
+   "set_bar": 2.9,
+   "set_mca": 29.60804202452382,
+   "relief_bar": 3.5,
+   "relief_mca": 35.73384382270116
+  },
+  "pipes": {
+   "supply": "PEX40",
+   "hot": "PEX40",
+   "dist": "SS28",
+   "branch": "SS18",
+   "riser": "SS18",
+   "ring": "SS12",
+   "zone": "PEX20"
+  },
+  "heater": "Rinnai REU-E271 FEH (27 L)",
+  "n_heaters": 3,
+  "heater_P_util_kW": 111.96990980714548,
+  "P_req_kW": 101.19107827391397,
+  "Q_micro_lpm": 33.06530697119244,
+  "Q_all_lpm": 61.019004991399896,
+  "Q_pernas_lpm": 20.051737127326163,
+  "Q_targets": [
+   33.0,
+   61.0
+  ],
+  "Q_hot_lpm": 61.019004991399896,
+  "x_hot": 1.0,
+  "T_cold": 17.0,
+  "T_hot": 41,
+  "heater_setpoint_C": 41,
+  "heater_T_req_C": 40.86374671610208,
+  "T_lock_C": 45.0,
+  "heater_lock": "manual REU-E271/331 (madeiramadeira 925124), sec. 8: trava do maximo em 45 C pelo menu H0 -> H1",
+  "T_box_C": 40.98606927529103,
+  "T_hot_arrival": 40.98606927529103,
+  "T_mix": 40.974053045315955,
+  "dT_line": 0.013930724708970388,
+  "line_loss_W": 58.72076012981568,
+  "thermal": {
+   "T_mix_nozzle": 40.83783396632494,
+   "dT_drop": 0.8378339663249434,
+   "d_drop_mm": 2.955430591694711,
+   "L_break_m": 0.1432543969410941,
+   "We": 1679.038874399449,
+   "Re_jet": 20669.962445184567,
+   "s_mean": 0.5560938402937684,
+   "s_min": 0.3691169001937821,
+   "s_max": 0.8681877175852568,
+   "T_arr_near": 40.280344778767876,
+   "T_arr_far": 39.53521928607356
+  },
+  "tafr": {
+   "model": "Heatguard ShowerSafe 24718",
+   "branches": {
+    "pernas": {
+     "n": 2,
+     "q_max_lpm": 20.051737127326163,
+     "dp_max_mca": 2.239839856319215,
+     "cap_lpm": 27.254952000000003
+    },
+    "torso": {
+     "n": 2,
+     "q_max_lpm": 13.02049505796237,
+     "dp_max_mca": 0.9444260494795856,
+     "cap_lpm": 27.254952000000003
+    },
+    "teto": {
+     "n": 2,
+     "q_max_lpm": 14.998037663587583,
+     "dp_max_mca": 1.253088784940512,
+     "cap_lpm": 27.254952000000003
+    },
+    "ombros": {
+     "n": 1,
+     "q_max_lpm": 6.9991205758647945,
+     "dp_max_mca": 1.091590896769416,
+     "cap_lpm": 13.627476000000001
+    },
+    "diagonais": {
+     "n": 1,
+     "q_max_lpm": 5.9992236601734446,
+     "dp_max_mca": 0.8019791202578567,
+     "cap_lpm": 13.627476000000001
+    }
+   },
+   "trip_low_C": 46.11111111111111,
+   "trip_high_C": 48.333333333333336,
+   "margin_K": 1.1111111111111072,
+   "n_total": 8
+  },
+  "transient": {
+   "Q1_lpm": 61.019004991399896,
+   "Q2_lpm": 20.051737127326163,
+   "T_peak_step_C": 90.03387783783889,
+   "T_peak_restart_C": 97.0,
+   "t_s": 9.0,
+   "V_hot_L": 3.0077605690989246
+  },
+  "torso": {
+   "micro": {
+    "Q_lpm": 13.02049505796237,
+    "p_nozzle_bar": 0.5991778020394617,
+    "p_nozzle_bar_min": 0.5854848190912788,
+    "p_nozzle_bar_max": 0.6144702607544894,
+    "p_venturi_in_bar": 0.9340144115310383,
+    "dp_venturi_perm_mca": 0.17063464640400566,
+    "dp_static_mixer_mca": 1.7272638211243265,
+    "dp_avb_mca": 0.17818181705419925,
+    "dp_ec_mca": 0.796969695090332,
+    "n_nozzles": 13
+   },
+   "all": {
+    "Q_lpm": 13.003685350407935,
+    "p_nozzle_bar": 0.597632375893721,
+    "p_nozzle_bar_min": 0.5839451726349667,
+    "p_nozzle_bar_max": 0.6129203062463852,
+    "p_venturi_in_bar": 0.9318558456607642,
+    "dp_venturi_perm_mca": 0.17019790807677332,
+    "dp_static_mixer_mca": 1.7228157178612005,
+    "dp_avb_mca": 0.1777220417840769,
+    "dp_ec_mca": 0.7962034029734615,
+    "n_nozzles": 13
+   },
+   "Q_ref_lpm": 13.0,
+   "venturi_dt_mm": 7.754656927292006
+  },
+  "regulators": {
+   "type": "E-LP",
+   "tol": 0.15,
+   "sets": {
+    "pernas": [
+     10.0,
+     10.0
+    ],
+    "torso": [
+     7.0,
+     6.0
+    ]
+   },
+   "flows_lpm": [
+    7.0,
+    6.0,
+    7.0,
+    6.0,
+    7.0
+   ],
+   "dh_act_mca": 2.57026421709345,
+   "dp_min_mca": 3.415486999087321,
+   "q_ratio_min": 1.000283488492918
+  },
+  "arcs": [
+   {
+    "k": 0,
+    "zone": "pernas",
+    "z": 0.251,
+    "n": 7,
+    "d_mm": 1.521439831018713,
+    "q_lpm": 1.0
+   },
+   {
+    "k": 1,
+    "zone": "pernas",
+    "z": 0.553,
+    "n": 6,
+    "d_mm": 1.5414178590087182,
+    "q_lpm": 1.0
+   },
+   {
+    "k": 2,
+    "zone": "pernas",
+    "z": 0.856,
+    "n": 7,
+    "d_mm": 1.5623809654718095,
+    "q_lpm": 1.0
+   },
+   {
+    "k": 3,
+    "zone": "torso",
+    "z": 1.135,
+    "n": 6,
+    "d_mm": 1.545927168620304,
+    "q_lpm": 1.0
+   },
+   {
+    "k": 4,
+    "zone": "torso",
+    "z": 1.392,
+    "n": 7,
+    "d_mm": 1.5623809654718095,
+    "q_lpm": 1.0
+   }
+  ],
+  "d_nozzles_mm": [
+   1.5214,
+   1.5414,
+   1.5624,
+   1.5459,
+   1.5624
+  ],
+  "d_zone_mm": {
+   "teto:0.5": 0.9469,
+   "teto:0.8": 1.1977,
+   "ombros:1": 1.3166,
+   "diagonais:1": 1.3144
+  },
+  "requirements": {
+   "bicos_pernas": 17.0139855725904,
+   "bicos_torso": 19.00366598801706,
+   "bicos_teto": 13.701905490617058,
+   "bicos_ombros": 12.940336168616222,
+   "bicos_diagonais": 12.850221425383948,
+   "aquecedor_p_min": 5.811429844729308
+  },
+  "v_jet": 8.678425663678869,
+  "n_micro": 33,
+  "uniform_micro": {
+   "mean_lpm": 1.0019789991270436,
+   "min_max": 0.9931022765984397,
+   "cv": 0.0017232972440606902,
+   "cu": 0.9986480491921315,
+   "eu": 0.9984197640002475
+  },
+  "uniform_micro_allopen": {
+   "mean_lpm": 1.0006855482355779,
+   "min_max": 0.9931380023944084,
+   "cv": 0.0017223701200157618,
+   "cu": 0.9986488908382749,
+   "eu": 0.9984099848272564
+  },
+  "uniform_zones": {
+   "teto": {
+    "mean_lpm": 0.6249182359828157,
+    "min_max": 0.6249999999999999,
+    "cv": 0.23664319132398476,
+    "cu": 0.7666666666666666,
+    "eu": 0.7999999999999998
+   },
+   "ombros": {
+    "mean_lpm": 0.999874367980685,
+    "min_max": 0.99687880338654,
+    "cv": 0.001039431938934286,
+    "cu": 0.9991620084623827,
+    "eu": 0.9991388632785854
+   },
+   "diagonais": {
+    "mean_lpm": 0.9998706100289076,
+    "min_max": 0.9988314359956193,
+    "cv": 0.0005074059017273621,
+    "cu": 0.999529170157303,
+    "eu": 0.9995368554674551
+   }
+  },
+  "warmup": {
+   "V_line_L": 5.944678698755287,
+   "beta": 0.4707588355611387,
+   "t_min_s": 14.572064800191178,
+   "t_max_s": 19.07819887944494,
+   "waste_min_L": 14.819548246297803,
+   "waste_max_L": 19.402211877529513,
+   "E_line_kJ": 761.0131078269377,
+   "tau_cool_min": 191.8377387767213
+  },
+  "gas": {
+   "E_MJ": 60.71464696434838,
+   "qty": 1.4369379660360824,
+   "unit": "kg",
+   "cost": 14.21794850547856
+  },
+  "gas_total": {
+   "E_MJ": 61.47566007217532,
+   "qty": 1.454948918614457,
+   "unit": "kg",
+   "cost": 14.396159953952125
+  },
+  "checks": {
+   "p_heater_in_mca": 18.045729098983994,
+   "heater_p_ok": true,
+   "heater_q_hot_min_lpm": 9.35,
+   "heater_ign_ok": true,
+   "heater_ign_verao_ok": true,
+   "Q_pernas_servico_lpm": 20.051737127326163,
+   "pernas_servico_ign_ok": true,
+   "heater_setpoint_C": 41,
+   "heater_lock_ok": true,
+   "T_box_C": 40.98606927529103,
+   "heater_q_min_any_lpm": 5.6813255194090795,
+   "heater_off_ok": true,
+   "T_max_box_C": 45.0,
+   "transient": {
+    "Q1_lpm": 61.019004991399896,
+    "Q2_lpm": 20.051737127326163,
+    "T_peak_step_C": 90.03387783783889,
+    "T_peak_restart_C": 97.0,
+    "t_s": 9.0,
+    "V_hot_L": 3.0077605690989246
+   },
+   "tafr": {
+    "pernas": {
+     "n": 2,
+     "q_max_lpm": 20.051737127326163,
+     "dp_max_mca": 2.239839856319215,
+     "cap_lpm": 27.254952000000003
+    },
+    "torso": {
+     "n": 2,
+     "q_max_lpm": 13.02049505796237,
+     "dp_max_mca": 0.9444260494795856,
+     "cap_lpm": 27.254952000000003
+    },
+    "teto": {
+     "n": 2,
+     "q_max_lpm": 14.998037663587583,
+     "dp_max_mca": 1.253088784940512,
+     "cap_lpm": 27.254952000000003
+    },
+    "ombros": {
+     "n": 1,
+     "q_max_lpm": 6.9991205758647945,
+     "dp_max_mca": 1.091590896769416,
+     "cap_lpm": 13.627476000000001
+    },
+    "diagonais": {
+     "n": 1,
+     "q_max_lpm": 5.9992236601734446,
+     "dp_max_mca": 0.8019791202578567,
+     "cap_lpm": 13.627476000000001
+    }
+   },
+   "tafr_ok": true,
+   "tafr_trip_low_C": 46.11111111111111,
+   "tafr_trip_high_C": 48.333333333333336,
+   "tafr_margin_K": 1.1111111111111072,
+   "T_skin_ok": true,
+   "dh_rings_micro": [
+    6.723939997471631,
+    6.383279704900609,
+    6.048949066195311,
+    6.300386104752628,
+    6.0400053381243906
+   ],
+   "dh_rings_all": [
+    6.707396538244434,
+    6.366842834272025,
+    6.032594028298418,
+    6.284491511600216,
+    6.024121848851037
+   ],
+   "dh_zones_all": {
+    "teto": 11.153059775840557,
+    "ombros": 11.914595544195105,
+    "diagonais": 12.004568500787531
+   },
+   "h_noz_min": 6.0035735469091325,
+   "jet_ok": true,
+   "reg_ok": true,
+   "reg_dp_min_mca": 3.415486999087321,
+   "reg_q_ratio_min": 1.000283488492918,
+   "reg_dh_act_mca": 2.57026421709345,
+   "v_max": 1.975804904567531,
+   "v_max_link": "dist",
+   "v_lines": {
+    "linha_quente": 1.5396712274166193,
+    "linha_quente_entrada": 1.5396712274166193
+   },
+   "v_ok": true,
+   "pump_q_lpm": 61.019004991399896,
+   "pump_q_micro_lpm": 33.06530697119244,
+   "pump_H": 18.666015262369644,
+   "pump_H_max_at_q": 42,
+   "pump_margin_mca": 23.333984737630356,
+   "pump_P_hid_W": 185.9318528397328,
+   "pump_P2_W": 882.6,
+   "pump_power_ok": true,
+   "pump_range_ok": true,
+   "static_normal_mca": 22.76127325998359,
+   "static_failure_no_prv_mca": 51.8,
+   "prv_drop_fail_bar": 2.1442376390946767,
+   "prv_drop_ok": true,
+   "static_prv_fail_mca": 32.97094292361248,
+   "static_relief_mca": 39.60722820497128,
+   "relief_ratio_ok": true,
+   "static_max_mca": 39.60722820497128,
+   "prv_open_ok": true,
+   "static_ok": true,
+   "NPSHa": 10.899582254315979,
+   "H_split_req": 19.00366598801706,
+   "H_split_req_by": "bicos_torso",
+   "H_src_min_sem_bomba": 20.51528056663475,
+   "hammer": [
+    {
+     "a": 300.93303173409595,
+     "t_crit": 0.06978296758913316,
+     "dp_kPa": 320.68926622835784,
+     "dp_mca": 32.97058197829943,
+     "dp_joukowsky_kPa": 459.55234824134453,
+     "line": "quente",
+     "pipe": "PEX40",
+     "V": 1.5396712274166193,
+     "L": 10.5,
+     "t_close_min_s": 0.16146742776484915,
+     "dp_1s_kPa": 32.29348555296983,
+     "dp_1s_eff_kPa": 161.46742776484913,
+     "t_close_spec_s": 2.0,
+     "dp_spec_eff_kPa": 80.73371388242457,
+     "t_close_req_s": 0.8073371388242457
+    }
+   ],
+   "dp_tafr_trip_kPa": 459.55234824134453,
+   "hammer_ok": true,
+   "mass_res": 8.131516293641283e-20,
+   "failed": [],
+   "ok": true
+  },
+  "purge": {
+   "Q_lpm": 13.02049505796237,
+   "V_total_L": 3.7899503927328393,
+   "t_s": 17.46454513071,
+   "V_line_L": 0.9210416275311089,
+   "V_pistao_L": 2.4320417910389884,
+   "V_dispersao_L": 0.4269415080071267,
+   "V_stub_L": 0.8549580690913027,
+   "V_pocket_L": 0.0760090245954208,
+   "worst_outlet": "A4_b0",
+   "Re_min": 2908.547630007557,
+   "L_stub_mm": 5.35,
+   "V_stubs_mL": 1.9242930445658,
+   "kappa": 0.03,
+   "t_stub_s": 3.939749135276421
+  },
+  "cip": {
+   "ramos": {
+    "pernas": {
+     "Q_lpm": 20.018937741366138,
+     "H_engate_mca": 6.950013474555059,
+     "V_solucao_L": 40.037875482732275,
+     "m_acido_g": 200.18937741366136,
+     "V_enxague_L": 4.160729249591619,
+     "Re_min": 2475.0619037790943,
+     "laminar": false
+    },
+    "torso": {
+     "Q_lpm": 13.003685350407933,
+     "H_engate_mca": 9.580462972743488,
+     "V_solucao_L": 26.007370700815866,
+     "m_acido_g": 130.03685350407932,
+     "V_enxague_L": 2.910179391462215,
+     "Re_min": 2473.3233162625083,
+     "laminar": false
+    },
+    "teto": {
+     "Q_lpm": 14.998037663587583,
+     "H_engate_mca": 13.336757610774441,
+     "V_solucao_L": 29.996075327175166,
+     "m_acido_g": 149.98037663587584,
+     "V_enxague_L": 1.6608602832311727,
+     "Re_min": 13801.343682115992,
+     "laminar": false
+    },
+    "ombros": {
+     "Q_lpm": 6.9991205758647945,
+     "H_engate_mca": 13.717940124356794,
+     "V_solucao_L": 13.998241151729589,
+     "m_acido_g": 69.99120575864795,
+     "V_enxague_L": 2.003677220951752,
+     "Re_min": 2474.38302873438,
+     "laminar": false
+    },
+    "diagonais": {
+     "Q_lpm": 5.9992236601734446,
+     "H_engate_mca": 14.02414046075872,
+     "V_solucao_L": 11.998447320346889,
+     "m_acido_g": 59.99223660173445,
+     "V_enxague_L": 1.7778641143056504,
+     "Re_min": 2475.3593591327376,
+     "laminar": false
+    }
+   },
+   "V_solucao_total_L": 122.03800998279978,
+   "m_acido_total_g": 610.1900499139989,
+   "Q_bomba_servico_lpm": 20.018937741366138,
+   "H_bomba_servico_mca": 14.02414046075872,
+   "V_balde_L": 50.04734435341534,
+   "V_enxague_total_L": 12.51331025954241,
+   "pH": 2.392052975162066,
+   "CaCO3_capacity_g": 476.841990130326
+  }
+ }
+}

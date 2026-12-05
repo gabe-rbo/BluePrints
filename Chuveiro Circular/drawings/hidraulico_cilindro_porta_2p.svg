@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1000" font-family="Helvetica,Arial,sans-serif" font-size="12">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs>
+<rect width="1500" height="1000" fill="white"/>
+<text x="750.0" y="26" text-anchor="middle" font-size="15" fill="#222" font-weight="bold">Esquema hidraulico - cilindro_porta_2p (hibrido; modo micro = zonas fechadas)  |  GLP, caixa a 3.5 m, linha 8 m, reguladores E-LP</text>
+<text x="750.0" y="46" text-anchor="middle" font-size="12" fill="#222">projeto OK: Q micro 33.1 / tudo aberto 61.0 L/min; aquecedor ajustado em 41 C, TRAVADO em 45 C no proprio aparelho; sem misturador central</text>
+<rect x="20" y="380" width="130" height="70" rx="6" fill="#f4f6f8" stroke="#222" stroke-width="1.4"/>
+<text x="85.0" y="398" text-anchor="middle" font-weight="bold">Caixa d'agua</text>
+<text x="85.0" y="413" text-anchor="middle">nivel 3.5 m</text>
+<polyline points="150,415 180,415" fill="none" stroke="#1f6fb5" stroke-width="3" marker-end="url(#a)"/>
+<rect x="180" y="380" width="120" height="70" rx="6" fill="#eef5fb" stroke="#222" stroke-width="1.4"/>
+<text x="240.0" y="398" text-anchor="middle" font-weight="bold">Filtro Y</text>
+<text x="240.0" y="413" text-anchor="middle">registro</text>
+<text x="240.0" y="428" text-anchor="middle">retencao EA</text>
+<polyline points="300,415 330,415" fill="none" stroke="#1f6fb5" stroke-width="3" marker-end="url(#a)"/>
+<rect x="330" y="365" width="190" height="100" rx="6" fill="#e8f1fb" stroke="#222" stroke-width="1.4"/>
+<text x="425.0" y="383" text-anchor="middle" font-weight="bold">Pressurizador (inversor)</text>
+<text x="425.0" y="398" text-anchor="middle">1x Schneider Subdrive Inline 1100</text>
+<text x="425.0" y="413" text-anchor="middle">pressao constante 2.2 bar</text>
+<text x="425.0" y="428" text-anchor="middle">area de servico</text>
+<polyline points="520,415 550,415" fill="none" stroke="#1f6fb5" stroke-width="3" marker-end="url(#a)"/>
+<rect x="550" y="375" width="120" height="80" rx="6" fill="#eef5fb" stroke="#222" stroke-width="1.4"/>
+<text x="610.0" y="393" text-anchor="middle" font-weight="bold">VRP + alivio</text>
+<text x="610.0" y="408" text-anchor="middle">D06F DN40</text>
+<text x="610.0" y="423" text-anchor="middle">2.9 / 3.5 bar</text>
+<text x="610.0" y="438" text-anchor="middle">estatica &lt;= 39.6 mca</text>
+<polyline points="670,415 700,415" fill="none" stroke="#1f6fb5" stroke-width="3" marker-end="url(#a)"/>
+<polyline points="700,415 700,250 730,250" fill="none" stroke="#c0392b" stroke-width="3" marker-end="url(#a)"/>
+<text x="708" y="340" text-anchor="start" font-size="11" fill="#c0392b">ramal quente</text>
+<rect x="730" y="210" width="230" height="80" rx="6" fill="#fbeaea" stroke="#c0392b" stroke-width="1.4"/>
+<text x="845.0" y="228" text-anchor="middle" font-weight="bold">3x Aquecedor a gas</text>
+<text x="845.0" y="243" text-anchor="middle">Rinnai REU-E271 FEH</text>
+<text x="845.0" y="258" text-anchor="middle">112 kW uteis; ajuste 41 C, trava 45 C</text>
+<text x="845.0" y="273" text-anchor="middle">area de servico; painel sob tampa</text>
+<polyline points="960,250 1000,250 1000,380" fill="none" stroke="#c0392b" stroke-width="3" marker-end="url(#a)"/>
+<text x="1010" y="320" text-anchor="start" font-size="10" fill="#c0392b">linha quente isolada PEX40 13 mm, L=8 m</text>
+<rect x="730" y="70" width="230" height="70" rx="6" fill="#fff8e1" stroke="#d4a017" stroke-width="1.4"/>
+<text x="845.0" y="88" text-anchor="middle" font-weight="bold">Rede de gas</text>
+<text x="845.0" y="103" text-anchor="middle">GLP: regulador 2o estagio + registro</text>
+<text x="845.0" y="118" text-anchor="middle">ramal cobre + flexivel + ventilacao</text>
+<polyline points="845,140 845,210" fill="none" stroke="#d4a017" stroke-width="3" marker-end="url(#a)"/>
+<rect x="1000" y="70" width="200" height="60" rx="6" fill="#fff8e1" stroke="#d4a017" stroke-width="1.4"/>
+<text x="1100.0" y="88" text-anchor="middle" font-weight="bold">Central de gas</text>
+<text x="1100.0" y="103" text-anchor="middle">P45/granel ou GN (Gasmig)</text>
+<polyline points="1000,100 960,100" fill="none" stroke="#d4a017" stroke-width="3" marker-end="url(#a)"/>
+<rect x="1000" y="380" width="210" height="70" rx="6" fill="#fbeaea" stroke="#c0392b" stroke-width="1.4"/>
+<text x="1105.0" y="398" text-anchor="middle" font-weight="bold">Nicho tecnico (sem misturador)</text>
+<text x="1105.0" y="413" text-anchor="middle">ajuste travado 45 C</text>
+<text x="1105.0" y="428" text-anchor="middle">chega a 41.0 C</text>
+<polyline points="1210,415 1250,415" fill="none" stroke="#7b4fa0" stroke-width="3" marker-end="url(#a)"/>
+<rect x="1250" y="380" width="120" height="70" rx="6" fill="#f7f7f7" stroke="#222" stroke-width="1.4"/>
+<text x="1310.0" y="398" text-anchor="middle" font-weight="bold">Registro geral</text>
+<text x="1310.0" y="413" text-anchor="middle">gaveta multivoltas</text>
+<text x="1310.0" y="428" text-anchor="middle">&gt;= 2 s; amortecedor</text>
+<text x="1080" y="352" text-anchor="start" font-size="10" fill="#c0392b">cortes termoativados ASSE 1062 (Heatguard ShowerSafe 24718,</text>
+<text x="1080" y="366" text-anchor="start" font-size="10" fill="#c0392b">46.1-48.3 C) na entrada de cada ramal, independentes do aquecedor</text>
+<polyline points="1370,415 1440,415 1440,495" fill="none" stroke="#7b4fa0" stroke-width="3"/>
+<rect x="1100" y="495" width="380" height="40" rx="6" fill="#eef3f7" stroke="#7b4fa0" stroke-width="1.4"/>
+<text x="1290.0" y="513" text-anchor="middle" font-weight="bold">DIST - linha principal, inox 316L SS28 (dreno no ponto baixo)</text>
+<polyline points="1160,535 1160,560" fill="none" stroke="#7b4fa0" stroke-width="3" stroke-dasharray="6 3" marker-end="url(#a)"/>
+<rect x="1100" y="560" width="120" height="75" rx="6" fill="#f7f7f7" stroke="#222" stroke-width="1.4"/>
+<text x="1160.0" y="578" text-anchor="middle" font-weight="bold">Reg. Teto</text>
+<text x="1160.0" y="593" text-anchor="middle">2x corte ASSE 1062</text>
+<text x="1160.0" y="608" text-anchor="middle">carretel CIP</text>
+<text x="1160.0" y="623" text-anchor="middle">furo 0.95/1.20 mm</text>
+<polyline points="1288,535 1288,560" fill="none" stroke="#7b4fa0" stroke-width="3" stroke-dasharray="6 3" marker-end="url(#a)"/>
+<rect x="1228" y="560" width="120" height="75" rx="6" fill="#f7f7f7" stroke="#222" stroke-width="1.4"/>
+<text x="1288.0" y="578" text-anchor="middle" font-weight="bold">Reg. Ombros</text>
+<text x="1288.0" y="593" text-anchor="middle">1x corte ASSE 1062</text>
+<text x="1288.0" y="608" text-anchor="middle">carretel CIP</text>
+<text x="1288.0" y="623" text-anchor="middle">furo 1.32 mm</text>
+<polyline points="1416,535 1416,560" fill="none" stroke="#7b4fa0" stroke-width="3" stroke-dasharray="6 3" marker-end="url(#a)"/>
+<rect x="1356" y="560" width="120" height="75" rx="6" fill="#f7f7f7" stroke="#222" stroke-width="1.4"/>
+<text x="1416.0" y="578" text-anchor="middle" font-weight="bold">Reg. Diagonais</text>
+<text x="1416.0" y="593" text-anchor="middle">1x corte ASSE 1062</text>
+<text x="1416.0" y="608" text-anchor="middle">carretel CIP</text>
+<text x="1416.0" y="623" text-anchor="middle">furo 1.31 mm</text>
+<polyline points="1100,515 1060,515 1060,670" fill="none" stroke="#7b4fa0" stroke-width="3"/>
+<rect x="880" y="652" width="170" height="64" rx="6" fill="#e9f7ef" stroke="#2e8b57" stroke-width="1.4"/>
+<text x="965.0" y="670" text-anchor="middle" font-weight="bold">Ramal PERNAS</text>
+<text x="965.0" y="685" text-anchor="middle">2x corte ASSE 1062</text>
+<text x="965.0" y="700" text-anchor="middle">reg. 10+10 L/min</text>
+<text x="965.0" y="715" text-anchor="middle">-&gt; carretel CIP</text>
+<polyline points="1060,685 1050,685" fill="none" stroke="#7b4fa0" stroke-width="3" marker-end="url(#a)"/>
+<rect x="640" y="720" width="230" height="24" rx="6" fill="#f7f7f7" stroke="#222" stroke-width="1.4"/>
+<text x="755.0" y="738" text-anchor="middle">pernas z=0.86 m: 7 bicos 1.56 mm</text>
+<rect x="640" y="750" width="230" height="24" rx="6" fill="#f7f7f7" stroke="#222" stroke-width="1.4"/>
+<text x="755.0" y="768" text-anchor="middle">pernas z=0.55 m: 6 bicos 1.54 mm</text>
+<rect x="640" y="780" width="230" height="24" rx="6" fill="#f7f7f7" stroke="#222" stroke-width="1.4"/>
+<text x="755.0" y="798" text-anchor="middle">pernas z=0.25 m: 7 bicos 1.52 mm</text>
+<polyline points="880,685 870,685 870,792" fill="none" stroke="#7b4fa0" stroke-width="2"/>
+<polyline points="1060,670 1060,850 1050,850" fill="none" stroke="#7b4fa0" stroke-width="3" marker-end="url(#a)"/>
+<rect x="880" y="812" width="170" height="80" rx="6" fill="#fdf2e9" stroke="#e67e22" stroke-width="1.4"/>
+<text x="965.0" y="830" text-anchor="middle" font-weight="bold">Ramal TORSO</text>
+<text x="965.0" y="845" text-anchor="middle">registro gaveta (servico)</text>
+<text x="965.0" y="860" text-anchor="middle">2x corte ASSE 1062</text>
+<text x="965.0" y="875" text-anchor="middle">EC + reg. 7+6 L/min</text>
+<text x="965.0" y="890" text-anchor="middle">-&gt; carretel CIP</text>
+<polyline points="880,852 840,852" fill="none" stroke="#e67e22" stroke-width="3" marker-end="url(#a)"/>
+<rect x="560" y="814" width="280" height="76" rx="6" fill="#fdf2e9" stroke="#e67e22" stroke-width="1.4"/>
+<text x="700.0" y="832" text-anchor="middle" font-weight="bold">Venturi do dosador (garganta 7.75 mm)</text>
+<text x="700.0" y="847" text-anchor="middle">perdas: EC 0.80; venturi 0.17;</text>
+<text x="700.0" y="862" text-anchor="middle">mist. estatico 1.73; AVB 0.18 mca</text>
+<text x="700.0" y="877" text-anchor="middle">AVB no ponto alto (+0.20 m)</text>
+<rect x="560" y="900" width="280" height="24" rx="6" fill="#fdf2e9" stroke="#e67e22" stroke-width="1.4"/>
+<text x="700.0" y="918" text-anchor="middle">TORSO z=1.39 m: 7 bicos 1.56 mm (0.60 bar)</text>
+<rect x="560" y="930" width="280" height="24" rx="6" fill="#fdf2e9" stroke="#e67e22" stroke-width="1.4"/>
+<text x="700.0" y="948" text-anchor="middle">TORSO z=1.14 m: 6 bicos 1.55 mm (0.60 bar)</text>
+<rect x="250" y="814" width="280" height="76" rx="6" fill="#fdf2e9" stroke="#e67e22" stroke-width="1.4"/>
+<text x="390.0" y="832" text-anchor="middle" font-weight="bold">Dosador mecanico (so no TORSO)</text>
+<text x="390.0" y="847" text-anchor="middle">keg 1,5 L + agulha ranhurada; sem eletricidade</text>
+<text x="390.0" y="862" text-anchor="middle">Q regulada 13 L/min; purga 3.8-6.9 L</text>
+<text x="390.0" y="877" text-anchor="middle">retencao dupla de injecao</text>
+<polyline points="530,852 560,852" fill="none" stroke="#e67e22" stroke-width="3" marker-end="url(#a)"/>
+<rect x="20" y="620" width="360" height="110" rx="6" fill="#eaf6ee" stroke="#2e8b57" stroke-width="1.4"/>
+<text x="200.0" y="638" text-anchor="middle" font-weight="bold">CIP: unidade de servico DESCONECTADA</text>
+<text x="200.0" y="653" text-anchor="middle">balde 50 L + bomba portatil 20 L/min @ 14 mca</text>
+<text x="200.0" y="668" text-anchor="middle">plugue CHAVEADO + retencao: so acopla no soquete do ramo</text>
+<text x="200.0" y="683" text-anchor="middle">lado potavel = rosca G1/2 (nao acopla): sem ligacao possivel</text>
+<text x="200.0" y="698" text-anchor="middle">citrico 0,5 %: 610 g/ciclo; enxague ate pH da entrada</text>
+<polyline points="380,675 870,675" fill="none" stroke="#2e8b57" stroke-width="3" stroke-dasharray="8 4" marker-end="url(#a)"/>
+<text x="625.0" y="670.0" text-anchor="middle" font-size="11" fill="#2e8b57">mangueira de CIP (so durante o servico)</text>
+<rect x="30" y="975" width="22" height="6" fill="#1f6fb5"/>
+<text x="58" y="982" text-anchor="start" font-size="11" fill="#222">agua fria</text>
+<rect x="200" y="975" width="22" height="6" fill="#c0392b"/>
+<text x="228" y="982" text-anchor="start" font-size="11" fill="#222">agua aquecida (&lt;= 45 C)</text>
+<rect x="370" y="975" width="22" height="6" fill="#7b4fa0"/>
+<text x="398" y="982" text-anchor="start" font-size="11" fill="#222">agua do banho (box)</text>
+<rect x="540" y="975" width="22" height="6" fill="#d4a017"/>
+<text x="568" y="982" text-anchor="start" font-size="11" fill="#222">gas</text>
+<rect x="710" y="975" width="22" height="6" fill="#e67e22"/>
+<text x="738" y="982" text-anchor="start" font-size="11" fill="#222">torso/dosador/AVB</text>
+<rect x="880" y="975" width="22" height="6" fill="#2e8b57"/>
+<text x="908" y="982" text-anchor="start" font-size="11" fill="#222">reguladores / CIP</text>
+</svg>

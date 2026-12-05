@@ -1,0 +1,22 @@
+# Parametros de instalacao do chuveiro. Edite e rode `make all` (ou `chuveiro all`).
+# Tudo que e gerado (results.json, tabelas e numeros das memorias, BOM, desenhos) le este arquivo.
+
+[instalacao]
+configuracao   = "espiral_1p"   # espiral_1p | espiral_2p | cilindro_porta_1p | cilindro_porta_2p (saidas "principais")
+raio_m         = 0.0            # raio R do cilindro/espiral [m]; 0 = automatico (antropometria da geometria)
+alimentacao    = "gravidade"    # gravidade (caixa + UM pressurizador de pressao constante) | rede (sem bomba)
+altura_caixa_m = 3.5            # nivel da agua da caixa acima do piso do box [m]
+pressao_rede_mca = 15.0         # pressao dinamica na entrada, se alimentacao = "rede" [mca]
+combustivel    = "GLP"          # GLP | GN
+comprimento_linha_m = 8.0       # aquecedor -> misturador [m]
+
+[clima]
+t_agua_fria_inverno_C = 17.0
+t_agua_fria_verao_C   = 25.0
+
+[hidraulica]
+# ESTADO PADRAO: true = reguladores de vazao autocompensados no INICIO de cada ramal de microjatos
+# (pernas e torso), a MONTANTE do carretel de CIP (nunca veem citrico). false = sem reguladores
+# (furos dimensionados na carga real; as vazoes dos microjatos passam a depender da pressao).
+reguladores    = true
+tipo_regulador = "E-LP"         # E-LP (0,2 bar publicado, +-15 %) | E-NT (1,0 bar, +-10 %)

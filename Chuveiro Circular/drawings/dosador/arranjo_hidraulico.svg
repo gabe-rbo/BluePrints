@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="640" viewBox="0 0 1180 640">
+<style>
+text{font-family:Helvetica,Arial,sans-serif;fill:#191919;font-size:12px}
+.s{font-size:10px;fill:#666666} .t{font-size:16px;font-weight:bold} .b{font-weight:bold} .m{font-family:Menlo,Consolas,monospace;font-size:10px;fill:#666666}
+.ln{stroke:#191919;stroke-width:1.2;fill:none} .thin{stroke:#666666;stroke-width:0.7;fill:none}
+.dash{stroke:#666666;stroke-width:0.8;fill:none;stroke-dasharray:4 3}
+.hatch{fill:url(#h)}
+</style>
+<defs><pattern id="h" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+<line x1="0" y1="0" x2="0" y2="6" stroke="#666666" stroke-width="0.8"/></pattern>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M0,0 L10,5 L0,10 z" fill="#191919"/></marker></defs>
+<rect x="0" y="0" width="1180" height="640" fill="#ffffff"/>
+<text x="20.0" y="30.0" text-anchor="start" xml:space="preserve" class="t">Arranjo hidráulico do ramal do TORSO: proteção contra refluxo (NBR 5626 / EN 1717), dosador e CIP desconectado</text>
+<rect x="20.0" y="270.0" width="100.0" height="60.0" rx="4" fill="#cfe3f7" stroke="#191919" stroke-width="1.2" />
+<text x="70.0" y="294.0" text-anchor="middle" xml:space="preserve" class="s">Caixa + bomba</text>
+<rect x="130.0" y="270.0" width="100.0" height="60.0" rx="4" fill="#cfe3f7" stroke="#191919" stroke-width="1.2" />
+<text x="180.0" y="294.0" text-anchor="middle" xml:space="preserve" class="s">VRP + alívio</text>
+<rect x="240.0" y="270.0" width="100.0" height="60.0" rx="4" fill="#f2d0c0" stroke="#191919" stroke-width="1.2" />
+<text x="290.0" y="294.0" text-anchor="middle" xml:space="preserve" class="s">Aquecedor travado</text>
+<text x="290.0" y="310.0" text-anchor="middle" xml:space="preserve" class="s">em 45 °C</text>
+<rect x="350.0" y="270.0" width="100.0" height="60.0" rx="4" fill="#c8ccd2" stroke="#191919" stroke-width="1.2" />
+<text x="400.0" y="294.0" text-anchor="middle" xml:space="preserve" class="s">Registro geral</text>
+<text x="400.0" y="310.0" text-anchor="middle" xml:space="preserve" class="s">→ DIST</text>
+<rect x="460.0" y="270.0" width="100.0" height="60.0" rx="4" fill="#c8ccd2" stroke="#191919" stroke-width="1.2" />
+<text x="510.0" y="294.0" text-anchor="middle" xml:space="preserve" class="s">Registro do</text>
+<text x="510.0" y="310.0" text-anchor="middle" xml:space="preserve" class="s">torso (serviço)</text>
+<rect x="570.0" y="270.0" width="100.0" height="60.0" rx="4" fill="#c8ccd2" stroke="#191919" stroke-width="1.2" />
+<text x="620.0" y="294.0" text-anchor="middle" xml:space="preserve" class="s">Retenção</text>
+<text x="620.0" y="310.0" text-anchor="middle" xml:space="preserve" class="s">dupla EC</text>
+<rect x="680.0" y="270.0" width="100.0" height="60.0" rx="4" fill="#c8ccd2" stroke="#191919" stroke-width="1.2" />
+<text x="730.0" y="294.0" text-anchor="middle" xml:space="preserve" class="s">Reguladores</text>
+<text x="730.0" y="310.0" text-anchor="middle" xml:space="preserve" class="s">de vazão</text>
+<rect x="790.0" y="270.0" width="100.0" height="60.0" rx="4" fill="#d9f0e0" stroke="#191919" stroke-width="1.2" />
+<text x="840.0" y="294.0" text-anchor="middle" xml:space="preserve" class="s">Carretel de</text>
+<text x="840.0" y="310.0" text-anchor="middle" xml:space="preserve" class="s">CIP (removível)</text>
+<rect x="900.0" y="270.0" width="100.0" height="60.0" rx="4" fill="#fde3c8" stroke="#191919" stroke-width="1.2" />
+<text x="950.0" y="294.0" text-anchor="middle" xml:space="preserve" class="s">Venturi + keg</text>
+<text x="950.0" y="310.0" text-anchor="middle" xml:space="preserve" class="s">(dosador)</text>
+<rect x="1010.0" y="270.0" width="100.0" height="60.0" rx="4" fill="#fde3c8" stroke="#191919" stroke-width="1.2" />
+<text x="1060.0" y="294.0" text-anchor="middle" xml:space="preserve" class="s">Mist. estático</text>
+<text x="1060.0" y="310.0" text-anchor="middle" xml:space="preserve" class="s">→ AVB (ponto alto)</text>
+<line x1="120.0" y1="300.0" x2="130.0" y2="300.0" class="ln" marker-end="url(#a)"/>
+<line x1="230.0" y1="300.0" x2="240.0" y2="300.0" class="ln" marker-end="url(#a)"/>
+<line x1="340.0" y1="300.0" x2="350.0" y2="300.0" class="ln" marker-end="url(#a)"/>
+<line x1="450.0" y1="300.0" x2="460.0" y2="300.0" class="ln" marker-end="url(#a)"/>
+<line x1="560.0" y1="300.0" x2="570.0" y2="300.0" class="ln" marker-end="url(#a)"/>
+<line x1="670.0" y1="300.0" x2="680.0" y2="300.0" class="ln" marker-end="url(#a)"/>
+<line x1="780.0" y1="300.0" x2="790.0" y2="300.0" class="ln" marker-end="url(#a)"/>
+<line x1="890.0" y1="300.0" x2="900.0" y2="300.0" class="ln" marker-end="url(#a)"/>
+<line x1="1000.0" y1="300.0" x2="1010.0" y2="300.0" class="ln" marker-end="url(#a)"/>
+<text x="290.0" y="350.0" text-anchor="middle" xml:space="preserve" class="s">ajuste travado em 45 °C + cortes ASSE 1062 por ramal</text>
+<line x1="1060.0" y1="330.0" x2="1060.0" y2="420.0" class="ln" marker-end="url(#a)"/>
+<rect x="990.0" y="420.0" width="150.0" height="50.0" rx="4" fill="#cfe3f7" stroke="#191919" stroke-width="1.2" />
+<text x="1065.0" y="442.0" text-anchor="middle" xml:space="preserve" class="s">arcos do torso</text>
+<text x="1065.0" y="458.0" text-anchor="middle" xml:space="preserve" class="s">(bicos ao ar livre)</text>
+<line x1="400.0" y1="330.0" x2="400.0" y2="410.0" class="ln"/>
+<text x="330.0" y="430.0" text-anchor="start" xml:space="preserve" class="s">→ ramal das pernas (reguladores + carretel) e zonas do híbrido: SEM sabonete</text>
+<line x1="840.0" y1="270.0" x2="840.0" y2="190.0" class="dash"/>
+<text x="560.0" y="150.0" text-anchor="start" xml:space="preserve" class="s">CIP (cítrico 0,5 %): unidade de SERVIÇO desconectada — balde + bomba portátil + mangueira.</text>
+<text x="560.0" y="166.0" text-anchor="start" xml:space="preserve" class="s">O engate só rosqueia no lado do ramo com o carretel RETIRADO; o lado potável recebe tampão cego.</text>
+<text x="560.0" y="182.0" text-anchor="start" xml:space="preserve" class="s">Não existe ligação física entre o ácido e a rede (equivale a separação atmosférica).</text>
+<text x="30.0" y="520.0" text-anchor="start" xml:space="preserve" class="s">Camadas contra refluxo do SABONETE (todas mecânicas): (1) saída livre dos bicos = separação atmosférica natural; (2) AVB no ponto alto do ramal do torso, a jusante</text>
+<text x="30.0" y="538.0" text-anchor="start" xml:space="preserve" class="s">da última válvula (nada fecha a jusante): rompe sifão e drena a zona; (3) retenção dupla de esfera na injeção; (4) retenção de esfera na entrada do casco (sumidouro);</text>
+<text x="30.0" y="556.0" text-anchor="start" xml:space="preserve" class="s">(5) obturador OFF com vedação positiva; (6) retenção dupla controlável EC no ramal do torso, a montante dos reguladores. Sabonete diluído ≈ categoria 3 (EN 1717).</text>
+<text x="30.0" y="574.0" text-anchor="start" xml:space="preserve" class="s">O ácido do CIP NÃO entra por este caminho: o Módulo T foi removido (revisão C3). Materiais a jusante do carretel: inox 316L, PP, PFA, FKM, EPDM, silicone, PEX; latão só DZR.</text>
+</svg>

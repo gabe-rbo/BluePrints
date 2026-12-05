@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chuveiro"
+version = "0.2.0"
+description = "Projeto (modelo hidraulico, termico, dosador, BOM e desenhos) do chuveiro em espiral/cilindro de microjatos"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = ["numpy>=1.26", "scipy>=1.11", "matplotlib>=3.8", "CoolProp>=6.6", "pytest>=8"]
+
+[project.optional-dependencies]
+# make 3d: STEP (FreeCAD) via CadQuery; trimesh e opcional (confere as malhas STL nos testes)
+viz = ["cadquery>=2.4", "trimesh>=4"]
+
+[project.scripts]
+chuveiro = "chuveiro_cli:main"
+
+# Os modulos ficam em model/ com imports planos (import hydraulics as H); instalados como modulos de topo.
+[tool.setuptools]
+package-dir = { "" = "model" }
+py-modules = ["props", "hydraulics", "thermal", "geometry", "foam", "dosing", "scenarios", "report",
+              "bom", "make_drawings", "draw_dosador", "draw_hidraulico", "chuveiro_cli"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "model/tests"]

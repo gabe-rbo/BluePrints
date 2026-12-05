@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="820" viewBox="0 0 1000 820">
+<style>
+text{font-family:Helvetica,Arial,sans-serif;fill:#191919;font-size:12px}
+.s{font-size:10px;fill:#666666} .t{font-size:16px;font-weight:bold} .b{font-weight:bold} .m{font-family:Menlo,Consolas,monospace;font-size:10px;fill:#666666}
+.ln{stroke:#191919;stroke-width:1.2;fill:none} .thin{stroke:#666666;stroke-width:0.7;fill:none}
+.dash{stroke:#666666;stroke-width:0.8;fill:none;stroke-dasharray:4 3}
+.hatch{fill:url(#h)}
+</style>
+<defs><pattern id="h" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+<line x1="0" y1="0" x2="0" y2="6" stroke="#666666" stroke-width="0.8"/></pattern>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M0,0 L10,5 L0,10 z" fill="#191919"/></marker></defs>
+<rect x="0" y="0" width="1000" height="820" fill="#ffffff"/>
+<text x="20.0" y="30.0" text-anchor="start" xml:space="preserve" class="t">Dose de produto [ppm v/v] × ângulo da alavanca × vazão da zona (φ = 0,20; aditivo 25 °C)</text>
+<rect x="100.0" y="70.0" width="520.0" height="330.0" rx="0" fill="#ffffff" stroke="#d9d9d9" stroke-width="1" />
+<line x1="100.0" y1="70.0" x2="100.0" y2="400.0" class="thin"/>
+<text x="100.0" y="416.0" text-anchor="middle" xml:space="preserve" class="s">0</text>
+<line x1="164.0" y1="70.0" x2="164.0" y2="400.0" class="thin"/>
+<text x="164.0" y="416.0" text-anchor="middle" xml:space="preserve" class="s">8</text>
+<line x1="260.0" y1="70.0" x2="260.0" y2="400.0" class="thin"/>
+<text x="260.0" y="416.0" text-anchor="middle" xml:space="preserve" class="s">20</text>
+<line x1="340.0" y1="70.0" x2="340.0" y2="400.0" class="thin"/>
+<text x="340.0" y="416.0" text-anchor="middle" xml:space="preserve" class="s">30</text>
+<line x1="420.0" y1="70.0" x2="420.0" y2="400.0" class="thin"/>
+<text x="420.0" y="416.0" text-anchor="middle" xml:space="preserve" class="s">40</text>
+<line x1="500.0" y1="70.0" x2="500.0" y2="400.0" class="thin"/>
+<text x="500.0" y="416.0" text-anchor="middle" xml:space="preserve" class="s">50</text>
+<line x1="580.0" y1="70.0" x2="580.0" y2="400.0" class="thin"/>
+<text x="580.0" y="416.0" text-anchor="middle" xml:space="preserve" class="s">60</text>
+<line x1="100" y1="400.0" x2="620" y2="400.0" stroke="#d9d9d9" stroke-width="1"/>
+<text x="94.0" y="404.0" text-anchor="end" xml:space="preserve" class="s">0</text>
+<line x1="100" y1="325.0" x2="620" y2="325.0" stroke="#d9d9d9" stroke-width="1"/>
+<text x="94.0" y="329.0" text-anchor="end" xml:space="preserve" class="s">500</text>
+<line x1="100" y1="250.0" x2="620" y2="250.0" stroke="#d9d9d9" stroke-width="1"/>
+<text x="94.0" y="254.0" text-anchor="end" xml:space="preserve" class="s">1000</text>
+<line x1="100" y1="175.0" x2="620" y2="175.0" stroke="#d9d9d9" stroke-width="1"/>
+<text x="94.0" y="179.0" text-anchor="end" xml:space="preserve" class="s">1500</text>
+<line x1="100" y1="100.0" x2="620" y2="100.0" stroke="#d9d9d9" stroke-width="1"/>
+<text x="94.0" y="104.0" text-anchor="end" xml:space="preserve" class="s">2000</text>
+<text x="360.0" y="436.0" text-anchor="middle" xml:space="preserve">θ — ângulo da alavanca [graus]</text>
+<text x="52" y="235.0" transform="rotate(-90 52 235.0)" text-anchor="middle">c [ppm de produto]</text>
+<path d="M100.0,400.0 L164.0,400.0 L164.0,400.0 L180.0,389.7 L196.0,378.6 L212.0,367.4 L228.0,356.2 L244.0,345.0 L260.0,333.8 L276.0,322.6 L292.0,311.4 L308.0,300.2 L324.0,289.0 L340.0,277.8 L356.0,266.6 L372.0,255.5 L388.0,244.3 L404.0,233.1 L420.0,222.0 L436.0,210.9 L452.0,199.8 L468.0,188.7 L484.0,177.6 L500.0,166.5 L516.0,155.4 L532.0,144.3 L548.0,133.3 L564.0,122.2 L580.0,111.2" fill="none" stroke="#f47230" stroke-width="2" stroke-linejoin="round"/>
+<text x="588.0" y="125.2" text-anchor="start" xml:space="preserve" class="s">3 L/min</text>
+<path d="M100.0,400.0 L164.0,400.0 L164.0,400.0 L180.0,388.4 L196.0,376.7 L212.0,365.1 L228.0,353.5 L244.0,341.8 L260.0,330.2 L276.0,318.6 L292.0,307.0 L308.0,295.5 L324.0,283.9 L340.0,272.3 L356.0,260.8 L372.0,249.2 L388.0,237.7 L404.0,226.2 L420.0,214.7 L436.0,203.2 L452.0,191.7 L468.0,180.2 L484.0,168.7 L500.0,157.2 L516.0,145.8 L532.0,134.3 L548.0,122.9 L564.0,111.4 L580.0,100.0" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round"/>
+<text x="588.0" y="105.0" text-anchor="start" xml:space="preserve" class="s">7 L/min</text>
+<path d="M100.0,400.0 L164.0,400.0 L164.0,400.0 L180.0,387.7 L196.0,375.9 L212.0,364.2 L228.0,352.4 L244.0,340.7 L260.0,329.0 L276.0,317.3 L292.0,305.6 L308.0,293.9 L324.0,282.3 L340.0,270.6 L356.0,259.0 L372.0,247.3 L388.0,235.7 L404.0,224.1 L420.0,212.4 L436.0,200.8 L452.0,189.2 L468.0,177.6 L484.0,166.1 L500.0,154.5 L516.0,142.9 L532.0,131.4 L548.0,119.8 L564.0,108.3 L580.0,96.7" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round"/>
+<text x="588.0" y="92.7" text-anchor="start" xml:space="preserve" class="s">20 L/min</text>
+<rect x="130.0" y="80.0" width="170.0" height="70.0" rx="0" fill="#ffffff" stroke="#d9d9d9" stroke-width="1.2" />
+<line x1="140" y1="96" x2="164" y2="96" stroke="#f47230" stroke-width="2"/>
+<text x="170.0" y="100.0" text-anchor="start" xml:space="preserve" class="s">Q = 3 L/min</text>
+<line x1="140" y1="116" x2="164" y2="116" stroke="#257de0" stroke-width="2"/>
+<text x="170.0" y="120.0" text-anchor="start" xml:space="preserve" class="s">Q = 7 L/min (projeto)</text>
+<line x1="140" y1="136" x2="164" y2="136" stroke="#00b894" stroke-width="2"/>
+<text x="170.0" y="140.0" text-anchor="start" xml:space="preserve" class="s">Q = 20 L/min</text>
+<rect x="100.0" y="480.0" width="520.0" height="250.0" rx="0" fill="#ffffff" stroke="#d9d9d9" stroke-width="1" />
+<line x1="127.4" y1="480.0" x2="127.4" y2="730.0" class="thin"/>
+<text x="127.4" y="746.0" text-anchor="middle" xml:space="preserve" class="s">3</text>
+<line x1="182.1" y1="480.0" x2="182.1" y2="730.0" class="thin"/>
+<text x="182.1" y="746.0" text-anchor="middle" xml:space="preserve" class="s">5</text>
+<line x1="236.8" y1="480.0" x2="236.8" y2="730.0" class="thin"/>
+<text x="236.8" y="746.0" text-anchor="middle" xml:space="preserve" class="s">7</text>
+<line x1="318.9" y1="480.0" x2="318.9" y2="730.0" class="thin"/>
+<text x="318.9" y="746.0" text-anchor="middle" xml:space="preserve" class="s">10</text>
+<line x1="428.4" y1="480.0" x2="428.4" y2="730.0" class="thin"/>
+<text x="428.4" y="746.0" text-anchor="middle" xml:space="preserve" class="s">14</text>
+<line x1="592.6" y1="480.0" x2="592.6" y2="730.0" class="thin"/>
+<text x="592.6" y="746.0" text-anchor="middle" xml:space="preserve" class="s">20</text>
+<line x1="100" y1="730.0" x2="620" y2="730.0" stroke="#d9d9d9" stroke-width="1"/>
+<text x="94.0" y="734.0" text-anchor="end" xml:space="preserve" class="s">-15</text>
+<line x1="100" y1="667.5" x2="620" y2="667.5" stroke="#d9d9d9" stroke-width="1"/>
+<text x="94.0" y="671.5" text-anchor="end" xml:space="preserve" class="s">-10</text>
+<line x1="100" y1="605.0" x2="620" y2="605.0" stroke="#d9d9d9" stroke-width="1"/>
+<text x="94.0" y="609.0" text-anchor="end" xml:space="preserve" class="s">-5</text>
+<line x1="100" y1="542.5" x2="620" y2="542.5" stroke="#d9d9d9" stroke-width="1"/>
+<text x="94.0" y="546.5" text-anchor="end" xml:space="preserve" class="s">0</text>
+<line x1="100" y1="480.0" x2="620" y2="480.0" stroke="#d9d9d9" stroke-width="1"/>
+<text x="94.0" y="484.0" text-anchor="end" xml:space="preserve" class="s">5</text>
+<text x="360.0" y="766.0" text-anchor="middle" xml:space="preserve">Q — vazão da zona-sabonete [L/min]</text>
+<text x="52" y="605.0" transform="rotate(-90 52 605.0)" text-anchor="middle">erro de dose vs. reta [%]</text>
+<path d="M113.7,727.0 L130.2,666.2 L146.7,626.0 L163.2,597.4 L179.7,576.0 L196.3,559.3 L212.8,545.9 L229.3,535.0 L245.8,525.9 L262.3,518.2 L278.8,511.6 L295.4,505.8 L311.9,500.8 L328.4,496.4 L344.9,492.4 L361.4,488.9 L377.9,485.7 L394.4,482.8 L411.0,480.2 L427.5,477.8 L444.0,475.6 L460.5,473.6 L477.0,471.7 L493.5,470.0 L510.1,468.4 L526.6,466.9 L543.1,465.5 L559.6,464.2 L576.1,463.0 L592.6,461.8" fill="none" stroke="#f47230" stroke-width="2" stroke-linejoin="round"/>
+<path d="M113.7,625.2 L130.2,592.4 L146.7,572.7 L163.2,559.7 L179.7,550.5 L196.3,543.7 L212.8,538.5 L229.3,534.4 L245.8,531.1 L262.3,528.3 L278.8,526.0 L295.4,524.1 L311.9,522.4 L328.4,521.0 L344.9,519.7 L361.4,518.5 L377.9,517.5 L394.4,516.6 L411.0,515.8 L427.5,515.1 L444.0,514.4 L460.5,513.8 L477.0,513.3 L493.5,512.8 L510.1,512.3 L526.6,511.9 L543.1,511.4 L559.6,511.1 L576.1,510.7 L592.6,510.4" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round"/>
+<path d="M113.7,611.6 L130.2,585.6 L146.7,570.7 L163.2,561.1 L179.7,554.6 L196.3,549.9 L212.8,546.3 L229.3,543.6 L245.8,541.4 L262.3,539.6 L278.8,538.1 L295.4,536.9 L311.9,535.9 L328.4,535.0 L344.9,534.2 L361.4,533.5 L377.9,532.9 L394.4,532.4 L411.0,531.9 L427.5,531.5 L444.0,531.1 L460.5,530.8 L477.0,530.5 L493.5,530.2 L510.1,529.9 L526.6,529.7 L543.1,529.4 L559.6,529.2 L576.1,529.0 L592.6,528.9" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round"/>
+<rect x="430.0" y="640.0" width="180.0" height="76.0" rx="0" fill="#ffffff" stroke="#d9d9d9" stroke-width="1.2" />
+<line x1="440" y1="656" x2="464" y2="656" stroke="#f47230" stroke-width="2"/>
+<text x="470.0" y="660.0" text-anchor="start" xml:space="preserve" class="s">θ = 10° (4 % da escala)</text>
+<line x1="440" y1="676" x2="464" y2="676" stroke="#257de0" stroke-width="2"/>
+<text x="470.0" y="680.0" text-anchor="start" xml:space="preserve" class="s">θ = 20°</text>
+<line x1="440" y1="696" x2="464" y2="696" stroke="#00b894" stroke-width="2"/>
+<text x="470.0" y="700.0" text-anchor="start" xml:space="preserve" class="s">θ = 60° (máx.)</text>
+<text x="660.0" y="90.0" text-anchor="start" xml:space="preserve" class="b">Tabela c [ppm] (T_água 38 °C)</text>
+<text x="660.0" y="110.0" text-anchor="start" xml:space="preserve" class="m">θ \ Q     3     5     7    10    14    20</text>
+<text x="660.0" y="130.0" text-anchor="start" xml:space="preserve" class="m">  10°      69    75    78    80    81    82</text>
+<text x="660.0" y="148.0" text-anchor="start" xml:space="preserve" class="m">  20°     441   459   465   469   472   473</text>
+<text x="660.0" y="166.0" text-anchor="start" xml:space="preserve" class="m">  30°     815   842   851   857   860   863</text>
+<text x="660.0" y="184.0" text-anchor="start" xml:space="preserve" class="m">  40°    1187  1223  1236  1243  1247  1250</text>
+<text x="660.0" y="202.0" text-anchor="start" xml:space="preserve" class="m">  50°    1557  1603  1618  1628  1633  1637</text>
+<text x="660.0" y="220.0" text-anchor="start" xml:space="preserve" class="m">  60°    1925  1982  2000  2011  2018  2022</text>
+<text x="660.0" y="260.0" text-anchor="start" xml:space="preserve" class="b">Sensibilidade (θ = 34°, Q = 7):</text>
+<text x="660.0" y="280.0" text-anchor="start" xml:space="preserve" class="s">aditivo 15 °C: 1001 ppm (-0.4 %)</text>
+<text x="660.0" y="298.0" text-anchor="start" xml:space="preserve" class="s">aditivo 35 °C: 1009 ppm (+0.4 %)</text>
+<text x="660.0" y="316.0" text-anchor="start" xml:space="preserve" class="s">água 30 °C: 1006 ppm (+0.1 %)</text>
+<text x="660.0" y="334.0" text-anchor="start" xml:space="preserve" class="s">água 45 °C: 1004 ppm (-0.1 %)</text>
+<text x="660.0" y="370.0" text-anchor="start" xml:space="preserve" class="s">φ (diluição na bolsa) escala a dose</text>
+<text x="660.0" y="386.0" text-anchor="start" xml:space="preserve" class="s">linearmente: c ∝ φ.</text>
+</svg>

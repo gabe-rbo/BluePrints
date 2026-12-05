@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1100" viewBox="0 0 1000 1100">
+<style>
+text{font-family:Helvetica,Arial,sans-serif;fill:#191919;font-size:12px}
+.s{font-size:10px;fill:#666666} .t{font-size:16px;font-weight:bold} .b{font-weight:bold} .m{font-family:Menlo,Consolas,monospace;font-size:10px;fill:#666666}
+.ln{stroke:#191919;stroke-width:1.2;fill:none} .thin{stroke:#666666;stroke-width:0.7;fill:none}
+.dash{stroke:#666666;stroke-width:0.8;fill:none;stroke-dasharray:4 3}
+.hatch{fill:url(#h)}
+</style>
+<defs><pattern id="h" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+<line x1="0" y1="0" x2="0" y2="6" stroke="#666666" stroke-width="0.8"/></pattern>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M0,0 L10,5 L0,10 z" fill="#191919"/></marker></defs>
+<rect x="0" y="0" width="1000" height="1100" fill="#ffffff"/>
+<text x="20.0" y="30.0" text-anchor="start" xml:space="preserve" class="t">Dosador — VISTA EXPLODIDA (eixo vertical do keg, eixo horizontal da válvula) e lista curta</text>
+<rect x="110.0" y="70.0" width="120.0" height="22.0" rx="0" fill="#e9e4d8" stroke="#191919" stroke-width="1.2" />
+<line x1="260.0" y1="81.0" x2="230.0" y2="81.0" class="thin"/>
+<circle cx="260.0" cy="81.0" r="9.0" fill="#ffffff" stroke="#191919" stroke-width="1.2"/>
+<text x="260.0" y="85.0" text-anchor="middle" xml:space="preserve" class="b">1</text>
+<line x1="170.0" y1="94.0" x2="170.0" y2="112.0" class="dash"/>
+<rect x="120.0" y="114.0" width="100.0" height="240.0" rx="0" fill="#c8ccd2" stroke="#191919" stroke-width="1.2" />
+<line x1="250.0" y1="234.0" x2="220.0" y2="234.0" class="thin"/>
+<circle cx="250.0" cy="234.0" r="9.0" fill="#ffffff" stroke="#191919" stroke-width="1.2"/>
+<text x="250.0" y="238.0" text-anchor="middle" xml:space="preserve" class="b">2</text>
+<line x1="170.0" y1="356.0" x2="170.0" y2="374.0" class="dash"/>
+<rect x="130.0" y="376.0" width="80.0" height="200.0" rx="4" fill="#fde3c8" stroke="#191919" stroke-width="1.2" />
+<line x1="240.0" y1="476.0" x2="210.0" y2="476.0" class="thin"/>
+<circle cx="240.0" cy="476.0" r="9.0" fill="#ffffff" stroke="#191919" stroke-width="1.2"/>
+<text x="240.0" y="480.0" text-anchor="middle" xml:space="preserve" class="b">3</text>
+<line x1="170.0" y1="578.0" x2="170.0" y2="596.0" class="dash"/>
+<rect x="95.0" y="598.0" width="150.0" height="50.0" rx="0" fill="#e9e4d8" stroke="#191919" stroke-width="1.2" />
+<line x1="275.0" y1="623.0" x2="245.0" y2="623.0" class="thin"/>
+<circle cx="275.0" cy="623.0" r="9.0" fill="#ffffff" stroke="#191919" stroke-width="1.2"/>
+<text x="275.0" y="627.0" text-anchor="middle" xml:space="preserve" class="b">4</text>
+<line x1="170.0" y1="650.0" x2="170.0" y2="668.0" class="dash"/>
+<rect x="40.0" y="723.0" width="30.0" height="14.0" rx="0" fill="#ffffff" stroke="#191919" stroke-width="1.2" />
+<line x1="55.0" y1="683.0" x2="55.0" y2="723.0" class="thin"/>
+<circle cx="55.0" cy="683.0" r="9.0" fill="#ffffff" stroke="#191919" stroke-width="1.2"/>
+<text x="55.0" y="687.0" text-anchor="middle" xml:space="preserve" class="b">9</text>
+<line x1="72.0" y1="730.0" x2="84.0" y2="730.0" class="dash"/>
+<rect x="86.0" y="718.0" width="26.0" height="24.0" rx="0" fill="#fde3c8" stroke="#191919" stroke-width="1.2" />
+<line x1="99.0" y1="678.0" x2="99.0" y2="718.0" class="thin"/>
+<circle cx="99.0" cy="678.0" r="9.0" fill="#ffffff" stroke="#191919" stroke-width="1.2"/>
+<text x="99.0" y="682.0" text-anchor="middle" xml:space="preserve" class="b">6</text>
+<line x1="114.0" y1="730.0" x2="126.0" y2="730.0" class="dash"/>
+<rect x="128.0" y="712.0" width="6.0" height="36.0" rx="0" fill="#c8ccd2" stroke="#191919" stroke-width="1.2" />
+<line x1="131.0" y1="672.0" x2="131.0" y2="712.0" class="thin"/>
+<circle cx="131.0" cy="672.0" r="9.0" fill="#ffffff" stroke="#191919" stroke-width="1.2"/>
+<text x="131.0" y="676.0" text-anchor="middle" xml:space="preserve" class="b">7</text>
+<line x1="136.0" y1="730.0" x2="148.0" y2="730.0" class="dash"/>
+<rect x="150.0" y="725.0" width="120.0" height="10.0" rx="0" fill="#c8ccd2" stroke="#191919" stroke-width="1.2" />
+<line x1="210.0" y1="685.0" x2="210.0" y2="725.0" class="thin"/>
+<circle cx="210.0" cy="685.0" r="9.0" fill="#ffffff" stroke="#191919" stroke-width="1.2"/>
+<text x="210.0" y="689.0" text-anchor="middle" xml:space="preserve" class="b">8</text>
+<line x1="272.0" y1="730.0" x2="284.0" y2="730.0" class="dash"/>
+<rect x="286.0" y="722.0" width="26.0" height="16.0" rx="0" fill="#3a3a3a" stroke="#191919" stroke-width="1.2" />
+<line x1="299.0" y1="682.0" x2="299.0" y2="722.0" class="thin"/>
+<circle cx="299.0" cy="682.0" r="9.0" fill="#ffffff" stroke="#191919" stroke-width="1.2"/>
+<text x="299.0" y="686.0" text-anchor="middle" xml:space="preserve" class="b">10</text>
+<line x1="314.0" y1="730.0" x2="326.0" y2="730.0" class="dash"/>
+<rect x="328.0" y="710.0" width="40.0" height="40.0" rx="0" fill="#e9e4d8" stroke="#191919" stroke-width="1.2" />
+<line x1="348.0" y1="670.0" x2="348.0" y2="710.0" class="thin"/>
+<circle cx="348.0" cy="670.0" r="9.0" fill="#ffffff" stroke="#191919" stroke-width="1.2"/>
+<text x="348.0" y="674.0" text-anchor="middle" xml:space="preserve" class="b">11</text>
+<line x1="370.0" y1="730.0" x2="382.0" y2="730.0" class="dash"/>
+<rect x="384.0" y="722.0" width="160.0" height="16.0" rx="0" fill="#8a6a44" stroke="#191919" stroke-width="1.2" />
+<line x1="464.0" y1="682.0" x2="464.0" y2="722.0" class="thin"/>
+<circle cx="464.0" cy="682.0" r="9.0" fill="#ffffff" stroke="#191919" stroke-width="1.2"/>
+<text x="464.0" y="686.0" text-anchor="middle" xml:space="preserve" class="b">12</text>
+<line x1="546.0" y1="730.0" x2="558.0" y2="730.0" class="dash"/>
+<rect x="560.0" y="710.0" width="40.0" height="40.0" rx="0" fill="#c8ccd2" stroke="#191919" stroke-width="1.2" />
+<line x1="580.0" y1="670.0" x2="580.0" y2="710.0" class="thin"/>
+<circle cx="580.0" cy="670.0" r="9.0" fill="#ffffff" stroke="#191919" stroke-width="1.2"/>
+<text x="580.0" y="674.0" text-anchor="middle" xml:space="preserve" class="b">13</text>
+<line x1="602.0" y1="730.0" x2="614.0" y2="730.0" class="dash"/>
+<rect x="40.0" y="800.0" width="60.0" height="14.0" rx="0" fill="#c8ccd2" stroke="#191919" stroke-width="1.2" />
+<line x1="120.0" y1="807.0" x2="100.0" y2="807.0" class="thin"/>
+<circle cx="120.0" cy="807.0" r="9.0" fill="#ffffff" stroke="#191919" stroke-width="1.2"/>
+<text x="120.0" y="811.0" text-anchor="middle" xml:space="preserve" class="b">14</text>
+<rect x="40.0" y="832.0" width="40.0" height="14.0" rx="0" fill="#cfe3f7" stroke="#191919" stroke-width="1.2" />
+<line x1="100.0" y1="839.0" x2="80.0" y2="839.0" class="thin"/>
+<circle cx="100.0" cy="839.0" r="9.0" fill="#ffffff" stroke="#191919" stroke-width="1.2"/>
+<text x="100.0" y="843.0" text-anchor="middle" xml:space="preserve" class="b">5</text>
+<rect x="40.0" y="864.0" width="40.0" height="14.0" rx="0" fill="#ffffff" stroke="#191919" stroke-width="1.2" />
+<line x1="100.0" y1="871.0" x2="80.0" y2="871.0" class="thin"/>
+<circle cx="100.0" cy="871.0" r="9.0" fill="#ffffff" stroke="#191919" stroke-width="1.2"/>
+<text x="100.0" y="875.0" text-anchor="middle" xml:space="preserve" class="b">16</text>
+<rect x="40.0" y="896.0" width="160.0" height="8.0" rx="0" fill="#fde3c8" stroke="#191919" stroke-width="1.2" />
+<line x1="220.0" y1="900.0" x2="200.0" y2="900.0" class="thin"/>
+<circle cx="220.0" cy="900.0" r="9.0" fill="#ffffff" stroke="#191919" stroke-width="1.2"/>
+<text x="220.0" y="904.0" text-anchor="middle" xml:space="preserve" class="b">15</text>
+<rect x="40.0" y="928.0" width="180.0" height="22.0" rx="0" fill="#cfe3f7" stroke="#191919" stroke-width="1.2" />
+<line x1="240.0" y1="939.0" x2="220.0" y2="939.0" class="thin"/>
+<circle cx="240.0" cy="939.0" r="9.0" fill="#ffffff" stroke="#191919" stroke-width="1.2"/>
+<text x="240.0" y="943.0" text-anchor="middle" xml:space="preserve" class="b">17</text>
+<rect x="40.0" y="964.0" width="90.0" height="18.0" rx="0" fill="#e9e4d8" stroke="#191919" stroke-width="1.2" />
+<line x1="150.0" y1="973.0" x2="130.0" y2="973.0" class="thin"/>
+<circle cx="150.0" cy="973.0" r="9.0" fill="#ffffff" stroke="#191919" stroke-width="1.2"/>
+<text x="150.0" y="977.0" text-anchor="middle" xml:space="preserve" class="b">19</text>
+<rect x="40.0" y="996.0" width="40.0" height="40.0" rx="0" fill="#c8ccd2" stroke="#191919" stroke-width="1.2" />
+<line x1="100.0" y1="1016.0" x2="80.0" y2="1016.0" class="thin"/>
+<circle cx="100.0" cy="1016.0" r="9.0" fill="#ffffff" stroke="#191919" stroke-width="1.2"/>
+<text x="100.0" y="1020.0" text-anchor="middle" xml:space="preserve" class="b">20</text>
+<rect x="40.0" y="1050.0" width="160.0" height="8.0" rx="0" fill="#257de0" stroke="#191919" stroke-width="1.2" />
+<line x1="220.0" y1="1054.0" x2="200.0" y2="1054.0" class="thin"/>
+<circle cx="220.0" cy="1054.0" r="9.0" fill="#ffffff" stroke="#191919" stroke-width="1.2"/>
+<text x="220.0" y="1058.0" text-anchor="middle" xml:space="preserve" class="b">18</text>
+<text x="520.0" y="70.0" text-anchor="start" xml:space="preserve" class="b">Nº  Peça (ver BOM completa na memória, tab. 8)</text>
+<text x="520.0" y="92.0" text-anchor="start" xml:space="preserve" class="s"> 1  Tampa baioneta PP + purgador de ar (parafuso inox + O-ring FKM)</text>
+<text x="520.0" y="112.0" text-anchor="start" xml:space="preserve" class="s"> 2  Casco: tubo inox 316L Ø90×1,5 × 280 mm (PN6)</text>
+<text x="520.0" y="132.0" text-anchor="start" xml:space="preserve" class="s"> 3  Bolsa (liner) LLDPE/EVA 1,5 L com bocal PP Ø20</text>
+<text x="520.0" y="152.0" text-anchor="start" xml:space="preserve" class="s"> 4  Flange-bloco inferior PP-H/PVDF (ou 316L usinado)</text>
+<text x="520.0" y="172.0" text-anchor="start" xml:space="preserve" class="s"> 5  Entrada de água do casco + retenção de esfera PTFE Ø4</text>
+<text x="520.0" y="192.0" text-anchor="start" xml:space="preserve" class="s"> 6  Câmara A (aditivo) + obturador com O-ring FKM de face</text>
+<text x="520.0" y="212.0" text-anchor="start" xml:space="preserve" class="s"> 7  Lâmina-sede 316L 0,10 mm, furo Ø4,00 H6 (aresta viva)</text>
+<text x="520.0" y="232.0" text-anchor="start" xml:space="preserve" class="s"> 8  Agulha Ø4 h5 316L com ranhura V 90° perfilada (δ ≤ 0,70 mm)</text>
+<text x="520.0" y="252.0" text-anchor="start" xml:space="preserve" class="s"> 9  Mola de fechamento inox 302, F0 ≈ 12 N (vence O-ring de face)</text>
+<text x="520.0" y="272.0" text-anchor="start" xml:space="preserve" class="s">10  Haste + 2 O-rings FKM 4×1,5 (vedação dinâmica)</text>
+<text x="520.0" y="292.0" text-anchor="start" xml:space="preserve" class="s">11  Came arquimediano POM-C (seco), 0,115 mm/grau</text>
+<text x="520.0" y="312.0" text-anchor="start" xml:space="preserve" class="s">12  Alavanca 'chopeira' 316L/madeira, raio 60 mm, mola torsional</text>
+<text x="520.0" y="332.0" text-anchor="start" xml:space="preserve" class="s">13  Catraca 5° + lingueta + pistão de trava Ø16 (p montante)</text>
+<text x="520.0" y="352.0" text-anchor="start" xml:space="preserve" class="s">14  Válvula-lançadeira FLUSH (bolsa→A / água→A), mola</text>
+<text x="520.0" y="372.0" text-anchor="start" xml:space="preserve" class="s">15  Linha de injeção PTFE/PFA 4×6 mm</text>
+<text x="520.0" y="392.0" text-anchor="start" xml:space="preserve" class="s">16  Retenção dupla de esfera PTFE (crack ≈ 56 Pa cada)</text>
+<text x="520.0" y="412.0" text-anchor="start" xml:space="preserve" class="s">17  Venturi 316L DN15, garganta Ø5,76 (β = 0,38)</text>
+<text x="520.0" y="432.0" text-anchor="start" xml:space="preserve" class="s">18  Tomada de alta (montante) → casco, tubo 4×6</text>
+<text x="520.0" y="452.0" text-anchor="start" xml:space="preserve" class="s">19  Misturador estático PP 6 elementos Ø12</text>
+<text x="520.0" y="472.0" text-anchor="start" xml:space="preserve" class="s">20  Quebra-vácuo atmosférico (AVB) DN15 no ponto alto</text>
+</svg>

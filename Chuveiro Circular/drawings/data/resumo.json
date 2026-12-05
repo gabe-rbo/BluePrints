@@ -1,0 +1,785 @@
+{
+ "espiral_1p": {
+  "params": {
+   "variant": "spiral",
+   "n_people": 1,
+   "R": 0.6000000000000001,
+   "t": 0.06,
+   "wall_height": 2.2,
+   "ceiling_z": 2.1500000000000004,
+   "corridor_width": 0.65,
+   "door_width": 0.65,
+   "blend_order": 5,
+   "blend_space": "u",
+   "min_bend_radius": 0.15,
+   "sight_margin": 0.17453292519943295,
+   "sight_criterion": "strong",
+   "convex_margin": 0.1,
+   "station_offset": 0.0,
+   "door_gap": 0.01,
+   "door_thickness": 0.01,
+   "door_overlap": 0.05,
+   "theta_s": null,
+   "psi_end": null
+  },
+  "wall": {
+   "R": 0.6000000000000001,
+   "t": 0.06,
+   "w": 0.65,
+   "Rc": 0.6300000000000001,
+   "H": 0.71,
+   "theta_s_deg": 112.42650716922975,
+   "psi_r_min_deg": 102.20591560839068,
+   "beta_sight_deg": 119.49432007574713,
+   "psi_end_deg": 241.92082724497686,
+   "corridor_angle_deg": 129.49432007574708,
+   "sweep_deg": 489.4943200757471,
+   "L_face_in": 7.496367635906592,
+   "L_mid": 7.752666262560575,
+   "L_face_out": 8.008964889214557,
+   "Lseg_circle": 2.7222127320524963,
+   "Lseg_transition": 2.0019165182508174,
+   "Lseg_outer": 3.028537012257261,
+   "doorway_chord": 0.9973357543361758,
+   "A_interior": 1.1309733552923258,
+   "A_corridor": 1.4470304642520233,
+   "A_footprint": 3.5434441117358375,
+   "bbox_x": 2.0299997971362562,
+   "bbox_y": 2.5417422054120897,
+   "kappa_min": 0.2366783681352079,
+   "rho_min": 0.5734729610521462
+  },
+  "zones": {
+   "teto": {
+    "n": 12,
+    "Q_lpm": 7.5,
+    "lambda_balanced": 0.19825071799737173
+   },
+   "ombros": {
+    "n": 4,
+    "Q_lpm": 4.0,
+    "lambda_balanced": 1.5715991506542486
+   },
+   "torso": {
+    "n": 7,
+    "Q_lpm": 7.0,
+    "lambda_balanced": 1.0245600496384824
+   },
+   "pernas": {
+    "n": 11,
+    "Q_lpm": 11.0,
+    "lambda_balanced": 1.5958911513575764
+   },
+   "diagonais": {
+    "n": 3,
+    "Q_lpm": 3.0,
+    "lambda_balanced": 0.0
+   }
+  },
+  "n_total": 37,
+  "Q_all_nominal": 32.5,
+  "coverage": {
+   "covered": 0.99424938754037,
+   "CU_inst_all": 0.47718076247132024,
+   "CU_inst_body": 0.5298923718550415,
+   "CU_rot_body": 0.6337676131427322,
+   "CU_rot_body_balanced": 0.8483300967405935,
+   "band": {
+    "teto": 0.7932179340308412,
+    "ombros": 0.9964021007844452,
+    "torso": 0.9736958798140375,
+    "pernas": 0.9978964890016181,
+    "diagonais": 0.8131623775969709
+   }
+  },
+  "zone_groups": {
+   "15.0": {
+    "groups": [
+     [
+      "pernas",
+      "ombros"
+     ],
+     [
+      "teto",
+      "torso"
+     ],
+     [
+      "diagonais"
+     ]
+    ],
+    "loads": [
+     15.0,
+     14.5,
+     3.0
+    ],
+    "over_capacity": []
+   },
+   "24.0": {
+    "groups": [
+     [
+      "pernas",
+      "teto",
+      "ombros"
+     ],
+     [
+      "torso",
+      "diagonais"
+     ]
+    ],
+    "loads": [
+     22.5,
+     10.0
+    ],
+    "over_capacity": []
+   },
+   "33.0": {
+    "groups": [
+     [
+      "pernas",
+      "teto",
+      "torso",
+      "ombros",
+      "diagonais"
+     ]
+    ],
+    "loads": [
+     32.5
+    ],
+    "over_capacity": []
+   }
+  },
+  "visible_ray_fraction": 0.0
+ },
+ "espiral_2p": {
+  "params": {
+   "variant": "spiral",
+   "n_people": 2,
+   "R": 1.0,
+   "t": 0.06,
+   "wall_height": 2.2,
+   "ceiling_z": 2.1500000000000004,
+   "corridor_width": 0.65,
+   "door_width": 0.65,
+   "blend_order": 5,
+   "blend_space": "u",
+   "min_bend_radius": 0.15,
+   "sight_margin": 0.17453292519943295,
+   "sight_criterion": "strong",
+   "convex_margin": 0.1,
+   "station_offset": 0.42500000000000004,
+   "door_gap": 0.01,
+   "door_thickness": 0.01,
+   "door_overlap": 0.05,
+   "theta_s": null,
+   "psi_end": null
+  },
+  "wall": {
+   "R": 1.0,
+   "t": 0.06,
+   "w": 0.65,
+   "Rc": 1.03,
+   "H": 0.71,
+   "theta_s_deg": 98.17688706153044,
+   "psi_r_min_deg": 89.2517155104822,
+   "beta_sight_deg": 103.38481198738326,
+   "psi_end_deg": 211.56169904891368,
+   "corridor_angle_deg": 113.38481198738324,
+   "sweep_deg": 473.38481198738316,
+   "L_face_in": 10.354569747352205,
+   "L_mid": 10.60243345529563,
+   "L_face_out": 10.850297163239055,
+   "Lseg_circle": 4.706765639955178,
+   "Lseg_transition": 2.4523151891142962,
+   "Lseg_outer": 3.4433526262261567,
+   "doorway_chord": 1.5114427871883307,
+   "A_interior": 3.141592653589793,
+   "A_corridor": 1.7815391964138487,
+   "A_footprint": 6.23993520733535,
+   "bbox_x": 2.829998830618146,
+   "bbox_y": 2.82625755493337,
+   "kappa_min": 0.15117501787199628,
+   "rho_min": 0.8054491903077653
+  },
+  "zones": {
+   "teto": {
+    "n": 24,
+    "Q_lpm": 15.0,
+    "lambda_balanced": 0.25213882707203544
+   },
+   "ombros": {
+    "n": 6,
+    "Q_lpm": 6.0,
+    "lambda_balanced": 1.9846186073311547
+   },
+   "torso": {
+    "n": 11,
+    "Q_lpm": 11.0,
+    "lambda_balanced": 0.9115513422117107
+   },
+   "pernas": {
+    "n": 17,
+    "Q_lpm": 17.0,
+    "lambda_balanced": 1.6637141873884538
+   },
+   "diagonais": {
+    "n": 5,
+    "Q_lpm": 5.0,
+    "lambda_balanced": 0.0
+   }
+  },
+  "n_total": 63,
+  "Q_all_nominal": 54.0,
+  "coverage": {
+   "covered": 0.9984852557090099,
+   "CU_inst_all": 0.32261018338949277,
+   "CU_inst_body": 0.3742647163145687,
+   "CU_rot_body": 0.6010688175879565,
+   "CU_rot_body_balanced": 0.8611232554890861,
+   "band": {
+    "teto": 0.7932179340308412,
+    "ombros": 0.9895100579077003,
+    "torso": 0.9713792106949014,
+    "pernas": 0.9942785872664267,
+    "diagonais": 0.7099224630794729
+   }
+  },
+  "zone_groups": {
+   "15.0": {
+    "groups": [
+     [
+      "teto"
+     ],
+     [
+      "torso"
+     ],
+     [
+      "ombros",
+      "diagonais"
+     ]
+    ],
+    "loads": [
+     15.0,
+     11.0,
+     11.0
+    ],
+    "over_capacity": [
+     "pernas"
+    ]
+   },
+   "24.0": {
+    "groups": [
+     [
+      "pernas",
+      "ombros"
+     ],
+     [
+      "teto",
+      "diagonais"
+     ],
+     [
+      "torso"
+     ]
+    ],
+    "loads": [
+     23.0,
+     20.0,
+     11.0
+    ],
+    "over_capacity": []
+   },
+   "33.0": {
+    "groups": [
+     [
+      "pernas",
+      "teto"
+     ],
+     [
+      "torso",
+      "ombros",
+      "diagonais"
+     ]
+    ],
+    "loads": [
+     32.0,
+     22.0
+    ],
+    "over_capacity": []
+   }
+  },
+  "zones_by_station_Q": {
+   "pernas@P1": 9.0,
+   "pernas@P2": 8.0,
+   "torso@P1": 6.0,
+   "torso@P2": 5.0,
+   "ombros@P1": 3.0,
+   "ombros@P2": 3.0,
+   "diagonais@P1": 3.0,
+   "diagonais@P2": 2.0,
+   "teto@P1": 7.499999999999999,
+   "teto@P2": 7.499999999999999
+  },
+  "zone_groups_by_station": {
+   "15.0": {
+    "groups": [
+     [
+      "pernas@P1",
+      "torso@P1"
+     ],
+     [
+      "pernas@P2",
+      "torso@P2",
+      "diagonais@P2"
+     ],
+     [
+      "teto@P1",
+      "teto@P2"
+     ],
+     [
+      "ombros@P1",
+      "ombros@P2",
+      "diagonais@P1"
+     ]
+    ],
+    "loads": [
+     15.0,
+     15.0,
+     14.999999999999998,
+     9.0
+    ],
+    "over_capacity": []
+   },
+   "24.0": {
+    "groups": [
+     [
+      "pernas@P1",
+      "pernas@P2",
+      "torso@P1"
+     ],
+     [
+      "teto@P1",
+      "teto@P2",
+      "torso@P2",
+      "ombros@P1"
+     ],
+     [
+      "ombros@P2",
+      "diagonais@P1",
+      "diagonais@P2"
+     ]
+    ],
+    "loads": [
+     23.0,
+     23.0,
+     8.0
+    ],
+    "over_capacity": []
+   },
+   "33.0": {
+    "groups": [
+     [
+      "pernas@P1",
+      "pernas@P2",
+      "teto@P1",
+      "teto@P2"
+     ],
+     [
+      "torso@P1",
+      "torso@P2",
+      "ombros@P1",
+      "ombros@P2",
+      "diagonais@P1",
+      "diagonais@P2"
+     ]
+    ],
+    "loads": [
+     32.0,
+     22.0
+    ],
+    "over_capacity": []
+   }
+  },
+  "visible_ray_fraction": 0.0
+ },
+ "cilindro_porta_1p": {
+  "params": {
+   "variant": "cylinder",
+   "n_people": 1,
+   "R": 0.6000000000000001,
+   "t": 0.06,
+   "wall_height": 2.2,
+   "ceiling_z": 2.1500000000000004,
+   "corridor_width": 0.65,
+   "door_width": 0.65,
+   "blend_order": 5,
+   "blend_space": "u",
+   "min_bend_radius": 0.15,
+   "sight_margin": 0.17453292519943295,
+   "sight_criterion": "strong",
+   "convex_margin": 0.1,
+   "station_offset": 0.0,
+   "door_gap": 0.01,
+   "door_thickness": 0.01,
+   "door_overlap": 0.05,
+   "theta_s": null,
+   "psi_end": null
+  },
+  "wall": {
+   "R": 0.6000000000000001,
+   "t": 0.06,
+   "Rc": 0.6300000000000001,
+   "theta_d_deg": 65.59433659164729,
+   "door_chord": 0.65,
+   "R_track": 0.6750000000000002,
+   "leaf_angle_deg": 74.08260022321504,
+   "L_leaf": 0.8727650723253075,
+   "L_face_in": 3.0830088977963683,
+   "L_mid": 3.2371593426861867,
+   "L_face_out": 3.391309787576005,
+   "A_interior": 1.1309733552923258,
+   "A_footprint": 1.452672443019921,
+   "bbox_x": 1.3600000000000003,
+   "bbox_y": 1.3600000000000003
+  },
+  "zones": {
+   "teto": {
+    "n": 12,
+    "Q_lpm": 7.5,
+    "lambda_balanced": 0.09742320246633127
+   },
+   "ombros": {
+    "n": 4,
+    "Q_lpm": 4.0,
+    "lambda_balanced": 1.162302792845044
+   },
+   "torso": {
+    "n": 7,
+    "Q_lpm": 7.0,
+    "lambda_balanced": 1.1011287087697
+   },
+   "pernas": {
+    "n": 11,
+    "Q_lpm": 11.0,
+    "lambda_balanced": 1.6085515914863213
+   },
+   "diagonais": {
+    "n": 3,
+    "Q_lpm": 3.0,
+    "lambda_balanced": 0.5727154474616348
+   }
+  },
+  "n_total": 37,
+  "Q_all_nominal": 32.5,
+  "coverage": {
+   "covered": 0.9946067736379366,
+   "CU_inst_all": 0.5316700512325745,
+   "CU_inst_body": 0.6113351715363102,
+   "CU_rot_body": 0.6330807652807504,
+   "CU_rot_body_balanced": 0.8525203961594409,
+   "band": {
+    "teto": 0.7932179340308412,
+    "ombros": 1.0,
+    "torso": 0.9896755791740446,
+    "pernas": 0.9989139153789715,
+    "diagonais": 0.8834040717682211
+   }
+  },
+  "zone_groups": {
+   "15.0": {
+    "groups": [
+     [
+      "pernas",
+      "ombros"
+     ],
+     [
+      "teto",
+      "torso"
+     ],
+     [
+      "diagonais"
+     ]
+    ],
+    "loads": [
+     15.0,
+     14.5,
+     3.0
+    ],
+    "over_capacity": []
+   },
+   "24.0": {
+    "groups": [
+     [
+      "pernas",
+      "teto",
+      "ombros"
+     ],
+     [
+      "torso",
+      "diagonais"
+     ]
+    ],
+    "loads": [
+     22.5,
+     10.0
+    ],
+    "over_capacity": []
+   },
+   "33.0": {
+    "groups": [
+     [
+      "pernas",
+      "teto",
+      "torso",
+      "ombros",
+      "diagonais"
+     ]
+    ],
+    "loads": [
+     32.5
+    ],
+    "over_capacity": []
+   }
+  }
+ },
+ "cilindro_porta_2p": {
+  "params": {
+   "variant": "cylinder",
+   "n_people": 2,
+   "R": 1.0,
+   "t": 0.06,
+   "wall_height": 2.2,
+   "ceiling_z": 2.1500000000000004,
+   "corridor_width": 0.65,
+   "door_width": 0.65,
+   "blend_order": 5,
+   "blend_space": "u",
+   "min_bend_radius": 0.15,
+   "sight_margin": 0.17453292519943295,
+   "sight_criterion": "strong",
+   "convex_margin": 0.1,
+   "station_offset": 0.42500000000000004,
+   "door_gap": 0.01,
+   "door_thickness": 0.01,
+   "door_overlap": 0.05,
+   "theta_s": null,
+   "psi_end": null
+  },
+  "wall": {
+   "R": 1.0,
+   "t": 0.06,
+   "Rc": 1.03,
+   "theta_d_deg": 37.93114997769715,
+   "door_chord": 0.65,
+   "R_track": 1.075,
+   "leaf_angle_deg": 43.26098993240249,
+   "L_leaf": 0.8116752153919833,
+   "L_face_in": 5.6211618510009975,
+   "L_mid": 5.789796706531027,
+   "L_face_out": 5.958431562061057,
+   "A_interior": 3.141592653589793,
+   "A_footprint": 3.6643536711471336,
+   "bbox_x": 2.1599999999999997,
+   "bbox_y": 2.1599999999999997
+  },
+  "zones": {
+   "teto": {
+    "n": 24,
+    "Q_lpm": 15.0,
+    "lambda_balanced": 0.2079772557283058
+   },
+   "ombros": {
+    "n": 7,
+    "Q_lpm": 7.0,
+    "lambda_balanced": 2.134933334956105
+   },
+   "torso": {
+    "n": 13,
+    "Q_lpm": 13.0,
+    "lambda_balanced": 0.845345723387294
+   },
+   "pernas": {
+    "n": 20,
+    "Q_lpm": 20.0,
+    "lambda_balanced": 1.5973156707673928
+   },
+   "diagonais": {
+    "n": 6,
+    "Q_lpm": 6.0,
+    "lambda_balanced": 0.0
+   }
+  },
+  "n_total": 70,
+  "Q_all_nominal": 61.0,
+  "coverage": {
+   "covered": 0.9995487895736469,
+   "CU_inst_all": 0.3987050498343031,
+   "CU_inst_body": 0.45800508655630356,
+   "CU_rot_body": 0.6267334396136313,
+   "CU_rot_body_balanced": 0.8616954304564676,
+   "band": {
+    "teto": 0.7932179340308412,
+    "ombros": 0.9991986404920344,
+    "torso": 0.9929852998688257,
+    "pernas": 0.997378436958678,
+    "diagonais": 0.8531999704687006
+   }
+  },
+  "zone_groups": {
+   "15.0": {
+    "groups": [
+     [
+      "teto"
+     ],
+     [
+      "torso"
+     ],
+     [
+      "ombros",
+      "diagonais"
+     ]
+    ],
+    "loads": [
+     15.0,
+     13.0,
+     13.0
+    ],
+    "over_capacity": [
+     "pernas"
+    ]
+   },
+   "24.0": {
+    "groups": [
+     [
+      "pernas"
+     ],
+     [
+      "teto",
+      "ombros"
+     ],
+     [
+      "torso",
+      "diagonais"
+     ]
+    ],
+    "loads": [
+     20.0,
+     22.0,
+     19.0
+    ],
+    "over_capacity": []
+   },
+   "33.0": {
+    "groups": [
+     [
+      "pernas",
+      "torso"
+     ],
+     [
+      "teto",
+      "ombros",
+      "diagonais"
+     ]
+    ],
+    "loads": [
+     33.0,
+     28.0
+    ],
+    "over_capacity": []
+   }
+  },
+  "zones_by_station_Q": {
+   "pernas@P1": 11.0,
+   "pernas@P2": 9.0,
+   "torso@P1": 7.0,
+   "torso@P2": 6.0,
+   "ombros@P1": 4.0,
+   "ombros@P2": 3.0,
+   "diagonais@P1": 3.0,
+   "diagonais@P2": 3.0,
+   "teto@P1": 7.499999999999999,
+   "teto@P2": 7.499999999999999
+  },
+  "zone_groups_by_station": {
+   "15.0": {
+    "groups": [
+     [
+      "pernas@P1",
+      "ombros@P1"
+     ],
+     [
+      "pernas@P2",
+      "torso@P2"
+     ],
+     [
+      "teto@P1",
+      "teto@P2"
+     ],
+     [
+      "torso@P1",
+      "ombros@P2",
+      "diagonais@P1"
+     ],
+     [
+      "diagonais@P2"
+     ]
+    ],
+    "loads": [
+     15.0,
+     15.0,
+     14.999999999999998,
+     13.0,
+     3.0
+    ],
+    "over_capacity": []
+   },
+   "24.0": {
+    "groups": [
+     [
+      "pernas@P1",
+      "pernas@P2",
+      "ombros@P1"
+     ],
+     [
+      "teto@P1",
+      "teto@P2",
+      "torso@P1"
+     ],
+     [
+      "torso@P2",
+      "ombros@P2",
+      "diagonais@P1",
+      "diagonais@P2"
+     ]
+    ],
+    "loads": [
+     24.0,
+     22.0,
+     15.0
+    ],
+    "over_capacity": []
+   },
+   "33.0": {
+    "groups": [
+     [
+      "pernas@P1",
+      "pernas@P2",
+      "teto@P1",
+      "ombros@P1"
+     ],
+     [
+      "teto@P2",
+      "torso@P1",
+      "torso@P2",
+      "ombros@P2",
+      "diagonais@P1",
+      "diagonais@P2"
+     ]
+    ],
+    "loads": [
+     31.5,
+     29.5
+    ],
+    "over_capacity": []
+   }
+  }
+ }
+}

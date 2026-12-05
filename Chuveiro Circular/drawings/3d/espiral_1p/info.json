@@ -1,0 +1,54 @@
+{
+ "config": "espiral_1p",
+ "n_nozzles": 37,
+ "R": 0.6000000000000001,
+ "t": 0.06,
+ "wall_height": 2.2,
+ "flow_modes": [
+  "micro",
+  "hibrido"
+ ],
+ "closed": {
+  "parede.stl": true,
+  "arcos.stl": true,
+  "estrutura.stl": true,
+  "bicos.stl": true,
+  "manequim.stl": true,
+  "maquete_1a20_parede.stl": true,
+  "maquete_1a20_base.stl": true,
+  "maquete_1a20_arcos.stl": true,
+  "maquete_1a20_bicos.stl": true,
+  "maquete_1a20_manequim.stl": true,
+  "maquete_1a20_completa.stl": true
+ },
+ "stl_units": "mm (escala 1:1)",
+ "step": "modelo.step",
+ "notes": [],
+ "maquete": {
+  "scale": "1:20",
+  "wall_thickness_mm": 3.0,
+  "wall_thickness_true_scaled_mm": 3.0,
+  "min_wall_mm": 1.2,
+  "rod_diameter_mm": 1.6,
+  "riser_diameter_mm": 1.6,
+  "height_mm": 110.0,
+  "tubes_on": "face externa (a maquete nao tem tubo embutido)"
+ },
+ "files": [
+  "index.html",
+  "parede.stl",
+  "arcos.stl",
+  "estrutura.stl",
+  "bicos.stl",
+  "manequim.stl",
+  "maquete_1a20_parede.stl",
+  "maquete_1a20_base.stl",
+  "maquete_1a20_arcos.stl",
+  "maquete_1a20_bicos.stl",
+  "maquete_1a20_manequim.stl",
+  "maquete_1a20_completa.stl",
+  "modelo.step",
+  "render.png",
+  "info.json"
+ ]
+}
